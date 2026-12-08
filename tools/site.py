@@ -383,29 +383,13 @@ def lang_top(lang: str) -> str:
     return LANG_DIR.get(lang, "") + "index.html"
 
 
-def render_site_nav(pg: Page) -> str:
+def render_lang_notice(pg: Page) -> str:
+    """The "also available in ..." notice script, only on pages that have a translation.
+    (Navigation and language links live in the header; there is no footer nav.)"""
     lang = lang_of(pg)
-    lb = labels(lang)
-    sep = '<span aria-hidden="true"> · </span>'
-    links = [(rel_link(pg.rel, lang_top(lang)), lb["home"]),
-             (rel_link(pg.rel, GUIDE_DIR + "/"), lb["guides"])]
-    out = ('<nav class="site_nav" aria-label="Site">'
-           + sep.join(f'<a href="{h}">{t}</a>' for h, t in links) + "</nav>")
-    # Language links: the same page in that language when it exists, otherwise that language's top
-    # (URL based only: no cookie, no automatic redirect - same rule as the Otteric site).
-    alts = pg.alternates
-    items = []
-    for l in LANGS:
-        target = local_for(alts[l]) if l in alts else None
-        rel = target.relative_to(ROOT).as_posix() if target is not None and target.exists() else lang_top(l)
-        if not (ROOT / rel).exists():
-            continue
-        cur = ' aria-current="true"' if l == lang else ""
-        items.append(f'<a href="{rel_link(pg.rel, rel)}" hreflang="{l}" lang="{l}"{cur}>{LANG_NAMES[l]}</a>')
-    out += f'\n<nav class="site_langs" aria-label="{lb["language"]}">' + sep.join(items) + "</nav>"
-    if any(k != "x-default" and k != lang for k in alts):
-        out += f'\n<script src="{rel_link(pg.rel, "web/js/lang-notice.js")}" defer></script>'
-    return out
+    if any(k != "x-default" and k != lang for k in pg.alternates):
+        return f'<script src="{rel_link(pg.rel, "web/js/lang-notice.js")}" defer></script>'
+    return ""
 
 
 def render_related(pg: Page, guides: list[dict]) -> str:
@@ -653,7 +637,7 @@ def build_outputs(pages: list[Page]) -> tuple[dict[Path, str], dict]:
     # 1) marker blocks inside pages
     for pg in pages:
         raw = pg.raw
-        raw = replace_block(raw, "site-nav", render_site_nav(pg))
+        raw = replace_block(raw, "lang-notice", render_lang_notice(pg))
         raw = replace_block(raw, "site-header", render_site_header(pg))
         if pg.is_product:
             raw = replace_block(raw, "other-tweaks", render_other_tweaks(pg, products))
