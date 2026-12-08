@@ -56,6 +56,7 @@ GUIDE_DIR = "guide"
 TEMPLATE = ROOT / GUIDE_DIR / "_template" / "index.html"
 TWEAK_DIR = "tweak"                                        # /tweak/<slug>/ (no /tweak/ list page: the home is the list)
 REDIRECTS_FILE = ROOT / "tools" / "redirects.json"
+BUY_LINKS_FILE = ROOT / "tools" / "buy-links.json"   # /buy/<slug> -> Ko-fi (served by the Worker, counted in its log)
 LANGS = ["en", "ja", "zh-Hans", "zh-Hant"]                 # order of the footer language links
 LANG_DIR = {"en": "", "ja": "ja/", "zh-Hans": "zh-hans/", "zh-Hant": "zh-hant/"}
 TWEAK_ORDER = ["mikkyy-pro", "myrtle", "k2geisland", "k2gecamen", "k2ge3air", "k2ge3"]
@@ -621,6 +622,12 @@ def render_tweak_itemlist(pg: Page, products: list[dict]) -> str:
     return '<script type="application/ld+json">\n' + json.dumps(data, ensure_ascii=False, indent=2) + "\n</script>"
 
 
+def read_buy_links() -> dict[str, str]:
+    if not BUY_LINKS_FILE.exists():
+        return {}
+    return json.loads(BUY_LINKS_FILE.read_text(encoding="utf-8"))
+
+
 def read_redirects() -> dict[str, str]:
     if not REDIRECTS_FILE.exists():
         return {}
@@ -828,12 +835,26 @@ def check_page(pg: Page, pages_by_url: dict[str, Page], r: Report):
             if name and name not in pg.text:
                 r.err(w, f"FAQPage question not visible on the page: {name!r}")
 
+    # buy buttons: /buy/<slug> only (the Worker forwards to Ko-fi); structured data keeps the Ko-fi URL
+    buy = read_buy_links()
+    for m in re.finditer(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>', pg.raw):
+        tag, href = m.group(0), m.group(1)
+        if re.match(r"https?://(www\.)?ko-fi\.com/", href):
+            r.err(w, f"direct Ko-fi link in the page: {href} (use /buy/<slug>)")
+        if href.startswith("/buy/"):
+            slug = href[len("/buy/"):].strip("/")
+            if slug not in buy:
+                r.err(w, f"{href}: slug not in tools/buy-links.json")
+            if 'rel="nofollow"' not in tag:
+                r.err(w, f'{href}: buy link without rel="nofollow"')
+
     # local references (href/src/poster)
     for attr, v in pg.p.refs:
         if not v or v.startswith(("#", "http:", "https:", "mailto:", "javascript:", "data:", "//",
-                                  "cydia:", "sileo:", "zbra:", "installer:", "tel:")):
+                                  "cydia:", "sileo:", "zbra:", "installer:", "tel:", "/buy/")):
             continue
-        target = (pg.path.parent / v.split("#")[0].split("?")[0]).resolve()
+        base = ROOT if v.startswith("/") else pg.path.parent
+        target = (base / v.lstrip("/").split("#")[0].split("?")[0]).resolve()
         if v.split("#")[0].endswith("/") or target.is_dir():
             target = target / "index.html"
         if not target.exists():
@@ -958,6 +979,24 @@ def run_check() -> int:
         for g in guides:
             if g["draft"]:
                 r.warn(hub.rel, f"draft guide is listed on the hub: {g['page'].rel} (publish or delete it before pushing)")
+
+    # tools/buy-links.json: every slug is a tweak page, every target a Ko-fi shop URL
+    buy = read_buy_links()
+    if not buy:
+        r.err("tools/buy-links.json", "missing or empty")
+    slugs = {pg.tweak_slug for pg in pages if pg.tweak_slug}
+    for slug, url in buy.items():
+        if not re.fullmatch(r"https://ko-fi\.com/s/[0-9a-f]+", url):
+            r.err("tools/buy-links.json", f"{slug}: not a ko-fi.com shop URL: {url}")
+        if slug not in slugs:
+            r.err("tools/buy-links.json", f"{slug}: no tweak page /tweak/{slug}/")
+    for pg in pages:
+        for o in pg.nodes_of("Offer") + [n.get("offers") for n in pg.nodes_of("SoftwareApplication") if isinstance(n.get("offers"), dict)]:
+            u = (o or {}).get("url", "")
+            if pg.tweak_slug and u and u != buy.get(pg.tweak_slug):
+                r.err(pg.rel, f"Offer.url {u} differs from tools/buy-links.json for {pg.tweak_slug}")
+    if "Disallow: /buy/" not in (ROOT / "robots.txt").read_text(encoding="utf-8"):
+        r.err("robots.txt", "no 'Disallow: /buy/' line")
 
     # old URLs (tools/redirects.json) must all land on a real page
     redirects = read_redirects()

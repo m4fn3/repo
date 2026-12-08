@@ -220,7 +220,8 @@
         </table>
     </div>
 
-    <!-- 6. PRODUCT CTA: only where it answers the reader's question. Facts must match the product page. -->
+    <!-- 6. PRODUCT CTA: only where it answers the reader's question. Facts must match the product page.
+         Buy = /buy/<slug> (tools/buy-links.json; the Worker forwards to Ko-fi and the click shows in the access log). -->
     <aside class="g_cta" aria-label="Myrtle">
         <div class="g_cta_head">
             <img src="../../web/images/Myrtle.png" width="52" height="52" alt="">
@@ -234,7 +235,7 @@
             <li>[Price] · license for 2 devices</li>
         </ul>
         <div class="g_cta_actions">
-            <a class="g_btn" href="[Ko-fi URL from the product page]">Buy</a>
+            <a class="g_btn" href="/buy/myrtle" rel="nofollow">Buy</a>
             <a class="g_btn_quiet" href="sileo://source/{{REPO_SOURCE_URL}}"><img src="../../web/images/Sileo.webp" alt="">Sileo</a>
             <a class="g_btn_quiet" href="zbra://sources/add/{{REPO_SOURCE_URL}}"><img src="../../web/images/Zebra.webp" alt="">Zebra</a>
             <a class="g_btn_quiet" href="cydia://url/https://cydia.saurik.com/api/share#?source={{REPO_SOURCE_URL}}"><img src="../../web/images/Cydia.png" alt="">Cydia</a>
