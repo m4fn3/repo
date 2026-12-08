@@ -1,0 +1,417 @@
+/* Guide articles and the guide hub. Loaded after style.css; same colours and font, calmer reading layout.
+   Mobile first: the base rules are for phones, the media query widens things. */
+
+.g_main {
+    padding: 8px 20px 0 20px;
+}
+
+.g_article {
+    max-width: 680px;          /* ~70 characters per line */
+    margin: 0 auto;
+    color: #442424;
+    font-size: 17px;
+    line-height: 1.75;
+}
+
+.g_article p,
+.g_article li,
+.g_article td,
+.g_article th,
+.g_article figcaption {
+    color: #442424;
+}
+
+.g_article a {
+    color: #442424;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.g_crumbs {
+    font-size: 13px;
+    margin: 18px 0 0 0;
+    opacity: .8;
+}
+
+.g_crumbs a {
+    text-decoration: none;
+}
+
+.g_article h1 {
+    font-size: 28px;
+    line-height: 1.3;
+    margin: 10px 0 8px 0;
+}
+
+.g_article h2 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 44px 0 10px 0;
+    padding-top: 14px;
+    border-top: dotted 2px #442424;   /* the dotted rule of the product pages */
+    scroll-margin-top: 16px;
+}
+
+.g_article h3 {
+    font-size: 18px;
+    line-height: 1.45;
+    margin: 26px 0 6px 0;
+}
+
+.g_byline {
+    font-size: 13px;
+    margin: 0 0 18px 0;
+    opacity: .8;
+}
+
+.g_draft {
+    font-size: 13px;
+    background: #F3E3A6;
+    border-radius: 8px;
+    padding: 6px 10px;
+}
+
+/* Summary box: the answer first */
+.g_summary {
+    background: rgba(255, 255, 255, .45);
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin: 0 0 20px 0;
+}
+
+.g_summary_label {
+    font-weight: bold;
+    margin: 0 0 4px 0;
+}
+
+.g_summary ul {
+    margin: 0;
+    padding-left: 1.2em;
+}
+
+/* Table of contents */
+.g_toc {
+    font-size: 15px;
+    margin: 0 0 8px 0;
+}
+
+.g_toc summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.g_toc ol {
+    margin: 6px 0 0 0;
+    padding-left: 1.4em;
+    line-height: 1.8;
+}
+
+/* Tables scroll sideways on phones instead of squeezing */
+.g_table {
+    overflow-x: auto;
+    margin: 16px 0;
+    -webkit-overflow-scrolling: touch;
+}
+
+.g_table table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 480px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.g_table caption {
+    text-align: left;
+    font-size: 13px;
+    opacity: .8;
+    padding-bottom: 6px;
+}
+
+.g_table th,
+.g_table td {
+    text-align: left;
+    vertical-align: top;
+    padding: 8px 10px;
+    border-bottom: 1px solid rgba(68, 36, 36, .18);
+}
+
+.g_table thead th {
+    background: rgba(196, 196, 172, .55);   /* #C4C4AC, the Buy button colour */
+}
+
+.g_table tbody th {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Images, clips and the featured video */
+.g_figure,
+.g_video,
+.g_clip {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.g_figure img,
+.g_video video,
+.g_clip video,
+.g_clip img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 14px;
+    background: #D9CBB8;
+}
+
+/* Phone recordings are portrait: cap the height so one video or screenshot never fills more than the screen */
+.g_figure img,
+.g_video video {
+    max-height: 78vh;
+    width: auto;
+}
+
+.g_clip video,
+.g_clip img {
+    width: 240px;
+}
+
+.g_figure figcaption,
+.g_video figcaption,
+.g_clip figcaption {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 6px;
+    opacity: .85;
+}
+
+.g_note {
+    border-left: 3px solid #C4C4AC;
+    padding: 2px 0 2px 14px;
+    margin: 16px 0;
+}
+
+.g_article code {
+    font-size: .9em;
+    background: rgba(255, 255, 255, .5);
+    border-radius: 4px;
+    padding: 1px 5px;
+    overflow-wrap: anywhere;
+}
+
+/* Product call-to-action: calm card, one filled button */
+.g_cta {
+    border: 1px solid rgba(68, 36, 36, .2);
+    border-radius: 16px;
+    padding: 16px 18px;
+    margin: 28px 0;
+    background: rgba(255, 255, 255, .3);
+}
+
+.g_cta_head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.g_cta_head img {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    flex: none;
+}
+
+.g_cta_name {
+    font-size: 19px;
+    font-weight: bold;
+    margin: 0;
+    line-height: 1.3;
+}
+
+.g_cta_desc {
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.g_cta_facts {
+    font-size: 14px;
+    margin: 10px 0 12px 0;
+    padding: 0;
+    list-style: none;
+    line-height: 1.6;
+}
+
+.g_cta_actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.g_article .g_btn {
+    display: inline-block;
+    background: #C4C4AC;
+    color: #442424;
+    border-radius: 30px;
+    padding: 6px 18px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.g_article .g_btn_quiet {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #442424;
+    border: 1px solid rgba(68, 36, 36, .25);
+    border-radius: 30px;
+    padding: 4px 12px 4px 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.g_btn_quiet img {
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+}
+
+.g_cta_repo {
+    font-size: 13px;
+    margin: 10px 0 0 0;
+    opacity: .85;
+}
+
+/* FAQ: question list, answers open on tap (the answers are in the HTML either way) */
+.g_faq details {
+    border-bottom: 1px solid rgba(68, 36, 36, .18);
+    padding: 4px 0;
+}
+
+.g_faq summary {
+    cursor: pointer;
+    list-style-position: outside;
+    margin-left: 1.1em;
+}
+
+.g_faq summary h3 {
+    display: inline;
+    font-size: 17px;
+    margin: 0;
+}
+
+.g_faq details p {
+    margin: 6px 0 8px 1.1em;
+}
+
+/* Related guides / products at the end */
+.g_related {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0 0;
+    display: grid;
+    gap: 10px;
+}
+
+.g_related a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(68, 36, 36, .18);
+    border-radius: 12px;
+    padding: 10px 12px;
+    text-decoration: none;
+    line-height: 1.4;
+}
+
+.g_related img {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    flex: none;
+}
+
+.g_related small {
+    display: block;
+    font-size: 13px;
+    opacity: .8;
+}
+
+/* Hub */
+.g_lead {
+    margin: 0 0 18px 0;
+}
+
+.g_cards {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 12px;
+}
+
+.g_card a {
+    display: block;
+    border: 1px solid rgba(68, 36, 36, .18);
+    border-radius: 14px;
+    padding: 14px 16px;
+    text-decoration: none;
+    background: rgba(255, 255, 255, .3);
+}
+
+.g_card_title {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.g_card_desc {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    font-size: 15px;
+    line-height: 1.55;
+    margin-top: 4px;
+}
+
+.g_card_meta {
+    display: block;
+    font-size: 13px;
+    margin-top: 6px;
+    opacity: .8;
+}
+
+.g_badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: normal;
+    vertical-align: middle;
+    background: #F3E3A6;
+    border-radius: 6px;
+    padding: 0 6px;
+}
+
+.g_empty {
+    opacity: .8;
+}
+
+@media (min-width: 720px) {
+    .g_article h1 {
+        font-size: 34px;
+    }
+
+    .g_main {
+        padding-top: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--
+      GUIDE TEMPLATE. Do not edit pages by copying this file by hand: run
+        python3 tools/site.py new <slug> --title "Question-shaped title?" --description "..."
+      which fills every double-brace token (absolute URLs come from BASE_URL in tools/site.py).
+      Files starting with "_" are not published by GitHub Pages, so this template never goes live.
+
+      DRAFT: new guides start as noindex. When the article is approved:
+        1. delete the robots line below and the <p class="g_draft"> banner,
+        2. python3 tools/site.py build   (adds it to sitemap.xml, llms.txt, the hub and product pages)
+        3. python3 tools/site.py check   (must print 0 errors)
+    -->
+    <meta name="robots" content="noindex">
+    <title>How do I add mafu&#x27;s repo to Sileo, Zebra or Cydia? | mafu's repo</title>
+    <meta name="description" content="Add https://m4fn3.github.io/repo as a source in Sileo, Zebra, Cydia or Installer with one tap or by typing the URL, then install Mikkyy Pro, Myrtle, K2geIsland or K2gecamen. Steps for each package manager and fixes when the repo does not load.">
+    <link rel="canonical" href="https://m4fn3.github.io/repo/guide/add-repo-sileo-zebra-cydia.html">
+    <!--
+      hreflang: only when a translation exists. Every language version carries the SAME full set
+      (itself included) plus x-default = the English page. Translations are <slug>_ja.html / <slug>_zh_hans.html.
+    <link rel="alternate" hreflang="en" href="https://m4fn3.github.io/repo/guide/add-repo-sileo-zebra-cydia.html">
+    <link rel="alternate" hreflang="ja" href="https://m4fn3.github.io/repo/guide/add-repo-sileo-zebra-cydia_ja.html">
+    <link rel="alternate" hreflang="x-default" href="https://m4fn3.github.io/repo/guide/add-repo-sileo-zebra-cydia.html">
+    -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="mafu's repo">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://m4fn3.github.io/repo/guide/add-repo-sileo-zebra-cydia.html">
+    <meta property="og:title" content="How do I add mafu&#x27;s repo to Sileo, Zebra or Cydia?">
+    <meta property="og:description" content="Add https://m4fn3.github.io/repo as a source in Sileo, Zebra, Cydia or Installer with one tap or by typing the URL, then install Mikkyy Pro, Myrtle, K2geIsland or K2gecamen. Steps for each package manager and fixes when the repo does not load.">
+    <!-- Cover image 1200x630 (guide/media/add-repo-sileo-zebra-cydia/cover.png). Until one exists, use the avatar and twitter:card "summary". -->
+    <meta property="og:image" content="https://avatars.githubusercontent.com/u/43488869">
+    <meta property="article:published_time" content="2026-12-09">
+    <meta property="article:modified_time" content="2026-12-09">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="How do I add mafu&#x27;s repo to Sileo, Zebra or Cydia?">
+    <meta name="twitter:description" content="Add https://m4fn3.github.io/repo as a source in Sileo, Zebra, Cydia or Installer with one tap or by typing the URL, then install Mikkyy Pro, Myrtle, K2geIsland or K2gecamen. Steps for each package manager and fixes when the repo does not load.">
+    <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/43488869">
+    <!--
+      JSON-LD rules (tools/site.py check enforces them):
+      - headline = the <h1> text exactly; dates = the <time> values in the byline.
+      - "about": the product pages this guide is about (their #app ids). The build lists this guide
+        under "Related guides" on those product pages. Use [] for a general guide.
+      - FAQPage: the same questions and answers as the visible FAQ section.
+      - VideoObject + "video": only when the page has the featured <video class="g_video_featured">.
+        Delete both when there is no video.
+    -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://m4fn3.github.io/repo/guide/add-repo-sileo-zebra-cydia.html#article",
+      "headline": "How do I add mafu's repo to Sileo, Zebra or Cydia?",
+      "description": "Add https://m4fn3.github.io/repo as a source in Sileo, Zebra, Cydia or Installer with one tap or by typing the URL, then install Mikkyy Pro, Myrtle, K2geIsland or K2gecamen. Steps for each package manager and fixes when the repo does not load.",
+      "url": "https://m4fn3.github.io/repo/guide/add-repo-sileo-zebra-cydia.html",
+      "mainEntityOfPage": "https://m4fn3.github.io/repo/guide/add-repo-sileo-zebra-cydia.html",
+      "inLanguage": "en",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "image": "https://avatars.githubusercontent.com/u/43488869",
+      "author": {
+        "@id": "https://m4fn3.github.io/#person"
+      },
+      "publisher": {
+        "@id": "https://m4fn3.github.io/#person"
+      },
+      "isPartOf": {
+        "@id": "https://m4fn3.github.io/repo/#website"
+      },
+      "about": [
+        {
+          "@id": "https://m4fn3.github.io/repo/web/MikkyyPro.html#app"
+        },
+        {
+          "@id": "https://m4fn3.github.io/repo/web/Myrtle.html#app"
+        },
+        {
+          "@id": "https://m4fn3.github.io/repo/web/K2geIsland.html#app"
+        },
+        {
+          "@id": "https://m4fn3.github.io/repo/web/K2gecamen.html#app"
+        }
+      ],
+      "video": {
+        "@id": "https://m4fn3.github.io/repo/guide/add-repo-sileo-zebra-cydia.html#video"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://m4fn3.github.io/#person",
+      "name": "mafu",
+      "alternateName": "m4fn3",
+      "url": "https://m4fn3.github.io/",
+      "sameAs": [
+        "https://github.com/m4fn3",
+        "https://twitter.com/m4fn3"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "mafu's repo",
+          "item": "https://m4fn3.github.io/repo/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://m4fn3.github.io/repo/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How do I add mafu's repo to Sileo, Zebra or Cydia?",
+          "item": "https://m4fn3.github.io/repo/guide/add-repo-sileo-zebra-cydia.html"
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://m4fn3.github.io/repo/guide/add-repo-sileo-zebra-cydia.html#video",
+      "name": "Adding mafu's repo to Sileo [PLACEHOLDER video]",
+      "description": "[PLACEHOLDER] Screen recording: tapping the Sileo button, confirming the source, and finding Myrtle in the package list.",
+      "thumbnailUrl": "https://m4fn3.github.io/repo/guide/media/add-repo-sileo-zebra-cydia/demo-poster.jpg",
+      "contentUrl": "https://m4fn3.github.io/repo/guide/media/add-repo-sileo-zebra-cydia/demo.mp4",
+      "uploadDate": "2026-12-09",
+      "duration": "PT0M6S"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://m4fn3.github.io/repo/guide/add-repo-sileo-zebra-cydia.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the URL of mafu's repo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The repo URL is https://m4fn3.github.io/repo. Type it exactly, without a trailing slash or extra path. [PLACEHOLDER: confirm whether a trailing slash also works in each manager.]"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a jailbreak to add the repo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes for Sileo, Zebra, Cydia and Installer: they are package managers for jailbroken devices. [PLACEHOLDER: mention TrollStore/Bootstrap only for the tweaks that support them, and only after testing.]"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The repo does not load or shows an error. What should I do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "[PLACEHOLDER: list the real errors seen on the test devices and the fix for each, e.g. refresh sources, check the URL, check the network.]"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="../web/css/style.css"/>
+    <link rel="stylesheet" href="../web/css/guide.css"/>
+    <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="../web/images/favicon.ico"/>
+</head>
+<body>
+<div class="social">
+    <div class="contact">
+        <a href="https://discord.gg/RbzSSrw"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+    </div>
+</div>
+<div class="back">
+    <a href="../index.html">
+        <img src="../web/images/favicon.ico" alt="">
+        <p>Home</p>
+    </a>
+</div>
+<main class="g_main">
+<article class="g_article">
+    <nav class="g_crumbs" aria-label="Breadcrumb"><a href="../index.html">mafu's repo</a> › <a href="./">Guides</a></nav>
+
+    <h1>How do I add mafu's repo to Sileo, Zebra or Cydia?</h1>
+    <p class="g_byline">By <a href="https://github.com/m4fn3" rel="author">mafu</a> · Published <time datetime="2026-12-09">Dec 9, 2026</time> · Updated <time datetime="2026-12-09">Dec 9, 2026</time></p>
+    <p class="g_draft">Draft – sample built from the template. Text in [brackets] and all images/videos are placeholders. Not public (noindex).</p>
+
+    <div class="g_summary">
+        <p class="g_summary_label">Short answer</p>
+        <ul>
+            <li>Add <code>https://m4fn3.github.io/repo</code> as a source in your package manager, then install the tweak from the list.</li>
+            <li>On this device, the quickest way is one tap: <a href="sileo://source/https://m4fn3.github.io/repo">Sileo</a>, <a href="zbra://sources/add/https://m4fn3.github.io/repo">Zebra</a> or <a href="cydia://url/https://cydia.saurik.com/api/share#?source=https://m4fn3.github.io/repo">Cydia</a>.</li>
+            <li>[PLACEHOLDER: one line on the most common problem and its fix.]</li>
+        </ul>
+    </div>
+
+    <figure class="g_video">
+        <video class="g_video_featured" controls playsinline preload="none" width="390" height="844"
+               poster="media/add-repo-sileo-zebra-cydia/demo-poster.jpg">
+            <source src="media/add-repo-sileo-zebra-cydia/demo.mp4" type="video/mp4">
+        </video>
+        <figcaption>[PLACEHOLDER] Adding the repo in Sileo and finding Myrtle, start to finish.</figcaption>
+    </figure>
+
+    <details class="g_toc" open>
+        <summary>Contents</summary>
+        <ol>
+            <li><a href="#one-tap">Add the repo with one tap</a></li>
+            <li><a href="#sileo">Add it in Sileo by typing the URL</a></li>
+            <li><a href="#managers">Sileo, Zebra, Cydia and Installer compared</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ol>
+    </details>
+
+    <h2 id="one-tap">Add the repo with one tap</h2>
+    <p>Open this page on the jailbroken iPhone and tap the button for the package manager you use. It opens the app with the repo URL already filled in. [PLACEHOLDER: describe exactly what each app shows next, tested on mi14 / mi15 with the iOS version stated.]</p>
+
+    <h2 id="sileo">Add it in Sileo by typing the URL</h2>
+    <p>[PLACEHOLDER: numbered steps written from a real run on the test device.]</p>
+    <ol>
+        <li>[Open Sileo and go to the Sources tab.]</li>
+        <li>[Tap the add button and enter <code>https://m4fn3.github.io/repo</code>.]</li>
+        <li>[Wait for the refresh, then search for the tweak.]</li>
+    </ol>
+
+    <figure class="g_figure">
+        <img src="media/add-repo-sileo-zebra-cydia/step-1.png" width="390" height="844" loading="lazy" decoding="async"
+             alt="[PLACEHOLDER] Sileo Sources tab with the add button highlighted">
+        <figcaption>[PLACEHOLDER] The Sources tab in Sileo. The add button is at the top right.</figcaption>
+    </figure>
+
+    <figure class="g_clip">
+        <video muted loop playsinline preload="none" width="390" height="844" data-clip
+               poster="media/add-repo-sileo-zebra-cydia/clip-1-poster.jpg">
+            <source src="media/add-repo-sileo-zebra-cydia/clip-1.mp4" type="video/mp4">
+        </video>
+        <figcaption>[PLACEHOLDER] Pull down to refresh after adding the source.</figcaption>
+    </figure>
+
+    <p class="g_note">[PLACEHOLDER caveat, e.g. which jailbreaks come with which package manager.]</p>
+
+    <h2 id="managers">Sileo, Zebra, Cydia and Installer compared</h2>
+    <div class="g_table">
+        <table>
+            <caption>Ways to add mafu's repo (as of [Month Year]) [PLACEHOLDER values except the links]</caption>
+            <thead>
+                <tr><th scope="col">Package manager</th><th scope="col">One-tap link</th><th scope="col">Add by hand</th><th scope="col">[Notes]</th></tr>
+            </thead>
+            <tbody>
+                <tr><th scope="row">Sileo</th><td><a href="sileo://source/https://m4fn3.github.io/repo">Add to Sileo</a></td><td>[Sources › +]</td><td>[...]</td></tr>
+                <tr><th scope="row">Zebra</th><td><a href="zbra://sources/add/https://m4fn3.github.io/repo">Add to Zebra</a></td><td>[Sources › +]</td><td>[...]</td></tr>
+                <tr><th scope="row">Cydia</th><td><a href="cydia://url/https://cydia.saurik.com/api/share#?source=https://m4fn3.github.io/repo">Add to Cydia</a></td><td>[Sources › Edit › Add]</td><td>[...]</td></tr>
+                <tr><th scope="row">Installer</th><td><a href="installer://add/https://m4fn3.github.io/repo">Add to Installer</a></td><td>[...]</td><td>[...]</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <aside class="g_cta" aria-label="Myrtle">
+        <div class="g_cta_head">
+            <img src="../web/images/Myrtle.png" width="52" height="52" alt="">
+            <div>
+                <p class="g_cta_name"><a href="../web/Myrtle.html">Myrtle</a></p>
+                <p class="g_cta_desc">Ultimate multitasking from one edge gesture.</p>
+            </div>
+        </div>
+        <ul class="g_cta_facts">
+            <li>iOS 15–26 · rootless, roothide</li>
+            <li>1000 JPY (≈ 5.99 USD) · one license covers 2 of your devices</li>
+        </ul>
+        <div class="g_cta_actions">
+            <a class="g_btn" href="https://ko-fi.com/s/48b067ed20">Buy</a>
+            <a class="g_btn_quiet" href="sileo://source/https://m4fn3.github.io/repo"><img src="../web/images/Sileo.webp" alt="">Sileo</a>
+            <a class="g_btn_quiet" href="zbra://sources/add/https://m4fn3.github.io/repo"><img src="../web/images/Zebra.webp" alt="">Zebra</a>
+            <a class="g_btn_quiet" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://m4fn3.github.io/repo"><img src="../web/images/Cydia.png" alt="">Cydia</a>
+        </div>
+        <p class="g_cta_repo">Repo: <code>https://m4fn3.github.io/repo</code></p>
+    </aside>
+
+    <section class="g_faq" aria-labelledby="faq">
+        <h2 id="faq">FAQ</h2>
+        <details>
+            <summary><h3>What is the URL of mafu's repo?</h3></summary>
+            <p>The repo URL is https://m4fn3.github.io/repo. Type it exactly, without a trailing slash or extra path. [PLACEHOLDER: confirm whether a trailing slash also works in each manager.]</p>
+        </details>
+        <details>
+            <summary><h3>Do I need a jailbreak to add the repo?</h3></summary>
+            <p>Yes for Sileo, Zebra, Cydia and Installer: they are package managers for jailbroken devices. [PLACEHOLDER: mention TrollStore/Bootstrap only for the tweaks that support them, and only after testing.]</p>
+        </details>
+        <details>
+            <summary><h3>The repo does not load or shows an error. What should I do?</h3></summary>
+            <p>[PLACEHOLDER: list the real errors seen on the test devices and the fix for each, e.g. refresh sources, check the URL, check the network.]</p>
+        </details>
+    </section>
+
+    <section aria-labelledby="related">
+        <h2 id="related">Related</h2>
+        <ul class="g_related">
+            <li><a href="../web/MikkyyPro.html"><img src="../web/images/Mikkyy.png" width="36" height="36" alt=""><span>Mikkyy Pro<small>Modern, lightweight interface theming engine.</small></span></a></li>
+            <li><a href="../web/Myrtle.html"><img src="../web/images/Myrtle.png" width="36" height="36" alt=""><span>Myrtle<small>Ultimate multitasking from one edge gesture.</small></span></a></li>
+            <li><a href="../web/K2geIsland.html"><img src="../web/images/K2geIsland.png" width="36" height="36" alt=""><span>K2geIsland<small>Ultimate customization for Dynamic Island.</small></span></a></li>
+            <li><a href="../web/K2gecamen.html"><img src="../web/images/K2gecamen.png" width="36" height="36" alt=""><span>K2gecamen<small>Capture moments anytime in the background.</small></span></a></li>
+        </ul>
+    </section>
+</article>
+</main>
+<!-- site-nav:start -->
+<nav class="site_nav" aria-label="Site"><a href="../index.html">Home</a><span aria-hidden="true"> · </span><a href="./">Guides</a></nav>
+<!-- site-nav:end -->
+<div class="footer">
+    © 2023-2026 mafu
+</div>
+<script>
+// Looping clips play only while visible; with "reduce motion" they get controls and stay still.
+(function () {
+    var clips = document.querySelectorAll('video[data-clip]');
+    if (!clips.length) return;
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        clips.forEach(function (v) { v.controls = true; });
+        return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.play().catch(function () { e.target.controls = true; }); }
+            else { e.target.pause(); }
+        });
+    }, { rootMargin: '100px' });
+    clips.forEach(function (v) { io.observe(v); });
+})();
+</script>
+</body>
+</html>

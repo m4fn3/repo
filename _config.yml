@@ -1,1 +1,4 @@
 plugins: []
+# Not part of the website (build tools and their state)
+exclude:
+  - tools

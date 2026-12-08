@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Keep noindex until the first guide is approved (tools/site.py check enforces this both ways). -->
+    <meta name="robots" content="noindex">
+    <title>Guides – jailbreak tweak how-tos and comparisons | mafu's repo</title>
+    <meta name="description" content="Guides from mafu's repo: how to add the repo to Sileo, Zebra and Cydia, how to set up and use each tweak, and how they compare with other tweaks.">
+    <link rel="canonical" href="https://m4fn3.github.io/repo/guide/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="mafu's repo">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://m4fn3.github.io/repo/guide/">
+    <meta property="og:title" content="Guides – jailbreak tweak how-tos and comparisons | mafu's repo">
+    <meta property="og:description" content="Guides from mafu's repo: how to add the repo to Sileo, Zebra and Cydia, how to set up and use each tweak, and how they compare with other tweaks.">
+    <meta property="og:image" content="https://avatars.githubusercontent.com/u/43488869">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Guides – jailbreak tweak how-tos and comparisons | mafu's repo">
+    <meta name="twitter:description" content="Guides from mafu's repo: how to add the repo to Sileo, Zebra and Cydia, how to set up and use each tweak, and how they compare with other tweaks.">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://m4fn3.github.io/repo/guide/#page",
+      "name": "Guides",
+      "url": "https://m4fn3.github.io/repo/guide/",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://m4fn3.github.io/repo/#website" },
+      "mainEntity": { "@id": "https://m4fn3.github.io/repo/guide/#guides" },
+      "publisher": { "@id": "https://m4fn3.github.io/#person" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "mafu's repo", "item": "https://m4fn3.github.io/repo/" },
+        { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://m4fn3.github.io/repo/guide/" }
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- guides:itemlist:start -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "@id": "https://m4fn3.github.io/repo/guide/#guides",
+      "name": "Guides on mafu's repo",
+      "numberOfItems": 0,
+      "itemListElement": []
+    }
+    </script>
+    <!-- guides:itemlist:end -->
+    <link rel="stylesheet" href="../web/css/style.css"/>
+    <link rel="stylesheet" href="../web/css/guide.css"/>
+    <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="../web/images/favicon.ico"/>
+</head>
+<body>
+<div class="social">
+    <div class="contact">
+        <a href="https://discord.gg/RbzSSrw"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+    </div>
+</div>
+<div class="back">
+    <a href="../index.html">
+        <img src="../web/images/favicon.ico" alt="">
+        <p>Home</p>
+    </a>
+</div>
+<main class="g_main">
+<div class="g_article">
+    <nav class="g_crumbs" aria-label="Breadcrumb"><a href="../index.html">mafu's repo</a> › Guides</nav>
+    <h1>Guides</h1>
+    <p class="g_lead">How to add the repo, set up each tweak, and choose between tweaks. Written by mafu, the developer of these tweaks.</p>
+    <!-- guides:list:start -->
+    <ul class="g_cards">
+        <li class="g_card"><a href="add-repo-sileo-zebra-cydia.html">
+            <span class="g_card_title"><span class="g_badge">Draft</span> How do I add mafu's repo to Sileo, Zebra or Cydia?</span>
+            <span class="g_card_desc">Add https://m4fn3.github.io/repo as a source in Sileo, Zebra, Cydia or Installer with one tap or by typing the URL, then install Mikkyy Pro, Myrtle, K2geIsland or K2gecamen. Steps for each package manager and fixes when the repo does not load.</span>
+            <span class="g_card_meta">Updated <time datetime="2026-12-09">Dec 9, 2026</time> · Mikkyy Pro, Myrtle, K2geIsland, K2gecamen</span>
+        </a></li>
+    </ul>
+    <!-- guides:list:end -->
+</div>
+</main>
+<!-- site-nav:start -->
+<nav class="site_nav" aria-label="Site"><a href="../index.html">Home</a><span aria-hidden="true"> · </span><a href="./">Guides</a></nav>
+<!-- site-nav:end -->
+<div class="footer">
+    © 2023-2026 mafu
+</div>
+</body>
+</html>
