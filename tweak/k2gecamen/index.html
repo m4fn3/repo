@@ -16,19 +16,19 @@
         gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
       });
     </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
-    <title>K2gecamen – background photo, video and audio recording tweak for jailbroken iOS 14–26 | mafu's repo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>K2gecamen – background camera &amp; audio recording tweak, iOS 14–26</title>
     <meta name="description" content="K2gecamen records photos, video and audio in the background on jailbroken iOS 14–26 (rootful, rootless, roothide). Start and stop from hardware-button gestures or Control Center. 1000 JPY.">
     <link rel="canonical" href="https://mafu.dev/tweak/k2gecamen/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="mafu's repo">
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://mafu.dev/tweak/k2gecamen/">
-    <meta property="og:title" content="K2gecamen – background photo, video and audio recording tweak for jailbroken iOS 14–26 | mafu's repo">
+    <meta property="og:title" content="K2gecamen – background camera &amp; audio recording tweak, iOS 14–26">
     <meta property="og:description" content="K2gecamen records photos, video and audio in the background on jailbroken iOS 14–26 (rootful, rootless, roothide). Start and stop from hardware-button gestures or Control Center. 1000 JPY.">
     <meta property="og:image" content="https://mafu.dev/web/images/K2gecamen.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="K2gecamen – background photo, video and audio recording tweak for jailbroken iOS 14–26 | mafu's repo">
+    <meta name="twitter:title" content="K2gecamen – background camera &amp; audio recording tweak, iOS 14–26">
     <meta name="twitter:description" content="K2gecamen records photos, video and audio in the background on jailbroken iOS 14–26 (rootful, rootless, roothide). Start and stop from hardware-button gestures or Control Center. 1000 JPY.">
     <meta name="twitter:image" content="https://mafu.dev/web/images/K2gecamen.png">
     <script type="application/ld+json">
@@ -43,6 +43,8 @@
       "url": "https://mafu.dev/tweak/k2gecamen/",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "iOS 14 to iOS 26 (jailbroken: rootful, rootless, roothide)",
+      "softwareVersion": "1.1.3",
+      "dateModified": "2026-11-20",
       "inLanguage": "en",
       "image": "https://mafu.dev/web/images/K2gecamen.png",
       "author": {
@@ -95,7 +97,7 @@
           "name": "Which iOS versions and jailbreaks does K2gecamen support?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "iOS 14 to 26 on rootful, rootless or roothide jailbreaks. NathanLR v2 and Bootstrap v2 are supported when using a release with daemon injection. Serotonin is not supported."
+            "text": "iPhone and iPad on iOS 14 to 26 with rootful, rootless or roothide jailbreaks. NathanLR v2 and Bootstrap v2 are supported when using a release with daemon injection. Serotonin is not supported."
           }
         },
         {
@@ -172,12 +174,24 @@
             <div class="package_info">
                 <h1 class="package_name">K2gecamen</h1>
                 <p class="package_desc">Capture moments anytime in the background.</p>
+                <!-- version-line:start -->
+                <p class="package_meta">v1.1.3 · <time datetime="2026-11-20">Updated Nov 2026</time> · iOS 14–26</p>
+                <!-- version-line:end -->
             </div>
             <div class="purchase">
                 <p>Price: 1000JPY (≒5.99USD)</p>
                 <a href="/buy/k2gecamen" rel="nofollow">Buy</a>
             </div>
         </div>
+        <!-- add-repo:start -->
+        <div class="add_repo" role="group" aria-label="Add the repo">
+            <span class="add_repo_label">Add the repo</span>
+            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="Copied">Copy</button></span>
+        </div>
+        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+        <!-- add-repo:end -->
     </div>
     <div class="detail_content">
         <div class="detail_text">
@@ -194,7 +208,7 @@
 
             <h2 class="h1">Compatibility</h2>
             <p>
-                iOS 14 ~ 26 on rootful, rootless, or roothide jailbreaks.<br>
+                iPhone and iPad, iOS 14 ~ 26 on rootful, rootless, or roothide jailbreaks.<br>
                 NathanLR v2 and Bootstrap v2 are supported when using a release with daemon injection. Serotonin is not supported.<br>
             </p>
 
@@ -250,13 +264,32 @@
                 Choose save locations and filename formats, disable gestures while the device is locked or other audio is playing, and receive haptic feedback when capture starts, stops, fails, or is interrupted.<br>
                 K2gecamen can also keep a recording started in Apple's Camera app running in the background. This option is not recommended for long sessions because it may cause overheating.
             </p>
+            <h2 class="h1">K2gecamen and SneakyCam</h2>
+            <p>
+                SneakyCam was the classic background camera tweak, but its last update was in July 2020 and its page lists iOS 9.0 to 14.3. K2gecamen supports newer iOS natively, up to iOS 26, and adds audio recording, the Ultra Wide lens and more ways to start a capture.
+            </p>
+            <table class="compare">
+                <thead><tr><th></th><th>K2gecamen</th><th>SneakyCam</th></tr></thead>
+                <tbody>
+                    <tr><th>iOS</th><td>14–26, iPhone and iPad</td><td>9.0–14.3</td></tr>
+                    <tr><th>Jailbreaks</th><td>rootful, rootless, roothide</td><td>rootful package only</td></tr>
+                    <tr><th>Captures</th><td>Photo, video, audio only</td><td>Photo, video</td></tr>
+                    <tr><th>Cameras</th><td>Front, rear 1x, rear 0.5x Ultra Wide</td><td>Front, rear</td></tr>
+                    <tr><th>Video</th><td>480p–4K, 5–240 FPS</td><td>288p–2160p, 30–240 FPS</td></tr>
+                    <tr><th>Start / stop</th><td>Control Center modules; long or double press of a volume or power button; Volume Up + Down</td><td>Double press of volume up / down; Activator</td></tr>
+                    <tr><th>During music and calls</th><td>Keeps them playing</td><td>Option to turn off during playback</td></tr>
+                    <tr><th>Last update</th><td>Actively updated</td><td>2.0.6 (Jul 2020)</td></tr>
+                    <tr><th>Price</th><td>1000 JPY</td><td>Free</td></tr>
+                </tbody>
+            </table>
+            <p class="compare_note">SneakyCam details from SparkDev's package page and its 2.0.6 package settings, checked Dec 9, 2026.</p>
             <h2 class="h1">Refund Policy</h2>
             <p>
                 Only when a user reports that the tweak doesn't work on iOS versions that are explicitly mentioned as supported on the website within 48 hours after the purchase, we'll accept your refund request. When you meet these conditions and want to request a refund, please send us a message with your device information, details of the problem and purchase information.
             </p>
             <h2 class="h1" id="faq">FAQ</h2>
             <h3 class="h2">Which iOS versions and jailbreaks does K2gecamen support?</h3>
-            <p>iOS 14 to 26 on rootful, rootless or roothide jailbreaks. NathanLR v2 and Bootstrap v2 are supported when using a release with daemon injection. Serotonin is not supported.</p>
+            <p>iPhone and iPad on iOS 14 to 26 with rootful, rootless or roothide jailbreaks. NathanLR v2 and Bootstrap v2 are supported when using a release with daemon injection. Serotonin is not supported.</p>
             <h3 class="h2">How do I start and stop background capture?</h3>
             <p>Add the K2gecamen modules to Control Center, or choose the hardware-button gestures you want for each capture type in the K2gecamen settings.</p>
             <h3 class="h2">What can it capture?</h3>
@@ -278,15 +311,20 @@
                 v1.0.5: Added a new action: Longpress power button / Fixed a bug that taking a screen shot triggers double press actions<br>
                         Improved status handlings / Play haptic feedbacks when it failed or got interrupted<br>
                         Changed the start/stop haptics to make them more noticeable<br>
-                v1.0.4: Added support for ios17 on NathanLR!<br>
-                v1.0.3: Added options to allow stock Camera to run in background / disable actions when sounds are played on the phone<br>
-                        Fixed bugs on disabling action when screen locked<br>
-                v1.0.2: Added haptic feedbacks!<br>
-                        Disabled shutter sound on photo taking &amp; fixed bugs on action selections<br>
-                v1.0.1: Added FPS settings, options to select activation methods and to disable actions when screen locked<br>
-                        Support Ultra Wide Camera (0.5x) / Improved photo taking<br>
-                v1.0.0: First release<br>
             </p>
+            <details class="changelog_older">
+                <summary>Show older versions</summary>
+                <p>
+                    v1.0.4: Added support for ios17 on NathanLR!<br>
+                    v1.0.3: Added options to allow stock Camera to run in background / disable actions when sounds are played on the phone<br>
+                            Fixed bugs on disabling action when screen locked<br>
+                    v1.0.2: Added haptic feedbacks!<br>
+                            Disabled shutter sound on photo taking &amp; fixed bugs on action selections<br>
+                    v1.0.1: Added FPS settings, options to select activation methods and to disable actions when screen locked<br>
+                            Support Ultra Wide Camera (0.5x) / Improved photo taking<br>
+                    v1.0.0: First release<br>
+                </p>
+            </details>
         </div>
     </div>
 </div>

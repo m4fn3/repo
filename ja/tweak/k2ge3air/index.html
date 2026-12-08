@@ -16,7 +16,7 @@
         gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
       });
     </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>K2ge3Air – LINE 向け Tweak：既読ユーザー表示・既読を隠す・送信取消の無効化・iPad版ログイン | mafu's repo</title>
     <meta name="description" content="K2ge3Air は純正の LINE アプリにない機能（既読ユーザーの表示、既読を隠す、送信取り消しの無効化、着せ替え、広告削除、iPad版ログイン）を追加する Tweak。脱獄・TrollStore・Bootstrap・サイドロード対応。750円。">
     <link rel="canonical" href="https://mafu.dev/ja/tweak/k2ge3air/">
@@ -46,6 +46,7 @@
       "url": "https://mafu.dev/ja/tweak/k2ge3air/",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "iOS（脱獄 iOS 15〜17: rootful, rootless, roothide。TrollStore・Bootstrap・サイドロードは任意の iOS）",
+      "softwareVersion": "1.0.7",
       "inLanguage": "ja",
       "image": "https://mafu.dev/web/images/K2ge3Air.png",
       "author": {
@@ -166,43 +167,55 @@
             <div class="package_info">
                 <h1 class="package_name">K2ge3Air</h1>
                 <p class="package_desc">Enhance LINE features!</p>
+                <!-- version-line:start -->
+                <p class="package_meta">v1.0.7 · LINE 14.x / 15.x</p>
+                <!-- version-line:end -->
             </div>
             <div class="purchase">
                 <p>価格: 750円</p>
                 <a href="/buy/k2ge3air" rel="nofollow">購入</a>
             </div>
         </div>
+        <!-- add-repo:start -->
+        <div class="add_repo" role="group" aria-label="リポジトリを追加">
+            <span class="add_repo_label">リポジトリを追加</span>
+            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="コピーしました">コピー</button></span>
+        </div>
+        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+        <!-- add-repo:end -->
     </div>
     <div class="detail_content">
         <div class="detail_text">
             <p>K2ge3Airは純正のLINEアプリにない便利な機能（iPad版ログイン、既読ユーザーの表示、既読を隠す、送信取り消しの無効化、着せ替え、広告削除など）を追加するTweakです。LINE v14.x / 15.x（iPad版を含む）に対応し、脱獄（rootful / rootless / roothide、iOS 15〜17）、TrollStore、Bootstrap、サイドロードで動作します。</p>
             <div class="detail_preview_box">
                 <div class="detail_preview">
-                    <img src="../../../web/images/K2ge3Air_preview0_ja.PNG" alt="K2ge3Air のスクリーンショット 1">
+                    <img src="../../../web/images/K2ge3Air_preview0_ja.PNG" alt="LINE のトークで、送信取消されたメッセージが[取消済]として残り、長押しメニューに「既読ユーザー」がある画面">
                 </div>
                 <div class="detail_preview">
-                    <img src="../../../web/images/K2ge3Air_preview1_ja.PNG" alt="K2ge3Air のスクリーンショット 2">
+                    <img src="../../../web/images/K2ge3Air_preview1_ja.PNG" alt="K2ge3Air の設定のトップ（既読の管理、送信取消を無効化、広告等の削除、着せ替えの管理、表示名、操作確認、タブの管理、その他諸機能）">
                 </div>
                 <div class="detail_preview">
-                    <img src="../../../web/images/K2ge3Air_preview2_ja.PNG" alt="K2ge3Air のスクリーンショット 3">
+                    <img src="../../../web/images/K2ge3Air_preview2_ja.PNG" alt="既読の設定：既読ユーザーの表示、既読を隠す、返信時に既読通知を送信">
                 </div>
                 <div class="detail_preview">
-                    <img src="../../../web/images/K2ge3Air_preview3_ja.PNG" alt="K2ge3Air のスクリーンショット 4">
+                    <img src="../../../web/images/K2ge3Air_preview3_ja.PNG" alt="広告等の削除の設定：広告を削除、おすすめ欄を削除、音声入力ボタンを削除">
                 </div>
                 <div class="detail_preview">
-                    <img src="../../../web/images/K2ge3Air_preview4_ja.PNG" alt="K2ge3Air のスクリーンショット 5">
+                    <img src="../../../web/images/K2ge3Air_preview4_ja.PNG" alt="着せ替えの設定：独自の着せ替えダウンロード、着せ替えの解除、ランダムに着せ替えを適用、ダウンロードした着せ替えの一覧">
                 </div>
                 <div class="detail_preview">
-                    <img src="../../../web/images/K2ge3Air_preview5_ja.PNG" alt="K2ge3Air のスクリーンショット 6">
+                    <img src="../../../web/images/K2ge3Air_preview5_ja.PNG" alt="表示名の設定：グループ・オープンチャット・ユーザーの表示名の変更">
                 </div>
                 <div class="detail_preview">
-                    <img src="../../../web/images/K2ge3Air_preview6_ja.PNG" alt="K2ge3Air のスクリーンショット 7">
+                    <img src="../../../web/images/K2ge3Air_preview6_ja.PNG" alt="操作確認の設定：送信時（指定人数以上のグループ）、通話開始時、通話中のカメラオン時、切断時の確認">
                 </div>
                 <div class="detail_preview">
-                    <img src="../../../web/images/K2ge3Air_preview7_ja.PNG" alt="K2ge3Air のスクリーンショット 8">
+                    <img src="../../../web/images/K2ge3Air_preview7_ja.PNG" alt="タブの設定：VOOM タブ、ニュース/通話タブ、ウォレットタブを非表示">
                 </div>
                 <div class="detail_preview">
-                    <img src="../../../web/images/K2ge3Air_preview8_ja.PNG" alt="K2ge3Air のスクリーンショット 9">
+                    <img src="../../../web/images/K2ge3Air_preview8_ja.PNG" alt="その他諸機能の設定：Markdown の有効化、mid でユーザー検索">
                 </div>
             </div>
             <h2 class="h1">対応環境</h2>
@@ -221,6 +234,7 @@
                 上部の'購入'ボタンから販売サイトにてライセンスを購入してください。<br>
                 必ず購入前に販売サイトの説明文を確認してください。<br>
                 PayPalとクレジットカードでの支払いに対応しています。<br>
+                * 中国の決済方法をご希望の場合は、正規代理人（WeChat: henan-0318）にご連絡ください。<br>
             </p>
 
             <h2 class="h1">使い方</h2>
@@ -230,7 +244,7 @@
                    非脱獄環境の方は、<a href="https://github.com/m4fn3/K2ge3Air_docs/blob/master/README_ja.md" target="_blank">こちら</a>の説明に従ってインストールしてください<br>
                 3. LINEアプリ内の設定画面にあるK2ge3Airの設定画面を開いてください<br>
                 * ログイン直後は設定画面が表示されないため、一度アプリを開き直してください。<br>
-                4. 初回仕様時には、ライセンスキーを入力してライセンス認証をしてください<br>
+                4. 初回使用時には、ライセンスキーを入力してライセンス認証をしてください<br>
                 * 複数アカウントでご利用したい場合は別途ライセンスをご用意ください. ライセンスはLINEアカウントに紐づいており、他のアカウントに転送することはできません.<br>
                 * 対応しているLINEのバージョンを使用していることをご確認ください<br>
             </p>
@@ -252,7 +266,7 @@
             <p>他人に既読通知を送らないようにします。次にその相手にメッセージを送信した際に既読通知を送ることもできます。<br>
                 また、特定のユーザーのみ通常通り既読を送信することもできます。</p>
             <h3 class="h2">送信取り消しを無効化</h3>
-            <p>他人が送信取消メッセージと自身が送信取消したメッセージを表示し続けるようにします。<br>
+            <p>他人が送信取消したメッセージと自身が送信取消したメッセージを表示し続けるようにします。<br>
                 送信取消されたメッセージには[取消済]と表記されます。<br>
                 新着情報: バックグラウンドで取り消された全てのメッセージにも対応しました!<br>
             </p>
@@ -266,13 +280,12 @@
             <h3 class="h2">タブの管理</h3>
             <p>下部に表示されるタブの表示/非表示を設定できます。</p>
             <h3 class="h2">操作確認の追加</h3>
-            <p>メッセージの送信時や通話開始時、カメラオン時、切断時などに確認画面を表示できます。メッセージ送信は、設定した任意の人数以上のグループのみで表示するように設定ßできます。</p>
+            <p>メッセージの送信時や通話開始時、カメラオン時、切断時などに確認画面を表示できます。メッセージ送信は、設定した任意の人数以上のグループのみで表示するように設定できます。</p>
             <h3 class="h2">その他諸機能</h3>
             <p>他人の使用スタンプをgifとしてクリップボードにコピーできます。ペーストして送信すると通常のスタンプのように透過されて表示されます。<br>
                 ※ LINE 15.20.4では、貼り付け時にLINEの写真エディタが開き背景が白くなります（透過はLINEアプリ側の仕様で保持できません）。<br>
                 その他にも、Markdownの有効化、midのコピー、midでのユーザー検索ができます。<br>
                 注: v14.x系統を含む古いバージョンでは、グループの表示名変更およびおすすめ欄の削除は使用できません。</p>
-            </p>
             <h2 class="h1" id="faq">よくある質問</h2>
             <h3 class="h2">K2ge3Air はどのLINE のバージョンと環境に対応していますか？</h3>
             <p>LINE v14.x / 15.x に対応しています（iPad版を含む）。動作確認済（推奨）バージョンは v14.6.3 / v15.7.2 / v15.20.4 で、それ以外のバージョンでは全ての機能の動作は保証されません。脱獄（semi脱獄を含む rootful / rootless / roothide、iOS 15〜17）、TrollStore（TrollFools）/ Bootstrap、Sideloadingにて動作します。</p>
@@ -288,11 +301,16 @@
                 v1.0.5: バージョン依存を解消 / v15.20.4向けに多くの機能を修正 / ios26で送信確認がクラッシュする問題を修正<br>
                 v1.0.4: スタンプのコピーおよびmidのコピーを追加 / メッセージ長押し時のメニューの不具合を修正<br>
                 v1.0.3: バックグラウンドで送信取消されたすべてのメッセージに対応 / オープンチャットの表示名などのバグを修正<br>
-                v1.0.2: サイドロード環境に対応 / iPadログイン時の改善<br>
-                v1.0.1: iPad版で使用時にライセンスが保存されない問題を修正 / iPadログイン時に設定ボタンが消える問題を修正<br>
-                        特定の条件で既読ユーザーのボタンが現れない問題を修正 / 特定の環境で送信確認がクラッシュする問題を修正<br>
-                v1.0.0: 初期リリース<br>
             </p>
+            <details class="changelog_older">
+                <summary>以前のバージョンを表示</summary>
+                <p>
+                    v1.0.2: サイドロード環境に対応 / iPadログイン時の改善<br>
+                    v1.0.1: iPad版で使用時にライセンスが保存されない問題を修正 / iPadログイン時に設定ボタンが消える問題を修正<br>
+                            特定の条件で既読ユーザーのボタンが現れない問題を修正 / 特定の環境で送信確認がクラッシュする問題を修正<br>
+                    v1.0.0: 初期リリース<br>
+                </p>
+            </details>
         </div>
     </div>
 </div>

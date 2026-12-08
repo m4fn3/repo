@@ -16,19 +16,19 @@
         gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
       });
     </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
-    <title>Mikkyy Pro – iOS 16/17 theming engine tweak (rootful, rootless, roothide) | mafu's repo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mikkyy Pro – SnowBoard-compatible theming engine, iOS 16–17</title>
     <meta name="description" content="Mikkyy Pro is a jailbreak theming engine for iOS 16 and 17 (rootful, rootless, roothide). Themes app icons, Settings, Control Center, the status bar, the dock and more. 800 JPY.">
     <link rel="canonical" href="https://mafu.dev/tweak/mikkyy-pro/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="mafu's repo">
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://mafu.dev/tweak/mikkyy-pro/">
-    <meta property="og:title" content="Mikkyy Pro – iOS 16/17 theming engine tweak (rootful, rootless, roothide) | mafu's repo">
+    <meta property="og:title" content="Mikkyy Pro – SnowBoard-compatible theming engine, iOS 16–17">
     <meta property="og:description" content="Mikkyy Pro is a jailbreak theming engine for iOS 16 and 17 (rootful, rootless, roothide). Themes app icons, Settings, Control Center, the status bar, the dock and more. 800 JPY.">
     <meta property="og:image" content="https://mafu.dev/web/images/Mikkyy.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Mikkyy Pro – iOS 16/17 theming engine tweak (rootful, rootless, roothide) | mafu's repo">
+    <meta name="twitter:title" content="Mikkyy Pro – SnowBoard-compatible theming engine, iOS 16–17">
     <meta name="twitter:description" content="Mikkyy Pro is a jailbreak theming engine for iOS 16 and 17 (rootful, rootless, roothide). Themes app icons, Settings, Control Center, the status bar, the dock and more. 800 JPY.">
     <meta name="twitter:image" content="https://mafu.dev/web/images/Mikkyy.png">
     <script type="application/ld+json">
@@ -43,6 +43,8 @@
       "url": "https://mafu.dev/tweak/mikkyy-pro/",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "iOS 16, iOS 17 (jailbroken: rootful, rootless, roothide)",
+      "softwareVersion": "1.0.9",
+      "dateModified": "2026-11-21",
       "inLanguage": "en",
       "image": "https://mafu.dev/web/images/Mikkyy.png",
       "author": {
@@ -115,7 +117,7 @@
           "name": "Can I use my existing SnowBoard themes?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Existing SnowBoard themes can be used as they are. SnowBoard itself must be removed first."
+            "text": "Yes. Existing SnowBoard themes can be used as they are, and WinterBoard and Anemone themes work too. SnowBoard itself must be removed first."
           }
         },
         {
@@ -176,12 +178,24 @@
             <div class="package_info">
                 <h1 class="package_name">Mikkyy Pro</h1>
                 <p class="package_desc">Modern, lightweight interface theming engine.</p>
+                <!-- version-line:start -->
+                <p class="package_meta">v1.0.9 · <time datetime="2026-11-21">Updated Nov 2026</time> · iOS 16–17</p>
+                <!-- version-line:end -->
             </div>
             <div class="purchase">
                 <p>Price: 800JPY (≒4.99USD)</p>
                 <a href="/buy/mikkyy-pro" rel="nofollow">Buy</a>
             </div>
         </div>
+        <!-- add-repo:start -->
+        <div class="add_repo" role="group" aria-label="Add the repo">
+            <span class="add_repo_label">Add the repo</span>
+            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="Copied">Copy</button></span>
+        </div>
+        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+        <!-- add-repo:end -->
     </div>
     <div class="detail_content">
         <div class="detail_text">
@@ -214,7 +228,7 @@
             <p>
                 iPhones running iOS 16 and 17 on rootful, rootless, roothide.<br>
                 Other iOS versions are planned for a future update.<br>
-                Existing SnowBoard themes can be used as they are. SnowBoard itself must be removed first.
+                Existing SnowBoard themes can be used as they are, and WinterBoard and Anemone themes work too. SnowBoard itself must be removed first.
             </p>
 
             <h2 class="h1">Purchase</h2>
@@ -297,6 +311,24 @@
                 The master switch turns everything off and puts stock icons back, without uninstalling anything.
             </p>
 
+            <h2 class="h1">Mikkyy Pro and SnowBoard</h2>
+            <p>
+                SnowBoard is free and long-established, and Mikkyy Pro reads its themes as they are. The difference is how current each one is on iOS 16 and 17: Mikkyy Pro is made for these versions and kept light, while SnowBoard's last release is a beta from July 2024.
+            </p>
+            <table class="compare">
+                <thead><tr><th></th><th>Mikkyy Pro</th><th>SnowBoard</th></tr></thead>
+                <tbody>
+                    <tr><th>Updates</th><td>Actively updated</td><td>Last release 1.5.37-Beta4 (Jul 2024)</td></tr>
+                    <tr><th>iOS</th><td>16–17</td><td>Listed up to 17.6</td></tr>
+                    <tr><th>Jailbreaks</th><td>rootful, rootless, roothide</td><td>rootful, rootless</td></tr>
+                    <tr><th>Themes</th><td>SnowBoard, WinterBoard, Anemone</td><td>SnowBoard and other formats</td></tr>
+                    <tr><th>Price</th><td>800 JPY (free Mikkyy for app icons)</td><td>Free</td></tr>
+                </tbody>
+            </table>
+            <p class="compare_note">
+                On iOS 16, users have reported SnowBoard sending SpringBoard into safe mode, and SparkDev's changelog noted that badge theming did not work on iOS 16.x until that July 2024 beta. SnowBoard details from SparkDev's package page, checked Dec 9, 2026.
+            </p>
+
             <h2 class="h1">Refund Policy</h2>
             <p>
                 Refunds are accepted only if a user reports that the main functionality of the tweak does not work at all on iOS versions explicitly listed as supported on the website within 48 hours of purchase, and I cannot provide a fix within a reasonable amount of time. If you meet these conditions and want to request a refund, please send a message with your device information, details of the problem (with a screenshot or screen recording), and purchase information.
@@ -308,7 +340,7 @@
             <h3 class="h2">What is the difference between Mikkyy and Mikkyy Pro?</h3>
             <p>Mikkyy is free and themes app icons everywhere iOS shows them. Pro is the same engine with everything beyond app icons unlocked: system UI (Settings rows, Control Center, share sheet), the status bar, icon masks, icon badges and effects, dock themes and the icon adjustments. Installing Pro replaces the free package and keeps your settings.</p>
             <h3 class="h2">Can I use my existing SnowBoard themes?</h3>
-            <p>Yes. Existing SnowBoard themes can be used as they are. SnowBoard itself must be removed first.</p>
+            <p>Yes. Existing SnowBoard themes can be used as they are, and WinterBoard and Anemone themes work too. SnowBoard itself must be removed first.</p>
             <h3 class="h2">How many devices can one license be used on?</h3>
             <p>One license covers up to 2 devices owned by you. Licenses are not transferable or shareable.</p>
             <h3 class="h2">Can I get a refund?</h3>
@@ -337,31 +369,36 @@
                 9/10 - v1.0.4: - Fix: Custom Corner Radius did not reach the app opening and closing animation <br>
                 - Fix: apps such as Filza crashed when a row was selected in an editing list <br>
                 - Fix: the AirDrop icon in the share sheet did not follow the icon mask <br>
-                9/6 - v1.0.3: - New: iOS 16 support — Mikkyy Pro was iOS 17 only until now <br>
-                - Fix: a theme's static Clock icon was not used <br>
-                - Fix: a black edge showed around the icon while opening and closing apps such as the Clock <br>
-                - Fix: Data Collection did not collect the <code>UIImages</code> glyphs correctly <br>
-                - Fix: Home Screen scrolling became slow with some themes <br>
-                - Fix: some of the tweak's settings did not take effect <br>
-                9/2 - v1.0.2: - New: data collection mode for theme authors — writes every themeable image out as a ready-to-paint theme skeleton, matching SnowBoard's collector layout <br>
-                - New: the live Calendar icon's date text now supports size and position adjustment <br>
-                - New: compatibility for themes whose folder is named with a short bundle name <br>
-                - Improved: themed glyphs are sharper and rendered at the correct size <br>
-                - Improved: status bar theming, including the battery <br>
-                - Improved: theming of the Settings row icons and the share sheet icons <br>
-                - Improved: the Clock icon now receives icon effects and Custom Icon Size like the other icons <br>
-                - Improved: small-icon scaling and icon drawing performance <br>
-                - Fix: themed glyph colours across light and dark appearance <br>
-                - Fix: themed glyphs now fit correctly inside the stock symbol box <br>
-                - Fix: unintended theming of some Lock Screen glyphs <br>
-                8/22 - v1.0.1: - New: icon badge support — a theme that ships badge artwork replaces the red count bubble <br>
-                - New: icon effect support — a theme's overlay, underlay, and shadow artwork is drawn with every Home Screen icon <br>
-                - New: the theme folder is created on install when it does not exist <br>
-                - Added a compatibility layer for older themes that name their passcode art <code>&lt;digit&gt;Passcode</code> <br>
-                - Fix: the dialler's call button was not themed <br>
-                - Fix: a potential crash in status bar theming on dual-SIM devices <br>
-                8/21 - v1.0.0: First release<br>
             </p>
+            <details class="changelog_older">
+                <summary>Show older versions</summary>
+                <p>
+                    9/6 - v1.0.3: - New: iOS 16 support — Mikkyy Pro was iOS 17 only until now <br>
+                    - Fix: a theme's static Clock icon was not used <br>
+                    - Fix: a black edge showed around the icon while opening and closing apps such as the Clock <br>
+                    - Fix: Data Collection did not collect the <code>UIImages</code> glyphs correctly <br>
+                    - Fix: Home Screen scrolling became slow with some themes <br>
+                    - Fix: some of the tweak's settings did not take effect <br>
+                    9/2 - v1.0.2: - New: data collection mode for theme authors — writes every themeable image out as a ready-to-paint theme skeleton, matching SnowBoard's collector layout <br>
+                    - New: the live Calendar icon's date text now supports size and position adjustment <br>
+                    - New: compatibility for themes whose folder is named with a short bundle name <br>
+                    - Improved: themed glyphs are sharper and rendered at the correct size <br>
+                    - Improved: status bar theming, including the battery <br>
+                    - Improved: theming of the Settings row icons and the share sheet icons <br>
+                    - Improved: the Clock icon now receives icon effects and Custom Icon Size like the other icons <br>
+                    - Improved: small-icon scaling and icon drawing performance <br>
+                    - Fix: themed glyph colours across light and dark appearance <br>
+                    - Fix: themed glyphs now fit correctly inside the stock symbol box <br>
+                    - Fix: unintended theming of some Lock Screen glyphs <br>
+                    8/22 - v1.0.1: - New: icon badge support — a theme that ships badge artwork replaces the red count bubble <br>
+                    - New: icon effect support — a theme's overlay, underlay, and shadow artwork is drawn with every Home Screen icon <br>
+                    - New: the theme folder is created on install when it does not exist <br>
+                    - Added a compatibility layer for older themes that name their passcode art <code>&lt;digit&gt;Passcode</code> <br>
+                    - Fix: the dialler's call button was not themed <br>
+                    - Fix: a potential crash in status bar theming on dual-SIM devices <br>
+                    8/21 - v1.0.0: First release<br>
+                </p>
+            </details>
         </div>
     </div>
 </div>

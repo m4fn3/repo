@@ -4,7 +4,9 @@
     python3 tools/site.py check            # validate every page; exit 1 on any error
     python3 tools/site.py build            # regenerate sitemap.xml, the Guides part of llms.txt,
                                            # the guide hub list, the tweak lists (/tweak/ and the
-                                           # language tops), related-guide boxes and footer nav
+                                           # language tops), related-guide boxes, and on tweak pages
+                                           # the version line, the add-repo row and the JSON-LD
+                                           # softwareVersion/dateModified (from tools/releases.json)
     python3 tools/site.py new <slug> --title "..." --description "..."
                                            # new draft guide guide/<slug>/index.html from guide/_template/
 
@@ -57,6 +59,7 @@ TEMPLATE = ROOT / GUIDE_DIR / "_template" / "index.html"
 TWEAK_DIR = "tweak"                                        # /tweak/<slug>/ (no /tweak/ list page: the home is the list)
 REDIRECTS_FILE = ROOT / "tools" / "redirects.json"
 BUY_LINKS_FILE = ROOT / "tools" / "buy-links.json"   # /buy/<slug> -> Ko-fi (served by the Worker, counted in its log)
+RELEASES_FILE = ROOT / "tools" / "releases.json"     # latest version, its publish date and support text per tweak
 LANGS = ["en", "ja", "zh-Hans", "zh-Hant"]                 # order of the footer language links
 LANG_DIR = {"en": "", "ja": "ja/", "zh-Hans": "zh-hans/", "zh-Hant": "zh-hant/"}
 TWEAK_ORDER = ["mikkyy-pro", "myrtle", "k2geisland", "k2gecamen", "k2ge3air", "k2ge3"]
@@ -87,16 +90,24 @@ ARTICLE_TYPES = {"Article", "TechArticle", "BlogPosting", "NewsArticle"}
 LABELS = {  # UI words for generated parts, per page language
     "en": {"related": "Related guides", "home": "Home", "guides": "Guides",
            "language": "Language",
-           "more": "Other tweaks", "en_page": "English", "top": "top page"},
+           "more": "Other tweaks", "en_page": "English", "top": "top page",
+           "add_repo": "Add the repo", "copy": "Copy", "copied": "Copied", "updated": "Updated {m} {y}",
+           "discontinued": "Discontinued", "older": "Show older versions"},
     "ja": {"related": "関連ガイド", "home": "ホーム", "guides": "ガイド",
            "language": "言語",
-           "more": "ほかの tweak", "en_page": "英語", "top": "トップページ"},
+           "more": "ほかの tweak", "en_page": "英語", "top": "トップページ",
+           "add_repo": "リポジトリを追加", "copy": "コピー", "copied": "コピーしました", "updated": "{y}年{n}月更新",
+           "discontinued": "更新終了", "older": "以前のバージョンを表示"},
     "zh-Hans": {"related": "相关指南", "home": "首页", "guides": "指南",
            "language": "语言",
-                "more": "其他插件", "en_page": "英文", "top": "首页"},
+                "more": "其他插件", "en_page": "英文", "top": "首页",
+                "add_repo": "添加软件源", "copy": "复制", "copied": "已复制", "updated": "{y}年{n}月更新",
+                "discontinued": "已停止更新", "older": "显示更早的版本"},
     "zh-Hant": {"related": "相關指南", "home": "首頁", "guides": "指南",
            "language": "語言",
-                "more": "其他插件", "en_page": "英文", "top": "首頁"},
+                "more": "其他插件", "en_page": "英文", "top": "首頁",
+                "add_repo": "新增軟體源", "copy": "複製", "copied": "已複製", "updated": "{y}年{n}月更新",
+                "discontinued": "已停止更新", "older": "顯示更早的版本"},
 }
 LANG_NAMES = {"en": "English", "ja": "日本語", "zh-Hans": "简体中文", "zh-Hant": "繁體中文"}
 MARKER_RE = re.compile(r"<!-- ([\w:-]+):start -->.*?<!-- \1:end -->", re.S)
@@ -622,6 +633,78 @@ def render_tweak_itemlist(pg: Page, products: list[dict]) -> str:
     return '<script type="application/ld+json">\n' + json.dumps(data, ensure_ascii=False, indent=2) + "\n</script>"
 
 
+def read_releases() -> dict[str, dict]:
+    if not RELEASES_FILE.exists():
+        return {}
+    return {k: v for k, v in json.loads(RELEASES_FILE.read_text(encoding="utf-8")).items() if not k.startswith("_")}
+
+
+def vkey(v: str) -> tuple:
+    return tuple(int(x) if x.isdigit() else x for x in re.split(r"[.\-~+]", v))
+
+
+def packages_latest() -> dict[str, str]:
+    """Highest Version of every package in the repo's Packages file."""
+    out: dict[str, str] = {}
+    path = ROOT / "Packages"
+    if not path.exists():
+        return out
+    for blk in path.read_text(encoding="utf-8", errors="ignore").split("\n\n"):
+        p = re.search(r"^Package: *(\S+)", blk, re.M)
+        v = re.search(r"^Version: *(\S+)", blk, re.M)
+        if p and v and (p.group(1) not in out or vkey(v.group(1)) > vkey(out[p.group(1)])):
+            out[p.group(1)] = v.group(1)
+    return out
+
+
+def render_version_line(pg: Page, rel: dict | None) -> str:
+    """The small line under the product name: version · updated month · support."""
+    if not rel:
+        return ""
+    lb = labels(lang_of(pg))
+    parts = [f'v{html.escape(rel["version"])}']
+    if rel.get("date"):
+        d = dt.date.fromisoformat(rel["date"])
+        text = lb["updated"].format(m=d.strftime("%b"), y=d.year, n=d.month)
+        parts.append(f'<time datetime="{rel["date"]}">{text}</time>')
+    parts.append(html.escape(rel["compat"], quote=False) if rel.get("compat") else lb["discontinued"])
+    return '<p class="package_meta">' + " · ".join(parts) + "</p>"
+
+
+def render_add_repo(pg: Page) -> str:
+    """Add-the-repo row under the Buy area: Sileo / Zebra buttons and the copyable source URL."""
+    lb = labels(lang_of(pg))
+    src = REPO_SOURCE_URL
+    img = lambda name: rel_link(pg.rel, f"web/images/{name}")
+    return "\n".join([
+        f'<div class="add_repo" role="group" aria-label="{lb["add_repo"]}">',
+        f'    <span class="add_repo_label">{lb["add_repo"]}</span>',
+        f'    <a class="add_repo_btn" href="sileo://source/{src}"><img src="{img("Sileo.webp")}" alt="" width="20" height="20">Sileo</a>',
+        f'    <a class="add_repo_btn" href="zbra://sources/add/{src}"><img src="{img("Zebra.webp")}" alt="" width="20" height="20">Zebra</a>',
+        f'    <span class="add_repo_src"><code>{src}</code><button type="button" class="add_repo_copy" data-url="{src}" data-done="{lb["copied"]}">{lb["copy"]}</button></span>',
+        '</div>',
+        "<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');"
+        "if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;"
+        "b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>",
+    ])
+
+
+def sync_app_ld(raw: str, rel: dict | None) -> str:
+    """softwareVersion / dateModified of the SoftwareApplication node, right after operatingSystem."""
+    nl = "\r\n" if "\r\n" in raw else "\n"
+    raw = re.sub(r'[ \t]*"(?:softwareVersion|dateModified)": "[^"\n]*",\r?\n', "", raw)
+    if not rel:
+        return raw
+    m = re.search(r'^([ \t]*)"operatingSystem": "[^"\n]*",\r?\n', raw, re.M)
+    if not m:
+        return raw
+    ind = m.group(1)
+    add = f'{ind}"softwareVersion": "{rel["version"]}",{nl}'
+    if rel.get("date"):
+        add += f'{ind}"dateModified": "{rel["date"]}",{nl}'
+    return raw[: m.end()] + add + raw[m.end():]
+
+
 def read_buy_links() -> dict[str, str]:
     if not BUY_LINKS_FILE.exists():
         return {}
@@ -640,10 +723,16 @@ def build_outputs(pages: list[Page]) -> tuple[dict[Path, str], dict]:
     guides = guide_meta(pages)
     products = product_meta(pages)
     hub_rel = f"{GUIDE_DIR}/index.html"
+    releases = read_releases()
 
     # 1) marker blocks inside pages
     for pg in pages:
         raw = pg.raw
+        if pg.is_product and pg.tweak_slug:
+            rel = releases.get(pg.tweak_slug)
+            raw = replace_block(raw, "version-line", render_version_line(pg, rel))
+            raw = replace_block(raw, "add-repo", render_add_repo(pg))
+            raw = sync_app_ld(raw, rel)
         raw = replace_block(raw, "lang-notice", render_lang_notice(pg))
         raw = replace_block(raw, "site-header", render_site_header(pg))
         if pg.is_product:
@@ -775,6 +864,19 @@ def check_page(pg: Page, pages_by_url: dict[str, Page], r: Report):
             if 0 <= pos < ga_pos:
                 r.err(w, f"GA4 tag is not at the top of <head> (found {marker} before it)")
                 break
+
+    # zoom must stay possible
+    for m in pg.p.metas:
+        if m.get("name") == "viewport" and re.search(r"user-scalable\s*=\s*no|maximum-scale", m.get("content", "")):
+            r.err(w, "viewport blocks zooming (user-scalable=no / maximum-scale): use width=device-width, initial-scale=1")
+    # screenshots need real alt text, not "screenshot 3"
+    for m in re.finditer(r'<img\b[^>]*\balt="([^"]*)"', pg.raw):
+        if re.search(r"(?i)screenshot \d|スクリーンショット ?\d|截图 ?\d|截圖 ?\d", m.group(1)):
+            r.err(w, f"placeholder alt text: {m.group(1)!r} (describe what the image shows)")
+    if pg.is_product and pg.tweak_slug:
+        for marker in ("version-line", "add-repo"):
+            if f"<!-- {marker}:start -->" not in pg.raw:
+                r.err(w, f"product page without the <!-- {marker}:start/end --> block")
 
     # title / description / h1
     if len(pg.p.titles) != 1 or not pg.p.titles[0]:
@@ -1025,6 +1127,23 @@ def run_check() -> int:
             r.err(pg.rel, f"<html lang={lang_of(pg)}> but the folder says {expected}")
         if pg.tweak_slug in LINE_TWEAKS and lang_of(pg) in NO_LINE_LANGS:
             r.err(pg.rel, "LINE tweak page in a language where LINE is not available (decision 2026-12-09)")
+
+    # tools/releases.json: one entry per tweak, version = the newest in Packages
+    releases = read_releases()
+    latest = packages_latest()
+    for slug in sorted({pg.tweak_slug for pg in pages if pg.is_product and pg.tweak_slug}):
+        rel = releases.get(slug)
+        if not rel:
+            r.err("tools/releases.json", f"no entry for {slug}")
+            continue
+        if latest.get(rel.get("package", "")) != rel.get("version"):
+            r.err("tools/releases.json", f"{slug}: version {rel.get('version')} but Packages has "
+                  f"{latest.get(rel.get('package', ''))} for {rel.get('package')} (update version and date)")
+        if rel.get("date"):
+            try:
+                dt.date.fromisoformat(rel["date"])
+            except ValueError:
+                r.err("tools/releases.json", f"{slug}: date {rel['date']!r} is not YYYY-MM-DD")
 
     # generated parts are up to date
     outputs, new_state = build_outputs(pages)
