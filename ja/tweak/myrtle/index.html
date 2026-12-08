@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Myrtle – マルチタスク・小窓の脱獄 Tweak（iOS 15〜26）</title>
+    <meta name="description" content="Myrtle は、アプリの切り替え・フローティングウィンドウ・システム操作を画面端からの 1 回のジェスチャーにまとめる脱獄 Tweak です。iOS 15〜26（rootless・roothide）対応。1000円。">
+    <link rel="canonical" href="https://mafu.dev/ja/tweak/myrtle/">
+    <link rel="alternate" hreflang="en" href="https://mafu.dev/tweak/myrtle/">
+    <link rel="alternate" hreflang="ja" href="https://mafu.dev/ja/tweak/myrtle/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://mafu.dev/zh-hans/tweak/myrtle/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://mafu.dev/zh-hant/tweak/myrtle/">
+    <link rel="alternate" hreflang="x-default" href="https://mafu.dev/tweak/myrtle/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="mafu's repo">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:url" content="https://mafu.dev/ja/tweak/myrtle/">
+    <meta property="og:title" content="Myrtle – マルチタスク・小窓の脱獄 Tweak（iOS 15〜26）">
+    <meta property="og:description" content="Myrtle は、アプリの切り替え・フローティングウィンドウ・システム操作を画面端からの 1 回のジェスチャーにまとめる脱獄 Tweak です。iOS 15〜26（rootless・roothide）対応。1000円。">
+    <meta property="og:image" content="https://mafu.dev/web/images/Myrtle.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Myrtle – マルチタスク・小窓の脱獄 Tweak（iOS 15〜26）">
+    <meta name="twitter:description" content="Myrtle は、アプリの切り替え・フローティングウィンドウ・システム操作を画面端からの 1 回のジェスチャーにまとめる脱獄 Tweak です。iOS 15〜26（rootless・roothide）対応。1000円。">
+    <meta name="twitter:image" content="https://mafu.dev/web/images/Myrtle.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mafu.dev/ja/tweak/myrtle/#app",
+      "name": "Myrtle",
+      "description": "Myrtle は、アプリの切り替え・フローティングウィンドウ・システム操作を画面端からの 1 回のジェスチャーにまとめる脱獄 Tweak です。iOS 15〜26（rootless・roothide）対応。1000円。",
+      "url": "https://mafu.dev/ja/tweak/myrtle/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "iOS 15〜iOS 26（脱獄：rootless、roothide）",
+      "softwareVersion": "1.5.2",
+      "dateModified": "2026-11-20",
+      "inLanguage": "ja",
+      "image": "https://mafu.dev/web/images/Myrtle.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://mafu.dev/#person",
+        "name": "mafu",
+        "alternateName": "m4fn3",
+        "url": "https://mafu.dev/",
+        "sameAs": [
+          "https://github.com/m4fn3",
+          "https://twitter.com/m4fn3"
+        ]
+      },
+      "screenshot": [
+        "https://mafu.dev/web/images/Myrtle_preview1.png",
+        "https://mafu.dev/web/images/Myrtle_preview2.png",
+        "https://mafu.dev/web/images/Myrtle_preview3.png",
+        "https://mafu.dev/web/images/Myrtle_preview4.png",
+        "https://mafu.dev/web/images/Myrtle_preview5.png"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "1000",
+        "priceCurrency": "JPY",
+        "url": "https://ko-fi.com/s/48b067ed20",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "mafu's repo",
+          "item": "https://mafu.dev/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Myrtle",
+          "item": "https://mafu.dev/ja/tweak/myrtle/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mafu.dev/ja/tweak/myrtle/#faq",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Myrtle はどの iOS バージョンと脱獄に対応していますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "rootless または roothide で脱獄した iOS 15〜26 の iPhone に対応しています。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Myrtle では何ができますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "アプリの切り替え、フローティングウィンドウ、システム操作を画面端からの 1 回のジェスチャーにまとめ、今の画面を離れずに作業を続けられます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Myrtle は iPad で使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。Myrtle は iPhone 用で、iPad には対応していません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "1 つのライセンスで何台の端末に使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "返金はできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "サイトで対応と明記している iOS バージョンで Tweak の主な機能がまったく動かず、購入から 48 時間以内にご連絡いただき、妥当な期間内に修正を提供できない場合に限り、返金をお受けします。"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="../../../web/css/style.css"/>
+    <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="../../../web/images/favicon.ico"/>
+    <link rel="icon" type="image/png" sizes="192x192" href="../../../web/images/icon-192.png"/>
+    <link rel="apple-touch-icon" href="../../../web/images/apple-touch-icon.png"/>
+</head>
+<body>
+<!-- site-header:start -->
+<header class="site_head">
+    <nav class="site_head_nav" aria-label="Site">
+        <a class="site_head_home" href="../../"><img src="../../../web/images/home-64.png" alt="" width="22" height="22">ホーム</a>
+        <a href="../../../guide/">ガイド</a>
+    </nav>
+    <div class="site_head_right">
+        <details class="lang_menu">
+            <summary aria-label="言語: 日本語"><svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>JA</span></summary>
+            <ul>
+                <li><a href="../../../tweak/myrtle/" hreflang="en" lang="en">English</a></li>
+                <li><a href="./" hreflang="ja" lang="ja" aria-current="true">日本語</a></li>
+                <li><a href="../../../zh-hans/tweak/myrtle/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+                <li><a href="../../../zh-hant/tweak/myrtle/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+            </ul>
+        </details>
+        <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3" aria-label="Twitter"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3" aria-label="GitHub"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+    </div>
+</header>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>
+<!-- site-header:end -->
+<div class="detail">
+    <div class="detail_title">
+        <div class="package">
+            <img src="../../../web/images/Myrtle.png" alt="Myrtle のアイコン">
+            <div class="package_info">
+                <h1 class="package_name">Myrtle</h1>
+                <p class="package_desc">画面端のジェスチャー 1 つで、究極のマルチタスク。</p>
+                <!-- version-line:start -->
+                <p class="package_meta">v1.5.2 · <time datetime="2026-11-20">2026年11月更新</time> · iOS 15–26</p>
+                <!-- version-line:end -->
+            </div>
+            <div class="purchase">
+                <p>価格: 1000円（≒5.99USD）</p>
+                <a href="/buy/myrtle" rel="nofollow">購入</a>
+            </div>
+        </div>
+        <!-- add-repo:start -->
+        <div class="add_repo" role="group" aria-label="リポジトリを追加">
+            <span class="add_repo_label">リポジトリを追加</span>
+            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="コピーしました">コピー</button></span>
+        </div>
+        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+        <!-- add-repo:end -->
+    </div>
+    <div class="detail_content">
+        <div class="detail_text">
+            <p>Myrtle は、アプリの切り替え、フローティングウィンドウ、システム操作を画面端からの 1 回のジェスチャーにまとめた Tweak です。今の画面を離れずに、そのまま次の作業へ移れます。rootless または roothide で脱獄した iOS 15〜26 の iPhone で動作します。</p>
+
+            <div class="detail_preview_box">
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview1.png" alt="アプリとシステム操作が並ぶ、Myrtle の半円形のエッジセレクター">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview2.png" alt="別のアプリの上にウィンドウで開いた SNS アプリ">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview3.png" alt="アルファベット順のアプリランチャーとキーボードの横に出したフローティングウィンドウ">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview4.png" alt="アルファベット順のアプリランチャーの上に固定した動画のウィンドウ">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview5.png" alt="横画面でのフローティングウィンドウとキーボードの表示">
+                </div>
+            </div>
+
+            <h2 class="h1">対応環境</h2>
+            <p>
+                rootless または roothide で脱獄した iOS 15〜26 の iPhone。<br>
+                iPad には対応していません。
+            </p>
+
+            <h2 class="h1">購入</h2>
+            <p>
+                上の「購入」ボタンから購入ページを開き、購入内容をよくご確認ください。<br>
+                PayPal とクレジットカードでお支払いいただけます。<br>
+                * 支付宝（Alipay）など中国の決済方法をご希望の場合は、正規代理人（WeChat: henan-0318）からご購入ください（少額の手数料がかかります）。<br>
+            </p>
+            <h2 class="h1">使い方</h2>
+            <p>
+                1. ライセンスを購入し、ライセンスキーをコピーします。<br>
+                2. <a href="../../" target="_blank">このリポジトリ</a>を追加し、Myrtle をインストールします。<br>
+                3. 設定アプリから Myrtle を開きます。<br>
+                4. ライセンスキーを入力して、Myrtle を有効化（ライセンス認証）します。<br>
+                * アップデートのあとは有効化をやり直す必要がありますが、キーをもう一度入力する必要はありません。<br>
+                5. 「Main Settings」で好みの動作を選びます。<br>
+                * 有効化でお困りの場合は、Twitter の @m4fn3 またはメール（m4fn3q@gmail.com）までご連絡ください。<br>
+                * 1 つのライセンスで、ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。
+            </p>
+
+            <h2 class="h1">機能</h2>
+            <p>Myrtle は、軽快な 1 ウィンドウのマルチタスクとして使うことも、複数のアプリを同時に使いたいときにマルチウィンドウモードを有効にすることもできます。エッジセレクターから、お気に入りのアプリや毎日使うシステム操作もすぐに呼び出せます。</p>
+            <h3 class="h2">美しいエッジハンドル</h3>
+            <p>
+                画面の左右どちらかの端に軽いハンドルを置き、横方向のジェスチャー 1 回で Myrtle を開きます。<br>
+                邪魔なときは上下に動かせるほか、スクリーンショットや画面収録に写らないようにもできます。<br>
+                文字の入力中は、ハンドルが自動でキーボードを避けます。<br>
+                タップと長押しにそれぞれ別の操作を割り当てられます。最後のウィンドウを開く・閉じる、ウィンドウを固定する、全画面とウィンドウのアプリを入れ替える、ウィンドウのアプリを全画面にする、などです。
+            </p>
+            <h3 class="h2">半円形のアプリセレクター</h3>
+            <p>
+                お気に入りのアプリ、最近使ったアプリ、毎日使う操作を並べてセレクターを作れます。<br>
+                内側のリングの半径、リングの間隔、アイコンのサイズ、外側のリングほどアイコンを小さくするかどうかを調整できます。<br>
+                アルファベット順のアプリピッカーを開き、縦にスライドして文字を、横にスライドしてアプリを選べます。<br>
+                ショートカットの実行、URL を開く、スクリーンショット、画面収録の開始、コントロールセンターや通知センターを開く、モバイルデータ通信の切り替え、スライダーでの明るさ・音量の調整、Snapper 3 やクリップボード履歴を開く、K2gecamen など対応するほかの Tweak の呼び出しができます。<br>
+                中央ボタンのスタイルは Basic・Quick・Quick（Reverse）の 3 つで、通常の選択でアプリを全画面で開くかウィンドウで開くかを選べます。選びやすくするホバープレビューも使えます（任意）。
+            </p>
+            <h3 class="h2">フローティングウィンドウ</h3>
+            <p>
+                1 ウィンドウモード（おすすめ）とマルチウィンドウモードから選べます。<br>
+                <br>
+                1 ウィンドウモードでは、1 つのフローティングウィンドウをすばやく呼び出せます。中のアプリはいつでも切り替えられ、1 つのアプリを独立して固定し、その横にもう 1 つのウィンドウを開くこともできます（画面に出せるアプリは最大 2 つ）。<br>
+                ウィンドウは直接動かしたりサイズを変えたりでき、ハンドルをスワイプすると画面上部の隅に吸着します。ウィンドウのサイズ、位置の記憶、角の丸み、キーボードの位置、回転したときの動作を設定できます。<br>
+                動かしてもウィンドウが画面の外に出ないようにしたり、ロックして解除したあとも固定したウィンドウを残したり、縦画面・横画面のどちらでもキーボードをウィンドウの外に出して使ったりできます。<br>
+                <br>
+                マルチウィンドウモードでは、それぞれ別に動かす・サイズを変える・閉じることができる独立したウィンドウを複数開けます。<br>
+                マルチウィンドウモードだけは、Havoc の <a href="https://havoc.app/package/aerial">Aerial by uz.ra</a> が必要です。1 ウィンドウモードには Aerial は要りません。<br>
+                Aerial そのものが原因の不具合は、Myrtle のサポートの対象外です。<br>
+            </p>
+            <h3 class="h2">システムとの連携</h3>
+            <p>
+                ユニバーサルリンク、共有されたファイル、AirDrop の受け取り先、通知を、そのままフローティングウィンドウで開けます。<br>
+                指定した時間内に通知を送ってきたアプリを、セレクターで優先して出すこともできます。
+            </p>
+            <h3 class="h2">16:9 のアスペクト比に対応</h3>
+            <p>
+                1 ウィンドウモードでは、動画を見るときや画面を広く使いたいときに、コンパクトな 16:9 のレイアウトを使えます。<br>
+                アプリごと、ウィンドウを隅に吸着させたとき、端末が横向きのときに適用できます。レイアウトが崩れるアプリは除外できます。
+            </p>
+            <h2 class="h1">ほかのマルチタスク Tweak との違い</h2>
+            <p>
+                多くのマルチタスク Tweak は、複数のウィンドウを同時に開いておく使い方を前提にしていて、Stage Manager に近い形です。Myrtle は使い心地を軸に作られています。画面の端からスワイプしてアプリを選ぶと、今の画面の上に 1 つのフローティングウィンドウで開き、しまうのも同じくらい一瞬です。ねらって押す必要のある小さなウィンドウのボタンは無く、簡単なジェスチャーをいくつか覚えれば、指のアクロバティックな動きは要りません。<br>
+                1 ウィンドウモードで表示されるフローティングウィンドウは最大 2 つです（使っているウィンドウと、固定した場合はもう 1 つ）。もっと必要なときは、マルチウィンドウモード（Aerial が必要）を使えます。<br>
+                また Myrtle は、多くのマルチタスク Tweak が対応していないことにも対応しています。中のアプリに合わせてウィンドウが自動で回転し、ユニバーサルリンクや通知はそのままウィンドウで開き、動画にはコンパクトな 16:9 のウィンドウを使えます。
+            </p>
+            <h2 class="h1">仕様</h2>
+            <h3 class="h2">中央ボタンのスタイル</h3>
+            <p>
+                Basic モード：中央ボタンは、アプリを選んだときに全画面で開くかウィンドウで開くかを切り替えるスイッチです（中央のアイコンが今の状態を表します）。<br>
+                    - 中央ボタンを長押しして離すと、最後にウィンドウで開いていたアプリを開きます（「ウィンドウで開く」状態のときのみ）。<br>
+                <br>
+                Quick モード：中央ボタンで、最後にウィンドウで開いていたアプリを開きます。<br>
+                    - アプリを選ぶと、全画面で開きます。<br>
+                    - 中央ボタンを押したままアプリを選ぶと、直接ウィンドウで開きます。<br>
+                <br>
+                Quick モード（Reverse）：中央ボタンで、最後にウィンドウで開いていたアプリを開きます。<br>
+                    - アプリを選ぶと、直接ウィンドウで開きます。<br>
+                    - 中央ボタンを押したままアプリを選ぶと、全画面で開きます。<br>
+                    - 中央ボタンを長押しして離すと、最後にウィンドウで開いていたアプリを全画面で開きます。<br>
+                <br>
+                3 つのモードに共通の動作：<br>
+                    - すでにウィンドウでアプリを開いているときは、状態に関係なく、選んだアプリはウィンドウで開き、中央ボタンはウィンドウを閉じるボタンになります。<br>
+                    - 開いているアプリが画面上部の隅に吸着しているときは、状態に関係なく、選んだアプリは全画面で開きます。<br>
+                    - 中央の閉じるボタンを長押しして離すと、今ウィンドウで開いているアプリを全画面で開きます（1 ウィンドウモードのみ）。<br>
+                <br>
+                中央ボタンを長押しの操作が働くところまで押し続けると、触覚フィードバックでお知らせします。この時間は「Selector Settings」で調整できます。慣れるまでは短くしないことをおすすめします。意図せず操作が働いてしまうことがあります。
+            </p>
+            <h2 class="h1">返金ポリシー</h2>
+            <p>
+                購入から 48 時間以内に、サイトで対応と明記している iOS バージョンで Tweak の主な機能がまったく動かないとご連絡いただき、かつ私が妥当な期間内に修正を提供できない場合に限り、返金をお受けします。この条件に当てはまり返金を希望される場合は、端末の情報、問題の詳細（スクリーンショットまたは画面収録）、購入情報を添えてご連絡ください。
+            </p>
+            <h2 class="h1" id="faq">よくある質問</h2>
+            <h3 class="h2">Myrtle はどの iOS バージョンと脱獄に対応していますか？</h3>
+            <p>rootless または roothide で脱獄した iOS 15〜26 の iPhone に対応しています。</p>
+            <h3 class="h2">Myrtle では何ができますか？</h3>
+            <p>アプリの切り替え、フローティングウィンドウ、システム操作を画面端からの 1 回のジェスチャーにまとめ、今の画面を離れずに作業を続けられます。</p>
+            <h3 class="h2">Myrtle は iPad で使えますか？</h3>
+            <p>いいえ。Myrtle は iPhone 用で、iPad には対応していません。</p>
+            <h3 class="h2">1 つのライセンスで何台の端末に使えますか？</h3>
+            <p>ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。</p>
+            <h3 class="h2">返金はできますか？</h3>
+            <p>サイトで対応と明記している iOS バージョンで Tweak の主な機能がまったく動かず、購入から 48 時間以内にご連絡いただき、妥当な期間内に修正を提供できない場合に限り、返金をお受けします。</p>
+
+            <h2 class="h1">更新履歴</h2>
+            <p>
+                11/20 - v1.5.2: - 修正：Snapper3 の操作を繰り返し使うと SpringBoard がクラッシュする問題 <br>
+                11/19 - v1.5.1: - 修正：iOS 16・17 で、ウィンドウ内のアプリに Face ID の確認が出続ける問題 <br>
+                - 修正：iOS 26 で、ウィンドウ内のアプリのカメラ <br>
+                8/15 - v1.5.0: - 新機能：iOS 26 に対応 <br>
+                - 修正：iOS 26 で、システムがシーンをバックグラウンドに移したときにウィンドウ内のアプリが真っ白になる問題 <br>
+                - 修正：iOS 18 以降で、横画面への追従が効かない問題 <br>
+                - 修正：iOS 26 で、アプリを開くと SpringBoard がクラッシュする問題 <br>
+                - 修正：iOS 26 で、設定画面のアイコンが大きすぎる問題 <br>
+                7/30 - v1.4.1: - 新機能：中央ボタンのスタイルに Quick モード（Reverse）を追加。アプリを選ぶと直接ウィンドウで開き、中央ボタンを押したままアプリを選ぶと全画面で開きます。中央ボタンを長押しして離すと、最後にウィンドウで開いていたアプリを全画面で開きます。 <br>
+                - 新機能：ウィンドウを動かすときに画面の外に出ないよう、移動範囲を制限するオプションを追加 <br>
+                - 修正：状況によって、リスプリングするまでウィンドウの吸着が知らないうちに無効になる問題（v1.3.6 からの不具合） <br>
+                5/9 - v1.4.0: - 新機能：アルファベット順のアプリランチャーを追加。縦にスライドして a〜z を、横にスライドしてアプリを選びます。音量スライダーと同じように、セレクターで項目を長押しするとメニューに入ります。 <br>
+                - 新機能：ハンドルのタップ・長押しに割り当てる操作を設定可能に（全画面とウィンドウのアプリの入れ替え、ウィンドウのアプリを全画面で開く など）<br>
+            </p>
+            <details class="changelog_older">
+                <summary>以前のバージョンを表示</summary>
+                <p>
+                    5/2 - v1.3.7: - 改善：最前面のアプリの検出を改善し、次の既知の問題を解消 <br>
+                    1. すでにウィンドウで開いているアプリを全画面で開いても、ウィンドウが閉じない <br>
+                    2. 固定したウィンドウで開いているアプリを通常のウィンドウで開いても、ウィンドウが閉じない <br>
+                    3. 全画面でアプリをコールドスタートしてすぐ閉じると、最近使ったアプリに記録されない <br>
+                    - 新機能：モバイルデータ通信の切り替え <br>
+                    4/18 - v1.3.6: - 修正：リスプリング後に音量スライダーが 0 に戻る問題 <br>
+                    - 修正：新しいアニメーションで生じた不具合 <br>
+                    - 1. アプリを開いた・入れ替えた直後にウィンドウを吸着させると、ウィンドウがおかしな動きをすることがある <br>
+                    - 2. 時計や TrollStore など一部のアプリをコールドスタートすると、起動アニメーションの直後にウィンドウが閉じる <br>
+                    - 3. 上記のアプリを再読み込みすると、ウィンドウが想定外の動きをする <br>
+                    4/11 - v1.3.5: v1.3.4 で生じた問題の修正 <br>
+                    - 修正：アプリを開くときに、SpringBoard がまれにクラッシュする問題<br>
+                    - 修正：アニメーションのスイッチの値が正しく反映されない問題<br>
+                    - 修正：起動アニメーションの間、ウィンドウの吸着が無効になる問題<br>
+                    4/11 - v1.3.4: - 新機能：アイコンのサイズを変更可能に <br>
+                    - 新機能：画面の明るさ・音量を調整する操作を追加。アイコンを長押しするとスライダーが開きます。 <br>
+                    - 改善：ウィンドウ操作のアニメーションをより滑らかに。その他の設定（misc）で、以前のすばやいアニメーションに戻すこともできます。 <br>
+                    - 新機能：Snapper3 の履歴を開く操作を追加 <br>
+                    4/5 - v1.3.3: - 新機能：リングの半径とリングの間隔を変更可能に。アイコンのサイズをそろえることもできます。 <br>
+                    - 改善：端末を回転させてもウィンドウを残せるように！ <br>
+                    - 改善：端末のロックを解除したあとも、固定したウィンドウを残すオプションを追加 <br>
+                    - 修正：ウィンドウを吸着させた状態でアプリが横画面になったとき、ウィンドウの幅を正しく制限するように <br>
+                    - 修正：Tweak の設定画面で、一部の項目がずれる問題 <br>
+                    4/3 - v1.3.2: - 1 ウィンドウモードの新機能：ハンドルを長押しして、特定のアプリを 1 つだけ独立して固定・固定解除できるようになりました！ 動画をウィンドウで再生して、画面に別に置いておくときに便利です（つまり、同時に最大 2 つのウィンドウを表示できます）。 <br>
+                    - 起動アニメーションの背景色が、アプリに合った正しい色になるよう改善 <br>
+                    - ロック画面のカメラで QR コードを読み取って URL を開くと、ロック画面が閉じずにウィンドウがおかしくなる問題と、コントロールセンターのモジュールから一部のアプリを開くとコントロールセンターが閉じない問題を修正 <br>
+                    - ウィンドウを使っているときに、まれにキーボードが出ない小さな問題を修正 <br>
+                    - 位置の記憶オプションが有効なときは、分かりやすいよう、ウィンドウのサイズのオプションを設定画面から隠すように <br>
+                    3/12 - v1.3.1: - 新しい操作：HammerIt または TransLux による全画面の翻訳とクリップボードのテキストの翻訳 <br>
+                    - 新しい操作：CopyLog・Kayoko・CopyVault でクリップボード履歴を開く（「show copylog snippets」の操作を使っている場合は、こちらに切り替えてください） <br>
+                    - ウィンドウ関連のアニメーションを少し改善 <br>
+                    - ウィンドウが開いている途中に外側をタップして閉じると、画面が真っ白になることがある小さな問題を修正 <br>
+                    - 条件によって、ウィンドウのサイズが自動で最大 90% に制限される小さな問題を修正 <br>
+                    3/7 - v1.3.0: - アプリが横画面で端末が縦画面のときに、キーボードを表示できるように。正しく表示するには、対象のアプリに MyrtleSupport を注入する必要があります。アプリと端末がどちらも横画面のときのキーボード表示にも対応。 <br>
+                    - ホームバーでアプリを切り替えると、キーボードがちらつく小さな不具合を修正 <br>
+                    - サードパーティ製キーボードの振動に対応するアプリを追加（以前お伝えした、脱獄環境に特有の制限を回避するものではありません） <br>
+                    - セレクターのアニメーションを少し改善し、より滑らかで反応よく <br>
+                    - 条件によって、ハンドルが正しくのぞかない（peek しない）問題を修正 <br>
+                    - セレクターのアニメーションを無効にして、以前の強調表示を使うオプションを追加 <br>
+                    2/28 - v1.2.6: - サードパーティ製キーボードに触覚フィードバックを追加。アプリのキーボード拡張への MyrtleSupport の注入を有効にする必要があります（アプリのプラグインへの注入に対応するかは脱獄ツールによります。それぞれの脱獄で動くかは分からないので、お問い合わせはご遠慮ください。Dopamine では動作を確認済み、nathanlr と Bootstrap は対応していないようです）。 <br>
+                    - 通知をウィンドウで開いたあと、通知を正しく閉じるように <br>
+                    - iOS 15 で強制的に開いたときも、ウィンドウにダーク／ライトの切り替えを反映 <br>
+                    - iOS 15 では、おかしな問題を避けるため、切り替えの操作で縦画面と横画面のアプリを入れ替えるときの動作を以前のものに戻しました <br>
+                    - 起動アニメーションの再生中に全画面へ切り替えると、ホームに戻ってしまうことがある小さな問題を修正 <br>
+                    - Myrtle のウィンドウを呼び出す外部 API を追加。開発者の方で、ご自身の Tweak と Myrtle の連携に興味があれば、詳しくは DM でお気軽にどうぞ。 <br>
+                    2/25 - v1.2.5: - 起動画面が終わりきる前に閉じたり全画面に切り替えたりすると、ウィンドウがおかしな位置に置かれる問題を修正 <br>
+                    - 動的なサイズ変更を改善し、より滑らかに <br>
+                    - ユニバーサルリンクのブラックリストの動作を変更： <br>
+                    1. 以前：「任意のアプリ → ブロックしたアプリ」だけを無効 <br>
+                    2. 新しい動作：「任意のアプリ → ブロックしたアプリ」と「ブロックしたアプリ → 任意のアプリ」の両方を無効 <br>
+                    ログインできないなど、ユニバーサルリンクがうまく動かないアプリがあれば、ブラックリストに追加してください。 <br>
+                    - ウィンドウが閉じている間にテーマが変わっても、システムのダーク／ライトに合わせるように <br>
+                    - アプリランチャーで Enter を押したときに、アプリを開くか、キーボードを閉じるだけにするかを選ぶオプションを追加 <br>
+                    2/24 - v1.2.4: - ショートカットにネイティブ対応！ **既存のショートカットは一度削除して追加し直す必要があります** <br>
+                    - 設定で操作のアイコンをタップして、アイコンを変えられるように <br>
+                    - 高いフレームレートに対応 <br>
+                    - 一部のアプリが起動画面でクラッシュする問題をおそらく修正 <br>
+                    - 「外側をタップしたときの操作」が OS のジェスチャーとぶつからないよう、上下に除外エリアを追加 <br>
+                    - 「ロック画面で隠す」オプションが有効なとき、ハンドルがキーボードに隠れる問題を修正 <br>
+                    2/22 - v1.2.3: - v1.2.2 で生じた不具合の修正： <br>
+                    1. 横画面のアプリをコールドスタートしたときの回転の問題を修正 <br>
+                    2. 同じアプリを開いたり切り替えたりしたときの黒い画面を修正 <br>
+                    - 横画面でのキーボードの回避をあらためて修正 <br>
+                    - 電話の通話画面を、最近使ったアプリの一覧から除外 <br>
+                    - 一部のユーザーで、起動画面の読み込み時にアプリがクラッシュする問題を修正 <br>
+                    - 全画面とウィンドウの切り替えを改善：横画面と縦画面の間の切り替えにもおそらく対応 <br>
+                    2/22 - v1.2.2: - ちゃんとした起動アニメーションが付きました！ <br>
+                    - アプリのコールドスタート中にウィンドウを吸着・サイズ変更すると、ウィンドウのレイアウトが崩れる不具合を修正 <br>
+                    - アプリを増やせるよう、4 つ目のリングを追加 <br>
+                    - 横画面でウィンドウがキーボードと重なったとき、自動でキーボードを避けないことがある問題を修正 <br>
+                    - ウィンドウのアプリを再読み込みする操作を追加 <br>
+                    - 外側をタップしたときの操作に選択肢を追加：ウィンドウを閉じる／ウィンドウを吸着（縦画面のみ） <br>
+                    - iOS 15 の横画面への追従をあらためて修正 <br>
+                    2/21 - v1.2.1: - 両側のジェスチャーを有効にせずに「外側をタップしたときの操作」を有効にすると、クラッシュする問題を修正 <br>
+                    2/21 - v1.2.0: - ウィンドウの外側をタップしたときの操作を選ぶオプションを追加：何もしない／ウィンドウを閉じる／ウィンドウを吸着 <br>
+                    - 横画面への追従を改善：WeChat や X など、別の回転の仕組みを使うアプリの中での回転にも対応（ほかにも対応するアプリがあるかもしれません） <br>
+                    - 横画面でのセーフエリアの問題を修正（常に元のセーフエリアを使うように） <br>
+                    - 端末を回転させているときなどに、ハンドルが消えたりおかしな位置に置かれたりすることがある問題を修正 <br>
+                    - 横画面でアプリランチャーがキーボードに隠れる問題をあらためて修正（iOS がまれに誤った値を返すため） <br>
+                    - ロック画面でハンドルを無効にするオプションを追加 <br>
+                    2/20 - v1.1.7: - 横画面でアプリランチャーがキーボードに隠れる問題を修正 <br>
+                    - iOS 15 で、アプリの回転への自動追従を修正 <br>
+                    - iOS 15・16.0.x で、ユニバーサルリンクでのログイン後にウィンドウを自動で閉じるとクラッシュする問題を修正 <br>
+                    - 「画面の収録からセレクターとハンドルを隠す」オプションの誤った動作を修正。ウィンドウは常に正しく収録に写るようになりました。 <br>
+                    - 横画面のアプリのコールドスタートに対応 <br>
+                    2/19 - v1.1.6: - 特定の条件で、ウィンドウの最後の位置とサイズを記憶するオプションを追加！ <br>
+                    1. 端末が縦画面でウィンドウも縦長のときは、サイズと位置を保存します。 <br>
+                    2. ウィンドウを吸着させていてウィンドウが縦長のときは、サイズを保存します。 <br>
+                    ウィンドウを画面の端や中央に置きたかった方向けでもあります。 <br>
+                    - 上スワイプの動作を変更：ウィンドウを既定の吸着位置から動かしているときは、反対の隅に吸着させるのではなく、既定の吸着位置に戻します。 <br>
+                    2/16 - v1.1.5: - ウィンドウのアプリ（16:9）を全画面で開くとレイアウトが崩れる不具合を修正（v1.1.4 で生じた問題） <br>
+                    - 下スワイプしたときの既定の位置にできる小さなすき間を修正 <br>
+                    2/15 - v1.1.4: - セレクターを開いたとき・アプリを選んだとき・中央ボタンの長押しが働いたときのアニメーションを追加 <br>
+                    - 全画面のアプリを切り替えるときに、一部のアプリが中断される問題を修正 <br>
+                    2/14 - v1.1.3: - 状況によってキーボードが反応しない問題を修正（その代わり、解決策が見つかるまでは入力欄が下に置かれなくなります） <br>
+                    - ウィンドウで開いたアプリも考えて、最近使ったアプリを自前で記録するように変更（ウィンドウで開いたアプリは引き続き App スイッチャーには出ません／セレクターにすでにあるアプリは除きます） <br>
+                    - アプリランチャーを最適化： <br>
+                    1. より確実にキーボードを自動で開く <br>
+                    2. Return キーで一番上の結果を選んで開く <br>
+                    3. 結果の並べ替えのアルゴリズムを最適化 <br>
+                    - 設定の項目の一部を並べ替え <br>
+                    2/13 - v1.1.2: - キーボードの高さに合わせて調整：16:9 のときに入力欄がキーボードに重ならないように！ ウィンドウを吸着させたときも入力欄を下に保ちます！ <br>
+                    - 「スマートな通知の開き方」オプションを追加：ウィンドウを吸着させているときやホーム画面にいるときは通知からアプリを全画面で開き、それ以外はウィンドウで開きます <br>
+                    - 見やすさを保つためにセレクターの色を調整（ライトモードにも対応） <br>
+                    - 操作を追加（画面の向きのロック／ダーク・ライトモード／Wi-Fi／位置情報サービス） <br>
+                    2/12 - v1.1.1: - ウィンドウと全画面のアプリを入れ替える操作を追加！ <br>
+                    - バックグラウンドのアプリ／再生中のアプリを終了する操作を追加 <br>
+                    - ロック画面でセレクターを開いたときに、ロック画面を自動で閉じるように <br>
+                    - 通知センターで一部のアプリの通知をタップすると想定外の動きをする問題を修正 <br>
+                    - Snapper（フリーズ）に遅延を追加 <br>
+                    - トーストの位置とサイズを調整 <br>
+                    2/10 - v1.1.0: - 効果音を鳴らすオプションを追加 <br>
+                    - アプリライブラリのデザインと色を調整 <br>
+                    - iOS 15 向けの調整 <br>
+                    1. 以前の 16:9 の対応がいくつかの不具合を起こしていたため、iOS 15 ではあらためて 16:9 を無効にしました（横画面と全画面の問題を修正） <br>
+                    2. その代わり、iOS 16 とは別の方法で部分的に対応しました。まだ完成しておらず、さらに調査が必要です。 <br>
+                    2/7 - v1.0.7: - システムのライトモードへの対応を改善（設定のアイコンとウィンドウの枠） <br>
+                    - 画面のいちばん端からのスワイプが正しく認識されないことがある不具合を修正 <br>
+                    - ウィンドウ内のアプリのカメラを修正 <br>
+                    - 操作の実行時に、触覚フィードバックを無効にする／トーストを表示するオプションを追加 <br>
+                    - セレクターに、切り替え操作の状態を表示するように！（画面収録、K2gecamen の録画、VPN など） <br>
+                    - 誤って速くスワイプしたときに無視するオプションを追加 <br>
+                    2/6 - v1.0.6: - iOS 15 の端末で 16:9 が正しく適用されるよう修正 <br>
+                    - iOS 15・16.0.x の端末で、システムとの連携（通知とユニバーサルリンク）を修正 <br>
+                    2/5 - v1.0.5: - 両側でジェスチャーを使えるオプション！ <br>
+                    - ジェスチャーをした場所に合わせて、ハンドルの位置を自動で調整 <br>
+                    - ハンドルの移動を無効にするオプション <br>
+                    - ウィンドウの角の丸みを変えるオプション <br>
+                    - セレクターと画面の端の距離を設定するオプション <br>
+                    - 収録から隠す設定がオフのときは、スクリーンショットを遅らせるように <br>
+                    2/4 - v1.0.4: - 一定時間操作がないとハンドルを自動で隠す <br>
+                    - 高さと追加のジェスチャー領域を変更可能に <br>
+                    - ハンドルの透明度を変更可能に <br>
+                    2/3 - v1.0.3: - ウィンドウを開く場所の扱いをより一貫させました（吸着時やアプリランチャーの使用時に、中央ボタンの長押しを正しく考慮） <br>
+                    - QQ／WeChat の認証と自動で閉じる動作を修正 <br>
+                    - 角をより丸く <br>
+                    - 全画面への切り替えをより滑らかに（v1.0.2 で生じた問題）<br>
+                    - 一時的に、自由なサイズ変更と移動を実装（下の領域で移動／右下・左下の端でサイズ変更）<br>
+                    2/1 - v1.0.2: - 操作を追加（VPN、ライト、リスプリング） <br>
+                    - ウィンドウを閉じたあと、アプリを正しく止めるように（例：TikTok が動き続ける問題を修正） <br>
+                    - 同じアプリをウィンドウで開いたときに、全画面のアプリを自動で閉じるオプションを追加（既定：オン） <br>
+                    - roothide にネイティブ対応 <br>
+                    - ユニバーサルリンクの扱いを改善： <br>
+                    - iOS 17 で通知の操作を修正 <br>
+                    - 後処理を改善 <br>
+                    - 認証など特定の条件で、ウィンドウを自動で閉じるように <br>
+                    1/31 - v1.0.1: パフォーマンスを最適化し、メモリ使用量を削減<br>
+                    1/30 - v1.0.0: 初回リリース<br>
+                </p>
+            </details>
+        </div>
+    </div>
+</div>
+<!-- related-guides:start -->
+<section class="related_guides" hidden></section>
+<!-- related-guides:end -->
+<!-- other-tweaks:start -->
+<section class="other_tweaks" aria-labelledby="other-tweaks">
+    <h2 class="h2" id="other-tweaks">ほかの tweak</h2>
+    <ul>
+        <li><a href="../mikkyy-pro/"><img src="../../../web/images/Mikkyy.png" width="40" height="40" alt=""><span><b>Mikkyy Pro</b><small>モダンで軽量なテーマエンジン。</small></span></a></li>
+        <li><a href="../k2geisland/"><img src="../../../web/images/K2geIsland.png" width="40" height="40" alt=""><span><b>K2geIsland</b><small>Dynamic Island を思いのままにカスタマイズ。</small></span></a></li>
+        <li><a href="../k2gecamen/"><img src="../../../web/images/K2gecamen.png" width="40" height="40" alt=""><span><b>K2gecamen</b><small>いつでもバックグラウンドで、その瞬間を記録。</small></span></a></li>
+    </ul>
+</section>
+<!-- other-tweaks:end -->
+<!-- lang-notice:start -->
+<script src="../../../web/js/lang-notice.js" defer></script>
+<!-- lang-notice:end -->
+<div class="footer">
+    © 2023-2026 mafu
+</div>
+</body>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hans">
 <head>
-	<meta charset="utf-8">
+    <meta charset="utf-8">
     <!-- Google tag (GA4) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
     <script>
@@ -16,23 +16,25 @@
         gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
       });
     </script>
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Myrtle – 边缘手势多任务与浮动窗口插件（iOS 15–26 越狱）</title>
-    <meta name="description" content="Myrtle 是一款分屏多任务插件，将应用切换、浮动窗口与系统操作集中到一次边缘手势中。支持 iOS 15–26 的无根、隐根越狱环境。价格 1000 日元。">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Myrtle – 越狱分屏小窗多任务插件（iOS 15–26）</title>
+    <meta name="description" content="Myrtle 是一款越狱分屏多任务插件，将应用切换、小窗（浮动窗口）与系统操作集中到一次边缘手势中。支持 iOS 15–26 无根、隐根越狱。价格 1000 日元。">
     <link rel="canonical" href="https://mafu.dev/zh-hans/tweak/myrtle/">
     <link rel="alternate" hreflang="en" href="https://mafu.dev/tweak/myrtle/">
+    <link rel="alternate" hreflang="ja" href="https://mafu.dev/ja/tweak/myrtle/">
     <link rel="alternate" hreflang="zh-Hans" href="https://mafu.dev/zh-hans/tweak/myrtle/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://mafu.dev/zh-hant/tweak/myrtle/">
     <link rel="alternate" hreflang="x-default" href="https://mafu.dev/tweak/myrtle/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="mafu's repo">
     <meta property="og:locale" content="zh_CN">
     <meta property="og:url" content="https://mafu.dev/zh-hans/tweak/myrtle/">
-    <meta property="og:title" content="Myrtle – 边缘手势多任务与浮动窗口插件（iOS 15–26 越狱）">
-    <meta property="og:description" content="Myrtle 是一款分屏多任务插件，将应用切换、浮动窗口与系统操作集中到一次边缘手势中。支持 iOS 15–26 的无根、隐根越狱环境。价格 1000 日元。">
+    <meta property="og:title" content="Myrtle – 越狱分屏小窗多任务插件（iOS 15–26）">
+    <meta property="og:description" content="Myrtle 是一款越狱分屏多任务插件，将应用切换、小窗（浮动窗口）与系统操作集中到一次边缘手势中。支持 iOS 15–26 无根、隐根越狱。价格 1000 日元。">
     <meta property="og:image" content="https://mafu.dev/web/images/Myrtle.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Myrtle – 边缘手势多任务与浮动窗口插件（iOS 15–26 越狱）">
-    <meta name="twitter:description" content="Myrtle 是一款分屏多任务插件，将应用切换、浮动窗口与系统操作集中到一次边缘手势中。支持 iOS 15–26 的无根、隐根越狱环境。价格 1000 日元。">
+    <meta name="twitter:title" content="Myrtle – 越狱分屏小窗多任务插件（iOS 15–26）">
+    <meta name="twitter:description" content="Myrtle 是一款越狱分屏多任务插件，将应用切换、小窗（浮动窗口）与系统操作集中到一次边缘手势中。支持 iOS 15–26 无根、隐根越狱。价格 1000 日元。">
     <meta name="twitter:image" content="https://mafu.dev/web/images/Myrtle.png">
     <script type="application/ld+json">
 {
@@ -42,10 +44,10 @@
       "@type": "SoftwareApplication",
       "@id": "https://mafu.dev/zh-hans/tweak/myrtle/#app",
       "name": "Myrtle",
-      "description": "Myrtle 是一款分屏多任务插件，将应用切换、浮动窗口与系统操作集中到一次边缘手势中。支持 iOS 15–26 的无根、隐根越狱环境。价格 1000 日元。",
+      "description": "Myrtle 是一款越狱分屏多任务插件，将应用切换、小窗（浮动窗口）与系统操作集中到一次边缘手势中。支持 iOS 15–26 无根、隐根越狱。价格 1000 日元。",
       "url": "https://mafu.dev/zh-hans/tweak/myrtle/",
       "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "iOS 15 to iOS 26 (jailbroken: rootless, roothide)",
+      "operatingSystem": "iOS 15 至 iOS 26（越狱：无根 rootless、隐根 roothide）",
       "softwareVersion": "1.5.2",
       "dateModified": "2026-11-20",
       "inLanguage": "zh-Hans",
@@ -103,7 +105,7 @@
           "name": "Myrtle 支持哪些 iOS 版本和越狱环境？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "iOS 15 ~ 26 的 iPhone，支持无根、隐根越狱环境。"
+            "text": "支持 iOS 15 ~ 26 的 iPhone，无根（rootless）或隐根（roothide）越狱环境。"
           }
         },
         {
@@ -111,7 +113,15 @@
           "name": "Myrtle 有什么功能？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "将应用切换、浮动窗口与系统操作集中到一次边缘手势中，无需离开当前画面即可继续处理其他任务。"
+            "text": "将应用切换、小窗（浮动窗口）与系统操作集中到一次边缘手势中，无需离开当前画面即可继续处理其他任务。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Myrtle 支持 iPad 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不支持。Myrtle 仅适用于 iPhone，不支持 iPad。"
           }
         },
         {
@@ -119,7 +129,7 @@
           "name": "一份许可证可以用在几台设备上？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "一份许可证最多可激活您的 2 台设备（不可转让/不可共享）。如需在更多设备上使用，请购买另一份许可证。"
+            "text": "一份许可证最多可用于您本人的 2 台设备，不可转让、不可共享。"
           }
         },
         {
@@ -127,7 +137,7 @@
           "name": "可以退款吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "若插件在网站明确支持的 iOS 版本上完全无法使用，且在购买后 48 小时内反馈，并且作者无法在合理时间内提供修复方案，将接受退款申请。"
+            "text": "仅当插件的主要功能在网站明确列为支持的 iOS 版本上完全无法使用、在购买后 48 小时内反馈，且无法在合理时间内提供修复时，才接受退款。"
           }
         }
       ]
@@ -135,11 +145,11 @@
   ]
 }
     </script>
-	<link rel="stylesheet" href="../../../web/css/style.css"/>
-	<script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
-	<link rel="icon" href="../../../web/images/favicon.ico"/>
-	<link rel="icon" type="image/png" sizes="192x192" href="../../../web/images/icon-192.png"/>
-	<link rel="apple-touch-icon" href="../../../web/images/apple-touch-icon.png"/>
+    <link rel="stylesheet" href="../../../web/css/style.css"/>
+    <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="../../../web/images/favicon.ico"/>
+    <link rel="icon" type="image/png" sizes="192x192" href="../../../web/images/icon-192.png"/>
+    <link rel="apple-touch-icon" href="../../../web/images/apple-touch-icon.png"/>
 </head>
 <body>
 <!-- site-header:start -->
@@ -153,9 +163,9 @@
             <summary aria-label="语言: 简体中文"><svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>简体</span></summary>
             <ul>
                 <li><a href="../../../tweak/myrtle/" hreflang="en" lang="en">English</a></li>
-                <li><a href="../../../ja/" hreflang="ja" lang="ja">日本語 <small>トップページ</small></a></li>
+                <li><a href="../../../ja/tweak/myrtle/" hreflang="ja" lang="ja">日本語</a></li>
                 <li><a href="./" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li>
-                <li><a href="../../../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文 <small>首頁</small></a></li>
+                <li><a href="../../../zh-hant/tweak/myrtle/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
             </ul>
         </details>
         <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
@@ -166,334 +176,332 @@
 <script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>
 <!-- site-header:end -->
 <div class="detail">
-	<div class="detail_title">
-		<div class="package">
-			<img src="../../../web/images/Myrtle.png" alt="Myrtle 图标">
-			<div class="package_info">
-				<h1 class="package_name">Myrtle</h1>
-				<p class="package_desc">一次边缘手势，带来终极多任务体验。</p>
-				<!-- version-line:start -->
-				<p class="package_meta">v1.5.2 · <time datetime="2026-11-20">2026年11月更新</time> · iOS 15–26</p>
-				<!-- version-line:end -->
-			</div>
-			<div class="purchase">
-				<p>价格: 1000日元 (≒ 45人民币)</p>
-				<a href="/buy/myrtle" rel="nofollow">购买</a>
-			</div>
-		</div>
-		<!-- add-repo:start -->
-		<div class="add_repo" role="group" aria-label="添加软件源">
-		    <span class="add_repo_label">添加软件源</span>
-		    <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
-		    <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
-		    <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="已复制">复制</button></span>
-		</div>
-		<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
-		<!-- add-repo:end -->
-	</div>
-	<div class="detail_content">
-		<div class="detail_text">
-			<p>Myrtle 是一款分屏多任务插件：将应用切换、浮动窗口与系统操作集中到一次边缘手势中，无需离开当前画面即可用小窗分屏处理其他任务。支持 iOS 15 ~ 26 的 iPhone，适用于无根、隐根越狱环境。</p>
+    <div class="detail_title">
+        <div class="package">
+            <img src="../../../web/images/Myrtle.png" alt="Myrtle 图标">
+            <div class="package_info">
+                <h1 class="package_name">Myrtle</h1>
+                <p class="package_desc">一个边缘手势，玩转极致多任务。</p>
+                <!-- version-line:start -->
+                <p class="package_meta">v1.5.2 · <time datetime="2026-11-20">2026年11月更新</time> · iOS 15–26</p>
+                <!-- version-line:end -->
+            </div>
+            <div class="purchase">
+                <p>价格：1000 日元（≈5.99 美元）</p>
+                <a href="/buy/myrtle" rel="nofollow">购买</a>
+            </div>
+        </div>
+        <!-- add-repo:start -->
+        <div class="add_repo" role="group" aria-label="添加软件源">
+            <span class="add_repo_label">添加软件源</span>
+            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="已复制">复制</button></span>
+        </div>
+        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+        <!-- add-repo:end -->
+    </div>
+    <div class="detail_content">
+        <div class="detail_text">
+            <p>Myrtle 是一款分屏多任务插件：将应用切换、小窗（浮动窗口）与系统操作集中到一次边缘手势中，无需离开当前画面即可用小窗处理其他任务。支持 iOS 15 ~ 26 的 iPhone，无根（rootless）或隐根（roothide）越狱环境。</p>
 
-			<div class="detail_preview_box">
-				<div class="detail_preview">
-					<img src="../../../web/images/Myrtle_preview1.png" alt="Myrtle 的半圆形边缘选择器，包含应用与系统操作">
-				</div>
-				<div class="detail_preview">
-					<img src="../../../web/images/Myrtle_preview2.png" alt="在另一个应用上方以窗口打开的社交应用">
-				</div>
-				<div class="detail_preview">
-					<img src="../../../web/images/Myrtle_preview3.png" alt="浮动窗口旁边的字母应用启动器与键盘">
-				</div>
-				<div class="detail_preview">
-					<img src="../../../web/images/Myrtle_preview4.png" alt="字母应用启动器上方固定的视频窗口">
-				</div>
-				<div class="detail_preview">
-					<img src="../../../web/images/Myrtle_preview5.png" alt="横屏下的浮动窗口与键盘支持">
-				</div>
-			</div>
+            <div class="detail_preview_box">
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview1.png" alt="Myrtle 的半圆形边缘选择器，包含应用与系统操作">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview2.png" alt="在另一个应用上方以小窗打开的社交应用">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview3.png" alt="字母应用启动器与键盘旁的悬浮应用窗口">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview4.png" alt="固定在字母应用启动器上方的视频小窗">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview5.png" alt="横屏下的悬浮窗口与键盘支持">
+                </div>
+            </div>
 
-			<h2 class="h1">兼容性</h2>
-			<p>
-				iOS 15 ~ 26 的iPhone 无根, 隐根 越狱环境 <br>
-				不支持 iPad。<br>
-			</p>
+            <h2 class="h1">兼容性</h2>
+            <p>
+                iOS 15 ~ 26 的 iPhone，无根或隐根越狱环境。<br>
+                不支持 iPad。
+            </p>
 
-			<h2 class="h1">购买</h2>
-			<p>
-				请仔细阅读以下内容直至结尾。<br>
-				点击价格旁的 “购买” 按钮并仔细阅读说明。可使用 PayPal / 信用卡购买。<br>
-				部分中国信用卡无法在我的结账平台使用。如需使用支付宝等中国支付方式，请通过官方经销商购买（需支付少量手续费）：<br>
-				→ 请添加微信（henan-0318），并询问您的购买事宜。<br>
-			</p>
-			<h2 class="h1">使用方法</h2>
-			<p>
-				1. 购买许可证并获取密钥。<br>
-				2. 购买后，从 <a href="../../" target="_blank">这里</a> 添加软件源并安装 Myrtle。<br>
-				3. 在设置应用中打开插件设置。<br>
-				4. 第一次使用时输入许可证密钥并激活插件。<br>
-				* 每次更新后需要重新激活（无需再次输入密钥）。<br>
-				5. 在“主要设置”中完成基础设置。<br>
-				6. 享受 Myrtle 带来的多任务体验！<br>
-				* 如有激活问题，可通过 Twitter (@m4fn3) 私信或发送邮件至 m4fn3q@gmail.com。<br>
-				* 一份许可证可激活最多您的2台设备（不可转让/不可共享）。如需在更多设备上使用，请购买另一份许可证。
-			</p>
+            <h2 class="h1">购买</h2>
+            <p>
+                点击上方的“购买”按钮打开结账页面，并仔细确认购买内容。<br>
+                支持 PayPal 和信用卡付款。<br>
+                * 如需使用支付宝等中国支付方式，请通过官方经销商购买（微信：henan-0318，需支付少量手续费）。<br>
+            </p>
+            <h2 class="h1">使用方法</h2>
+            <p>
+                1. 购买许可证并复制许可证密钥。<br>
+                2. 添加<a href="../../" target="_blank">本软件源</a>，然后安装 Myrtle。<br>
+                3. 在设置 App 中打开 Myrtle。<br>
+                4. 输入许可证密钥并激活 Myrtle。<br>
+                * 每次更新后需要重新激活，但无需再次输入密钥。<br>
+                5. 在“Main Settings（主要设置）”中选择你喜欢的行为。<br>
+                * 如有激活问题，请通过 Twitter（@m4fn3）或邮件 m4fn3q@gmail.com 联系。<br>
+                * 一份许可证最多可用于您本人的 2 台设备，不可转让、不可共享。
+            </p>
 
-			<h2 class="h1">功能</h2>
-			<p>你可以把 Myrtle 作为轻量的单窗口多任务工具，也可以在需要同时操作多个应用时启用多窗口模式。边缘选择器还能让常用应用与系统操作随手可达。</p>
-			<h3 class="h2">手柄与选择器设置：美观的边缘手柄</h3>
-			<p>
-				常驻的覆盖层手柄，可放在左侧或右侧边缘。<br>
-				垂直滑动可移动手柄，水平边缘滑动可打开选择器。<br>
-				可在录屏或截图中隐藏手柄与选择器。<br>
-				键盘出现时可自动避让，避免影响输入。<br>
-				可分别设置点击与长按操作，例如打开或关闭上次窗口、固定窗口、交换全屏与窗口应用，或将窗口应用切换到全屏。
-			</p>
-			<h3 class="h2">手柄与选择器设置：半圆形应用选择器</h3>
-			<p>
-				可配置的收藏槽位，包含应用与操作，并支持“最近的应用”扩展。<br>
-				可调整内圈半径、圆环间距、图标尺寸，并选择外圈图标逐级缩小或保持统一大小。<br>
-				字母应用启动器支持纵向滑动选择字母，再横向滑动选择应用。<br>
-				操作包含打开应用启动器、开始/停止录屏、截屏、打开 URL、运行快捷指令、打开控制中心 / 通知中心、切换蜂窝数据、通过滑块调整亮度或音量、打开 Snapper 3 或剪贴板历史，以及触发 K2gecamen 等。<br>
-				中心按钮样式支持“基础模式 / 快捷模式 / 快捷模式（反向）”。<br>
-				中心长按操作会扩展与你的选择器交互方式。<br>
-				详细规格说明见下方“规格”。<br>
-				选择应用时可显示悬浮图标预览（可在设置中关闭）。
-			</p>
-			<h3 class="h2">主要设置：单窗口 / 多窗口</h3>
-			<p>
-				提供单窗口模式（推荐）与多窗口模式。<br>
-				单窗口模式可快速呼出一个窗口，支持随时切换窗口内应用。也可独立固定一个应用并同时打开另一个窗口，屏幕上最多显示两个应用。<br>
-				窗口可直接移动和调整大小，也可通过滑动手柄吸附到左上角或右上角。窗口尺寸、记忆位置、圆角、键盘位置与旋转行为均可配置。<br>
-				可限制移动范围，使窗口始终保持在屏幕内；也可在锁定并解锁设备后保留固定窗口。键盘可显示在窗口外，并支持竖屏与横屏。<br>
-				多窗口模式可同时打开多个窗口，分别支持移动、调整大小与关闭。<br>
-				仅多窗口模式需要安装 <a href="https://havoc.app/package/aerial">Aerial by uz.ra</a>（Havoc 源）。单窗口模式无需安装。<br>
-				多窗口模式依赖 Aerial, 相关问题与 bug 恕不负责。
-			</p>
-			<h3 class="h2">系统集成设置</h3>
-			<p>
-				支持通用链接与通知的系统集成。<br>
-				可直接在窗口中打开通用链接（包括文件共享、隔空投送等）。<br>
-				通知也可在窗口中打开。<br>
-				可在可配置的时间范围内，优先从选择器打开最近发送通知的应用，而非上一个使用的应用。
-			</p>
-			<h3 class="h2">16:9 设置</h3>
-			<p>
-				单窗口模式支持 16:9 比例，节省屏幕空间并优化观影体验。<br>
-				可在设置中选择始终应用 16:9 比例的应用。<br>
-				支持在窗口吸附到顶部角落或设备横屏时自动应用 16:9 比例。<br>
-				若部分应用在 16:9 比例下布局异常，可在设置中加入黑名单。
-			</p>
-			<h2 class="h1">规格</h2>
-			<h3 class="h2">中心按钮样式</h3>
-			<p>
-				基础模式：中心按钮是一个切换开关，用于在全屏与窗口模式之间切换（中心图标显示当前状态）。<br>
-					- 长按并松开中心按钮可打开最后一个窗口化的应用（仅在“在窗口中打开”状态下）。<br>
-				<br>
-				快捷模式：中心按钮用于打开最后一个窗口化的应用。<br>
-					- 选择应用时将以全屏方式打开。<br>
-					- 按住中心按钮再选择应用，将直接以窗口方式打开。<br>
-				<br>
-				快捷模式（反向）：中心按钮用于打开最后一个窗口化的应用。<br>
-					- 选择应用时将直接以窗口方式打开。<br>
-					- 按住中心按钮再选择应用，将以全屏方式打开。<br>
-					- 长按并松开中心按钮，将以全屏方式打开最后一个窗口化的应用。<br>
-				<br>
-				三种模式均具备以下行为：<br>
-					- 当已有应用以窗口方式打开时，选择应用将直接以窗口方式打开，中心按钮变为关闭窗口按钮。<br>
-					- 当已打开的应用吸附到顶部角落时，选择应用将直接以全屏方式打开。<br>
-					- 长按并松开此中心关闭按钮可将当前窗口化应用以全屏打开（仅单窗口）。<br>
-				<br>
-				当长按中心按钮达到“中心长按判定时间”时，触觉反馈会提示你。该阈值可在手柄与选择器设置中调整。建议在熟悉之前不要降低，否则可能会误触。
-			</p>
-			<h2 class="h1">退款政策</h2>
-			<p>
-				若插件在网站明确支持的 iOS 版本上完全无法使用，且在购买后 48 小时内反馈，并且我无法在合理时间内提供修复方案，将接受退款申请。申请退款时请提供设备信息、问题详情（截图或录屏）及购买信息。
-			</p>
+            <h2 class="h1">功能</h2>
+            <p>你可以把 Myrtle 当作轻量的单窗口多任务工具，也可以在需要同时使用多个应用时启用多窗口模式。边缘选择器还能让常用应用和日常系统操作随手可达。</p>
+            <h3 class="h2">美观的边缘手柄</h3>
+            <p>
+                可将轻巧的手柄放在屏幕左侧或右侧边缘，水平滑动一次即可打开 Myrtle。<br>
+                手柄碍事时可上下移动，也可以在截图和录屏中隐藏。<br>
+                打字时手柄会自动避开键盘。<br>
+                点击和长按可分别设置操作：打开或关闭上一个窗口、固定窗口、交换全屏与小窗应用，或将小窗应用切换到全屏。
+            </p>
+            <h3 class="h2">半圆形应用选择器</h3>
+            <p>
+                用收藏的应用、最近使用的应用和日常操作组成选择器。<br>
+                可自定义内圈半径、圆环间距、图标大小，以及外圈图标是否逐级缩小。<br>
+                打开字母应用选择器，纵向滑动选择字母，再横向滑动选择应用。<br>
+                可运行快捷指令、打开 URL、截图、开始录屏、打开控制中心或通知中心、切换蜂窝数据、用滑块调节亮度或音量、打开 Snapper 3 或剪贴板历史，以及调用 K2gecamen 等受支持的第三方插件。<br>
+                中心按钮有“基础 / 快捷 / 快捷（反向）”三种样式，可选择普通选择时以全屏还是小窗打开应用。可选的悬停预览让选择更轻松。
+            </p>
+            <h3 class="h2">小窗（浮动窗口）</h3>
+            <p>
+                可选择单窗口模式（推荐）或多窗口模式。<br>
+                <br>
+                单窗口模式可快速呼出一个专注的小窗，随时切换窗口内的应用；也可以独立固定一个应用，再在旁边打开另一个窗口，屏幕上最多同时显示两个应用。<br>
+                窗口可直接移动和调整大小，也可以滑动手柄将其吸附到顶部角落。窗口大小、位置记忆、圆角、键盘位置和旋转行为均可设置。<br>
+                移动时可让窗口始终保持在屏幕内，锁屏再解锁后可保留已固定的窗口，竖屏和横屏下键盘都可显示在窗口外，方便输入。<br>
+                <br>
+                多窗口模式可打开多个独立窗口，分别移动、调整大小或关闭。<br>
+                仅多窗口模式需要 Havoc 源的 <a href="https://havoc.app/package/aerial">Aerial by uz.ra</a>，单窗口模式无需 Aerial。<br>
+                由 Aerial 本身引起的问题不在 Myrtle 的支持范围内。<br>
+            </p>
+            <h3 class="h2">系统集成</h3>
+            <p>
+                通用链接、共享的文件、隔空投送（AirDrop）和通知都可以直接在小窗中打开。<br>
+                选择器还可以在你设定的时间内，优先显示最近发来通知的应用。
+            </p>
+            <h3 class="h2">支持 16:9 比例</h3>
+            <p>
+                单窗口模式可使用紧凑的 16:9 布局，适合看视频，也更节省屏幕空间。<br>
+                可按应用设置，也可以在窗口吸附到角落时或设备横屏时自动应用。布局异常的应用可以排除。
+            </p>
+            <h2 class="h1">Myrtle 有何不同</h2>
+            <p>
+                许多多任务插件的设计前提是同时打开多个窗口，更接近“台前调度”（Stage Manager）。Myrtle 则专注于操作手感：从边缘滑入、选中应用，它就以一个小窗打开在当前画面之上；收起来也同样迅速。没有需要瞄准的小窗口按钮，记住几个简单的手势后，就不再需要任何“手指杂技”。<br>
+                单窗口模式最多显示两个小窗：正在使用的一个，以及（如果固定了）另一个。需要更多窗口时，可使用多窗口模式（需要 Aerial）。<br>
+                Myrtle 还支持多数多任务插件没有的功能：窗口可随内部应用自动旋转，通用链接和通知可直接在窗口中打开，视频还能使用紧凑的 16:9 小窗。
+            </p>
+            <h2 class="h1">规格</h2>
+            <h3 class="h2">中心按钮样式</h3>
+            <p>
+                基础模式：中心按钮是一个切换开关，用于决定选择应用时以全屏还是窗口方式打开（中心图标显示当前状态）。<br>
+                    - 长按并松开中心按钮，可打开最后一个窗口化的应用（仅在“以窗口打开”状态下）。<br>
+                <br>
+                快捷模式：中心按钮用于打开最后一个窗口化的应用。<br>
+                    - 选择应用时，将以全屏方式打开。<br>
+                    - 按住中心按钮再选择应用，将直接以窗口方式打开。<br>
+                <br>
+                快捷模式（反向）：中心按钮用于打开最后一个窗口化的应用。<br>
+                    - 选择应用时，将直接以窗口方式打开。<br>
+                    - 按住中心按钮再选择应用，将以全屏方式打开。<br>
+                    - 长按并松开中心按钮，将以全屏方式打开最后一个窗口化的应用。<br>
+                <br>
+                三种模式共有以下行为：<br>
+                    - 已有应用以窗口方式打开时，无论处于哪种状态，选择应用都会以窗口方式打开，中心按钮变为关闭窗口的按钮。<br>
+                    - 已打开的应用吸附在顶部角落时，无论处于哪种状态，选择应用都会以全屏方式打开。<br>
+                    - 长按并松开中心的关闭按钮，可将当前窗口化的应用以全屏打开（仅单窗口模式）。<br>
+                <br>
+                长按中心按钮达到触发中心长按操作的时间时，会以触觉反馈提示你。该阈值可在“Selector Settings（选择器设置）”中调整。建议在熟悉之前不要调低，否则可能误触。
+            </p>
+            <h2 class="h1">退款政策</h2>
+            <p>
+                仅当用户在购买后 48 小时内反馈插件的主要功能在网站明确列为支持的 iOS 版本上完全无法使用，且我无法在合理时间内提供修复时，才接受退款。如果符合上述条件并希望申请退款，请发送消息并附上设备信息、问题详情（附截图或录屏）以及购买信息。
+            </p>
             <h2 class="h1" id="faq">常见问题</h2>
             <h3 class="h2">Myrtle 支持哪些 iOS 版本和越狱环境？</h3>
-            <p>iOS 15 ~ 26 的 iPhone，支持无根、隐根越狱环境。</p>
+            <p>支持 iOS 15 ~ 26 的 iPhone，无根（rootless）或隐根（roothide）越狱环境。</p>
             <h3 class="h2">Myrtle 有什么功能？</h3>
-            <p>将应用切换、浮动窗口与系统操作集中到一次边缘手势中，无需离开当前画面即可继续处理其他任务。</p>
+            <p>将应用切换、小窗（浮动窗口）与系统操作集中到一次边缘手势中，无需离开当前画面即可继续处理其他任务。</p>
+            <h3 class="h2">Myrtle 支持 iPad 吗？</h3>
+            <p>不支持。Myrtle 仅适用于 iPhone，不支持 iPad。</p>
             <h3 class="h2">一份许可证可以用在几台设备上？</h3>
-            <p>一份许可证最多可激活您的 2 台设备（不可转让/不可共享）。如需在更多设备上使用，请购买另一份许可证。</p>
+            <p>一份许可证最多可用于您本人的 2 台设备，不可转让、不可共享。</p>
             <h3 class="h2">可以退款吗？</h3>
-            <p>若插件在网站明确支持的 iOS 版本上完全无法使用，且在购买后 48 小时内反馈，并且作者无法在合理时间内提供修复方案，将接受退款申请。</p>
+            <p>仅当插件的主要功能在网站明确列为支持的 iOS 版本上完全无法使用、在购买后 48 小时内反馈，且无法在合理时间内提供修复时，才接受退款。</p>
 
-			<h2 class="h1">更新日志</h2>
-			<p>
-				所有插件的更新都会在更新公告 QQ 群（556484926）中通知，欢迎加入。<br><br>
-				v1.5.2: - 修复：连续使用 Snapper3 操作时 SpringBoard 崩溃 <br>
-				v1.5.1: - 修复：iOS 16 和 17 上窗口化应用中 Face ID 提示反复出现 <br>
-				- 修复：iOS 26 上窗口化应用中的相机 <br>
-				v1.5.0: - 新功能：支持 iOS 26 <br>
-				- 修复：iOS 26 上系统将场景转入后台时，窗口化应用变为白屏 <br>
-				- 修复：iOS 18 及以上版本横屏适配完全失效 <br>
-				- 修复：iOS 26 上打开应用时 SpringBoard 崩溃 <br>
-				- 修复：iOS 26 上设置页面图标过大 <br>
-				v1.4.1: - 新功能：中心按钮新增快捷模式 (反向)。选择应用时将直接以窗口方式打开，按住中心按钮后再选择应用则以全屏方式打开。长按并松开中心按钮，将以全屏方式打开最后一个窗口化的应用。 <br>
-				- 新功能：新增限制移动范围的选项，移动窗口时窗口将保持在屏幕内 <br>
-				- 修复：某些情况下窗口吸附会被静默禁用，直到重启 SpringBoard（自 v1.3.6 起的回归问题） <br>
-				v1.4.0: - 新功能：新增字母应用启动器，垂直滑动选择 a-z, 水平滑动选择应用。类似音量滑块, 在选择器中长按项目以打开菜单。 <br>
-				- 新功能：为点击和长按手柄添加可自定义操作，如切换全屏与窗口应用、在全屏打开窗口应用等<br>
-				v1.3.7: - 增强：改进前台应用检测，解决以下已知情况 <br>
-				1. 在全屏打开已在窗口中打开的应用不会关闭窗口 <br>
-				2. 在正常窗口打开已在固定窗口中打开的应用不会关闭窗口 <br>
-				3. 在全屏冷启动应用并立即关闭应用不会将该应用记录在最近应用中 <br>
-				- 功能：蜂窝数据开关 <br>
-			</p>
-			<details class="changelog_older">
-			    <summary>显示更早的版本</summary>
-			    <p>
-    				v1.3.6: - 修复：重启后音量滑块重置为0的问题 <br>
-    				- 修复：新动画引入的错误 <br>
-    				1. 紧接在打开或切换应用后吸附窗口可能导致窗口异常 <br>
-    				2. 冷启动某些应用（如时钟或 TrollStore）会导致启动动画后窗口立即关闭 <br>
-    				3. 重新加载上述应用会导致窗口出现异常行为 <br>
-    				v1.3.5: 修复 v1.3.4 引入的问题 <br>
-    				- 修复：随机导致打开应用时 Springboard 崩溃的问题<br>
-    				- 修复：动画开关的值未正确反映的问题<br>
-    				- 修复：在启动动画期间触发窗口吸附时导致的窗口被禁用的问题<br>
-    				v1.3.4: - 新功能：可自定义图标大小 <br>
-    				- 新功能：调整显示亮度/音量的新操作。需要长按图标以打开这些操作的滑块。 <br>
-    				- 改进：窗口操作的动画更流畅了。你也可以在杂项设置中恢复到旧的快速动画。 <br>
-    				- 新功能：打开 snapper3 历史记录的新操作 <br>
-    				v1.3.3: - 新功能：现在可自定义圆环半径与圆环间距，也可以选择统一图标大小。 <br>
-                    - 改进：现在可以选择在设备旋转时保留窗口！ <br>
-                    - 改进：新增了设备解锁后保留已固定窗口的选项 <br>
-                    - 修复：当窗口吸附且应用旋转为横屏时，正确限制窗口宽度 <br>
-                    - 修复：修正了 tweak 偏好设置中部分单元格错位的问题 <br>
-    				v1.3.2：- 单窗口模式新增功能：现在你可以长按手柄独立地固定和取消固定一个特定的应用了! 这对于在窗口中播放视频并保持它在屏幕上独立非常有用。（这意味着现在最多可以同时显示2个窗口了） <br>
-    				- 改进了启动动画的背景颜色以使用正确的应用颜色 <br>
-    				- 修复了从锁屏相机扫描二维码和打开 URL 不关闭锁屏且窗口出现异常的问题 / 从控制中心模块打开某些应用不关闭控制中心的问题 <br>
-    				- 修复了在使用窗口时键盘有时不出现的轻微问题 <br>
-    				- 当位置记忆选项启用时，从偏好设置中隐藏窗口大小选项以保持清晰 <br>
-    				v1.3.1: - 新增操作：使用 HammerIt 或 TransLux 进行全屏翻译和剪贴板文本翻译 <br>
-    				- 新增操作：使用 CopyLog、Kayoko 或 CopyVault 打开剪贴板历史（如果你正在使用“显示 copylog 片段”操作，你应该改用这个操作） <br>
-    				- 稍微改进了与窗口相关的动画 <br>
-    				- 修复了在窗口打开时通过点击外部关闭窗口可能导致的空白屏幕问题 <br>
-    				- 修复了在某些条件下窗口大小会自动限制在最大90%的问题 <br>
-    				v1.3.0: - 支持在应用处于横屏但设备处于竖屏时显示键盘。需要注入 MyrtleSupport 到目标应用以正确显示键盘。同时支持在应用和设备都处于横屏时显示键盘。 <br>
-    				- 修复了在使用 homebar 切换应用时键盘闪烁的轻微问题 <br>
-    				- 为更多应用添加了第三方键盘振动支持（它不会绕过之前提到的特定于越狱环境的限制） <br>
-    				- 对选择器动画进行了一些小改进，使其更流畅并快速响应 <br>
-    				- 修复了在某些条件下手柄无法正确预览的问题 <br>
-    				- 添加了一个选项以禁用选择器动画并使用旧式高亮显示 <br>	
-    				v1.2.6: - 为第三方键盘添加触觉反馈。需要启用 MyrtleSupport 注入到应用的键盘扩展中。（对应用插件的注入支持可能取决于各自的越狱环境。我不知道每个越狱环境是否都支持, 所以请不要问我。Dopamine已确认支持, nathanlr和Bootstrap似乎不支持。） <br>
-    				- 正确关闭在窗口中打开通知后的通知 <br>
-    				- 即使在 iOS15 上强制打开窗口时也适应系统的深浅色主题 <br>
-    				- 恢复在 iOS15 上使用切换操作在竖屏与横屏应用之间切换的之前行为，以避免奇怪的问题 <br>
-    				- 修复在启动动画仍在播放时切换到全屏可能触发返回主屏幕的轻微问题 <br>
-    				- 添加了触发 Myrtle 窗口的外部 API。如果你是开发者并且有兴趣将 Myrtle 集成到你的插件中，欢迎私信我了解详情。 <br>
-    				v1.2.5: - 修复了在启动画面未完全加载时关闭或切换到全屏导致窗口位置异常的问题 <br>
-    				- 改进了动态调整大小以获得更流畅的体验 <br>
-    				- 更改了通用链接黑名单的行为： <br>
-    				1. 旧样式：仅禁用“任何应用 -> 被阻止的应用” <br>
-    				2. 新样式：禁用“任何应用 ->	被阻止的应用”和“被阻止的应用 -> 任何应用” <br>
-    				如果你有任何应用的通用链接无法使用，比如登录无法使用，请将它们添加到黑名单中。 <br>
-    				- 即使在窗口关闭时系统主题发生变化，也适应系统的深浅色主题 <br>
-    				- 添加了一个选项，用于选择在应用启动器中点击回车键是打开应用还是仅关闭键盘 <br>
-    				v1.2.4: - 原生快捷指令支持！**需要删除并重新添加现有快捷指令** <br>
-    				- 现在你可以通过在设置中点击图标来自定义操作的图标了 <br>
-    				- 支持更高的帧率 <br>
-    				- 可能修复了一些应用在启动画面崩溃的问题 <br>
-    				- 为“点击外部操作”添加了顶部和底部的排除区域，以避免与系统手势冲突 <br>
-    				- 修复了在启用“锁屏界面隐藏”选项时手柄被键盘遮挡的问题 <br>
-    				v1.2.3: - 修复 v1.2.2 的回归问题：<br>
-    				1. 修复冷启动横屏应用时的旋转问题 <br>
-    				2. 修复打开相同应用或切换时的黑屏问题 <br>
-    				- 再次修复横屏时的键盘避让问题 <br>
-    				- 从最近应用列表中排除电话界面 <br>
-    				- 修复某些用户在加载启动画面时应用崩溃的问题 <br>
-    				- 改进全屏与窗口之间的切换：可能支持横竖屏之间的切换 <br>
-    				v1.2.2: - 现在我们有了适当的启动动画！<br>
-    				- 修复了在冷启动应用时进行窗口吸附或调整大小会破坏窗口布局的错误<br>
-    				- 添加了第四个环以添加更多应用<br>
-    				- 修复了有时在横屏模式下窗口被键盘遮挡时无法自动避让的问题<br>
-    				- 添加了一个新的操作以重新加载窗口化应用<br>
-    				- 为点击外部操作添加了更多选项：关闭窗口 / 吸附窗口（仅竖屏）<br>
-    				- 再次修复 iOS 15 横屏适配问题 <br>
-    				v1.2.1: - 修复了在未启用双侧手势的情况下启用点击外部操作时的崩溃问题<br>
-    				v1.2.0: - 新增选项以在点击窗口外部时执行操作：无操作 / 关闭窗口 / 吸附窗口<br>
-    				- 改进横屏适配：现在支持在使用不同旋转方法的微信、X等应用内旋转<br>
-    				- 修复横屏安全区域问题（现在始终使用原始安全区域）<br>
-    				- 修复在设备主动旋转或某些情况下手柄消失或位置错误的问题<br>
-    				- 修复应用启动器在横屏时再次被键盘遮挡的问题（因为 iOS 有时会给我们错误的值）<br>
-    				- 新增选项以在锁屏界面禁用手柄<br>
-    				v1.1.7: - 修复了应用启动器在横屏时被键盘遮挡的问题<br>
-    				- 修复了 iOS15 上应用旋转的自动适应问题<br>
-    				- 修复了 iOS15 &amp; 16.0.x 上使用通用链接登录后自动关闭窗口时的崩溃问题<br>
-    				- 修复了“在屏幕录制中隐藏选择器和手柄”选项的异常行为。现在窗口将始终在录制中正确显示。<br>
-    				- 添加了对冷启动横屏应用的支持<br>
-    				v1.1.6: - 新增选项以在特定条件下记忆窗口的最后位置与大小！<br>
-    				1. 当设备处于竖屏且窗口处于竖屏时，将保存窗口的大小与位置。<br>
-    				2. 当窗口被吸附且窗口处于竖屏时，将保存窗口的大小。<br>
-    				这也适用于那些希望窗口放置在屏幕边缘或中心的用户。<br>
-    				- 更改了向上滑动的行为：当窗口从默认吸附位置移动时，向上滑动将把窗口移回默认吸附位置，而不是切换到另一个角落。<br>
-    				v1.1.5: - 修复了在全屏打开窗口化应用时破坏布局的错误（v1.1.4 的回归）<br>
-    				- 修复了在向下滑动时默认位置出现的小间隙<br>
-    				v1.1.4: - 在打开选择器/选择应用/触发中心长按时添加动画<br>
-    				- 修复了某些应用在切换全屏应用时被中断的问题<br>
-    				v1.1.3: - 修复了某些情况下键盘无法响应的问题（缺点：直到我找到解决方案前，输入区域将不再自动置于底部）<br>
-    				- 改变获取最近应用的方式，手动记录考虑到窗口中打开的应用（仍然不会在应用切换器中显示窗口中打开的应用/排除已在选择器中的应用）<br>
-    				- 优化应用启动器，一些优化：<br>
-    				1. 更可靠地自动打开键盘<br>
-    				2. 按回车键选择顶部结果并打开<br>
-    				3. 优化结果排序算法<br>
-    				- 在设置中重新排列了一些偏好设置<br>
-    				v1.1.2: - 自适应键盘高度：使用16:9比例时避免输入区域被键盘遮挡! 窗口吸附时也保持输入区域在底部!<br>
-    				- 新增智能通知打开选项：当窗口已吸附或在主屏幕时，从通知打开应用时以全屏打开，否则以窗口打开<br>
-    				- 调整选择器颜色以保持更好的可见性，包括浅色模式支持<br>
-    				- 新增操作（旋转锁定 / 深浅色模式切换 / Wi-Fi / 定位服务）<br>
-    				v1.1.1: - 新增切换窗口/全屏应用的操作<br>
-    				- 新增杀死后台应用/正在播放应用的操作<br>
-    				- 在锁屏界面打开选择器时自动关闭锁屏界面<br>
-    				- 修复通知中心中某些应用的通知点击导致的异常行为<br>
-    				- 为快照工具添加冻结延迟<br>
-    				- 调整横幅位置与大小<br>
-    				v1.1.0: - 新增操作反馈音效选项<br>
-    				- 调整应用库设计与配色<br>
-    				v1.1.0: - 新增播放声音反馈的选项<br>
-    				- 调整应用库的设计与颜色<br>
-    				- iOS15 适配调整<br>
-    				1. 由于之前的 16:9 支持破坏了多个功能，我在 iOS15 上再次禁用 16:9（修复横屏与全屏问题）<br>
-    				2. 但是，我实现了部分支持，使用与 iOS16 不同的方法。尚未完成，需进一步调查。<br>
-    				v1.0.7: - 更好地支持系统浅色模式（设置图标与窗口边框）<br>
-    				- 修复从屏幕极边缘滑动时可能无法正确识别的问题<br>
-    				- 修复窗口化应用中的相机问题<br>
-    				- 新增运行操作时禁用触觉反馈 / 显示吐司的选项<br>
-    				- 现在在选择器中反映切换操作的状态!（例如屏幕录制、k2gecamen 录制、VPN 等）<br>
-    				- 新增防止意外快速滑动的选项<br>
-    				v1.0.6: - 修复 iOS15 设备上 16:9 无法正确应用的问题<br>
-    				- 修复 iOS15 &amp; 16.0.x 设备上的系统集成（通知与通用链接）问题<br>
-    				v1.0.5: - 支持双侧手势操作！<br>
-    				- 手柄位置自动适应触发手势的位置<br>
-    				- 可禁用手柄移动<br>
-    				- 可自定义窗口圆角半径<br>
-    				- 可自定义选择器与屏幕边缘的距离<br>
-    				- 关闭隐藏录屏时的截图延迟<br>
-    				v1.0.4: - 自动隐藏手柄（可配置不活动一段时间后自动隐藏）<br>
-    				- 可自定义手柄高度与额外手势区域<br>
-    				- 可自定义手柄透明度<br>
-    				v1.0.3: - 更加一致的窗口打开位置处理（正确考虑中心长按与吸附状态）<br>
-    				- 修复 qq/wechat 授权与自动关闭问题<br>
-    				- 更加圆润的窗口圆角<br>
-    				- 切换全屏时更加流畅（修复 v1.0.2 的回归）<br>
-    				- 实现临时自由调整大小与移动（底部区域用于移动 / 右下/左下边缘用于调整大小）<br>
-    				v1.0.2: - 新增操作（VPN, 手电筒, 注销）<br>
-    				- 关闭窗口后正确停止应用（例如修复 TikTok 继续运行的问题）<br>
-    				- 新增选项以在打开相同应用的窗口时自动关闭全屏应用（默认开启）<br>
-    				- 原生 RootHide 支持<br>
-    				- 更好的通用链接处理：<br>
-    				  - 修复 iOS 17 的通知操作<br>
-    				  - 更好的后续处理<br>
-    				  - 在特定情况下（如授权）自动关闭窗口<br>
-    				v1.0.1: 优化性能，降低内存使用<br>
-    				v1.0.0: 初始发布
-			    </p>
-			</details>
-		</div>
-	</div>
+            <h2 class="h1">更新日志</h2>
+            <p>
+                所有插件的更新都会在更新公告 QQ 群（556484926）中通知，欢迎加入。<br><br>
+                11/20 - v1.5.2: - 修复：连续使用 Snapper3 操作时 SpringBoard 崩溃 <br>
+                11/19 - v1.5.1: - 修复：iOS 16 和 17 上小窗应用中 Face ID 提示反复出现 <br>
+                - 修复：iOS 26 上小窗应用中的相机 <br>
+                8/15 - v1.5.0: - 新功能：支持 iOS 26 <br>
+                - 修复：iOS 26 上系统将场景转入后台时，小窗应用变为白屏 <br>
+                - 修复：iOS 18 及以上版本横屏适配完全失效 <br>
+                - 修复：iOS 26 上打开应用时 SpringBoard 崩溃 <br>
+                - 修复：iOS 26 上设置页面图标过大 <br>
+                7/30 - v1.4.1: - 新功能：中心按钮新增快捷模式（反向）。选择应用时直接以窗口方式打开，按住中心按钮再选择应用则以全屏方式打开。长按并松开中心按钮，将以全屏方式打开最后一个窗口化的应用。 <br>
+                - 新功能：新增限制移动范围的选项，移动窗口时窗口将保持在屏幕内 <br>
+                - 修复：某些情况下窗口吸附会被悄悄禁用，直到注销（自 v1.3.6 起的回归问题） <br>
+                5/9 - v1.4.0: - 新功能：新增字母应用启动器，纵向滑动选择 a-z，横向滑动选择应用。与音量滑块一样，在选择器中长按该项目即可进入菜单。 <br>
+                - 新功能：可为点击和长按手柄自定义操作，例如交换全屏与小窗应用、将小窗应用以全屏打开等<br>
+            </p>
+            <details class="changelog_older">
+                <summary>显示更早的版本</summary>
+                <p>
+                    5/2 - v1.3.7: - 增强：改进前台应用检测，解决以下已知情况 <br>
+                    1. 以全屏打开已在窗口中打开的应用时，窗口不会关闭 <br>
+                    2. 在普通窗口中打开已在固定窗口中打开的应用时，窗口不会关闭 <br>
+                    3. 以全屏冷启动应用并立即关闭时，该应用不会被记录到最近应用中 <br>
+                    - 新功能：蜂窝数据开关 <br>
+                    4/18 - v1.3.6: - 修复：注销后音量滑块重置为 0 <br>
+                    - 修复：新动画引入的错误 <br>
+                    - 1. 打开或切换应用后立即吸附窗口，可能导致窗口异常 <br>
+                    - 2. 冷启动部分应用（如时钟或巨魔 TrollStore）会导致启动动画后窗口立即关闭 <br>
+                    - 3. 重新加载上述应用会导致窗口出现异常行为 <br>
+                    4/11 - v1.3.5: 修复 v1.3.4 引入的问题 <br>
+                    - 修复：打开应用时 SpringBoard 随机崩溃的问题<br>
+                    - 修复：动画开关的值未正确反映的问题<br>
+                    - 修复：启动动画期间窗口吸附被禁用的问题<br>
+                    4/11 - v1.3.4: - 新功能：可自定义图标大小 <br>
+                    - 新功能：调节显示亮度 / 音量的新操作。需要长按图标以打开这些操作的滑块。 <br>
+                    - 改进：窗口操作的动画更流畅。也可以在杂项设置中恢复为旧的快速动画。 <br>
+                    - 新功能：打开 Snapper3 历史记录的新操作 <br>
+                    4/5 - v1.3.3: - 新功能：现在可以自定义圆环半径与圆环间距，也可以选择统一图标大小。 <br>
+                    - 增强：现在可以选择在旋转设备时保留窗口！ <br>
+                    - 增强：新增解锁设备后保留已固定窗口的选项 <br>
+                    - 修复：窗口吸附且应用旋转为横屏时，正确限制窗口宽度 <br>
+                    - 修复：插件设置中部分单元格错位 <br>
+                    4/3 - v1.3.2: - 单窗口模式新功能：现在可以长按手柄，独立固定和取消固定某一个应用！适合在小窗中播放视频，让它独立留在屏幕上。（这意味着现在最多可同时显示 2 个窗口） <br>
+                    - 改进启动动画的背景颜色，使用该应用的正确颜色 <br>
+                    - 修复从锁屏相机扫描二维码并打开 URL 时锁屏不关闭、窗口出现异常的问题 / 从控制中心模块打开部分应用时控制中心不关闭的问题 <br>
+                    - 修复使用窗口时键盘偶尔不出现的小问题 <br>
+                    - 启用位置记忆选项时，为了清晰起见，在设置中隐藏窗口大小选项 <br>
+                    3/12 - v1.3.1: - 新增操作：使用 HammerIt 或 TransLux 进行全屏翻译和剪贴板文本翻译 <br>
+                    - 新增操作：使用 CopyLog、Kayoko 或 CopyVault 打开剪贴板历史（如果你正在使用“show copylog snippets”操作，请改用此操作） <br>
+                    - 略微改进与窗口相关的动画 <br>
+                    - 修复窗口打开过程中点击外部关闭窗口可能导致白屏的小问题 <br>
+                    - 修复某些条件下窗口大小被自动限制为最大 90% 的小问题 <br>
+                    3/7 - v1.3.0: - 支持在应用为横屏而设备为竖屏时显示键盘。需要将 MyrtleSupport 注入目标应用才能正确显示键盘。同时支持应用和设备都处于横屏时显示键盘。 <br>
+                    - 修复使用底部横条（Home 指示条）切换应用时键盘闪烁的小问题 <br>
+                    - 为更多应用添加第三方键盘振动支持（不会绕过之前提到的越狱环境特有的限制） <br>
+                    - 小幅改进选择器动画，使其更流畅、响应更快 <br>
+                    - 修复某些条件下手柄无法正确探出的问题 <br>
+                    - 新增禁用选择器动画并使用旧式高亮的选项 <br>
+                    2/28 - v1.2.6: - 为第三方键盘添加触觉反馈。需要启用将 MyrtleSupport 注入到应用的键盘扩展。（能否注入应用的插件取决于各越狱工具。我不清楚每个越狱是否可用，请不要问我。已确认 Dopamine 可用，nathanlr 和 Bootstrap 似乎不支持。） <br>
+                    - 在窗口中打开通知后正确关闭通知 <br>
+                    - 在 iOS 15 上强制打开时，窗口也会跟随深色 / 浅色切换 <br>
+                    - 在 iOS 15 上，用切换操作在竖屏与横屏应用之间切换时恢复为之前的行为，以避免奇怪的问题 <br>
+                    - 修复启动动画仍在播放时切换到全屏可能返回主屏幕的小问题 <br>
+                    - 新增触发 Myrtle 窗口的外部 API。如果你是开发者并有兴趣将 Myrtle 与你的插件集成，欢迎私信我了解详情。 <br>
+                    2/25 - v1.2.5: - 修复启动画面未完全结束时关闭或切换到全屏，导致窗口位置异常的问题 <br>
+                    - 改进动态调整大小，体验更流畅 <br>
+                    - 更改通用链接黑名单的行为： <br>
+                    1. 旧方式：仅禁用“任意应用 -> 被屏蔽的应用” <br>
+                    2. 新方式：同时禁用“任意应用 -> 被屏蔽的应用”和“被屏蔽的应用 -> 任意应用” <br>
+                    如果有应用的通用链接无法正常使用（例如无法登录），请将其加入黑名单。 <br>
+                    - 即使在窗口关闭期间系统主题发生变化，也会跟随系统深色 / 浅色主题 <br>
+                    - 新增选项：在应用启动器中按回车键时，选择打开应用还是仅关闭键盘 <br>
+                    2/24 - v1.2.4: - 原生支持快捷指令！**需要删除并重新添加现有的快捷指令** <br>
+                    - 现在可以在设置中点击操作的图标来自定义图标 <br>
+                    - 支持更高的帧率 <br>
+                    - 可能修复了部分应用在启动画面崩溃的问题 <br>
+                    - 为“点击外部操作”添加顶部和底部的排除区域，避免与系统手势冲突 <br>
+                    - 修复启用“在锁屏隐藏”选项时手柄被键盘遮挡的问题 <br>
+                    2/22 - v1.2.3: - 修复 v1.2.2 的回归问题： <br>
+                    1. 修复冷启动横屏应用时的旋转问题 <br>
+                    2. 修复打开相同应用或切换时的黑屏问题 <br>
+                    - 再次修复横屏时的键盘避让 <br>
+                    - 从最近应用列表中排除电话通话界面 <br>
+                    - 修复部分用户在加载启动画面时应用崩溃的问题 <br>
+                    - 改进全屏与窗口之间的切换：可能支持横竖屏之间的切换 <br>
+                    2/22 - v1.2.2: - 现在有了像样的启动动画！ <br>
+                    - 修复冷启动应用时吸附或调整窗口大小会破坏窗口布局的错误 <br>
+                    - 新增第 4 个圆环，可放更多应用 <br>
+                    - 修复横屏时窗口与键盘重叠时有时不会自动避让键盘的问题 <br>
+                    - 新增重新加载小窗应用的操作 <br>
+                    - 为点击外部操作增加更多选项：关闭窗口 / 吸附窗口（仅竖屏） <br>
+                    - 再次修复 iOS 15 横屏适配 <br>
+                    2/21 - v1.2.1: - 修复未启用双侧手势时启用点击外部操作导致的崩溃 <br>
+                    2/21 - v1.2.0: - 新增点击窗口外部时的操作选项：无操作 / 关闭窗口 / 吸附窗口 <br>
+                    - 改进横屏适配：现在支持在微信、X 等使用不同旋转方式的应用内旋转（可能还有更多应用） <br>
+                    - 修复横屏时的安全区域问题（现在始终使用原始安全区域） <br>
+                    - 修复设备主动旋转时或某些情况下手柄消失或位置错误的问题 <br>
+                    - 再次修复横屏时应用启动器被键盘遮挡的问题（因为 iOS 有时会给出错误的值） <br>
+                    - 新增在锁屏界面禁用手柄的选项 <br>
+                    2/20 - v1.1.7: - 修复横屏时应用启动器被键盘遮挡的问题 <br>
+                    - 修复 iOS 15 上应用旋转的自动适配 <br>
+                    - 修复 iOS 15 和 16.0.x 上通过通用链接登录后自动关闭窗口时的崩溃 <br>
+                    - 修复“在屏幕捕捉中隐藏选择器和手柄”选项的异常行为。现在窗口在录制中始终正确显示。 <br>
+                    - 支持冷启动横屏应用 <br>
+                    2/19 - v1.1.6: - 新增在特定条件下记忆窗口最后位置和大小的选项！ <br>
+                    1. 设备为竖屏且窗口为竖屏时，保存窗口大小和位置。 <br>
+                    2. 窗口已吸附且窗口为竖屏时，保存窗口大小。 <br>
+                    这也是为希望把窗口放在屏幕边缘或中央的用户准备的。 <br>
+                    - 更改上滑的行为：当窗口已离开默认吸附位置时，上滑会将窗口移回默认吸附位置，而不是吸附到另一个角落。 <br>
+                    2/16 - v1.1.5: - 修复以全屏打开小窗应用（16:9）时布局被破坏的错误（v1.1.4 的回归） <br>
+                    - 修复下滑时默认位置出现的小缝隙 <br>
+                    2/15 - v1.1.4: - 新增打开选择器 / 选择应用 / 触发中心长按时的动画 <br>
+                    - 修复切换全屏应用时部分应用被中断的问题 <br>
+                    2/14 - v1.1.3: - 修复某些情况下键盘无响应的问题（代价：在找到解决方案之前，输入区域将不再被放到底部） <br>
+                    - 更改获取最近应用的方式，改为手动记录，并考虑在窗口中打开的应用（窗口中打开的应用仍不会显示在应用切换器中 / 会排除已在选择器中的应用） <br>
+                    - 优化应用启动器： <br>
+                    1. 更可靠地自动打开键盘 <br>
+                    2. 按回车键选择并打开第一个结果 <br>
+                    3. 优化结果排序算法 <br>
+                    - 重新排列了设置中的部分选项 <br>
+                    2/13 - v1.1.2: - 自适应键盘高度：使用 16:9 比例时避免输入区域被键盘遮挡！窗口吸附时也让输入区域保持在底部！ <br>
+                    - 新增“智能打开通知”选项：窗口已吸附或位于主屏幕时，从通知以全屏打开应用，否则以小窗打开 <br>
+                    - 调整选择器颜色以保持更好的可见性，并支持浅色模式 <br>
+                    - 新增操作（竖排方向锁定 / 深色·浅色模式 / Wi-Fi / 定位服务） <br>
+                    2/12 - v1.1.1: - 新增交换小窗与全屏应用的操作！ <br>
+                    - 新增结束后台应用 / 正在播放的应用的操作 <br>
+                    - 在锁屏界面打开选择器时自动关闭锁屏界面 <br>
+                    - 修复在通知中心点击部分应用的通知导致异常行为的问题 <br>
+                    - 为 Snapper（冻结）添加延迟 <br>
+                    - 调整提示（toast）的位置和大小 <br>
+                    2/10 - v1.1.0: - 新增播放声音反馈的选项 <br>
+                    - 调整应用资源库的设计和颜色 <br>
+                    - 针对 iOS 15 的调整 <br>
+                    1. 由于之前的 16:9 支持会破坏多项功能，在 iOS 15 上再次禁用 16:9（修复横屏与全屏问题） <br>
+                    2. 作为替代，实现了部分支持，使用与 iOS 16 不同的方法。尚未完成，需要进一步研究。 <br>
+                    2/7 - v1.0.7: - 更好地支持系统浅色模式（设置图标与窗口边框） <br>
+                    - 修复从屏幕最边缘滑动时可能无法正确识别的错误 <br>
+                    - 修复小窗应用中的相机 <br>
+                    - 新增运行操作时禁用触觉反馈 / 显示提示的选项 <br>
+                    - 现在选择器会显示开关类操作的状态！（例如录屏、K2gecamen 录像、VPN 等） <br>
+                    - 新增忽略误触快速滑动的选项 <br>
+                    2/6 - v1.0.6: - 修复 iOS 15 设备上 16:9 无法正确应用的问题 <br>
+                    - 修复 iOS 15 和 16.0.x 设备上的系统集成（通知与通用链接） <br>
+                    2/5 - v1.0.5: - 新增允许双侧手势的选项！ <br>
+                    - 手柄位置自动适应触发手势的位置 <br>
+                    - 可禁用手柄移动 <br>
+                    - 可自定义窗口圆角 <br>
+                    - 可设置选择器与屏幕边缘的距离 <br>
+                    - 关闭“在录制中隐藏”时延迟截图 <br>
+                    2/4 - v1.0.4: - 一段时间无操作后自动隐藏手柄 <br>
+                    - 可自定义高度与额外手势区域 <br>
+                    - 可自定义手柄透明度 <br>
+                    2/3 - v1.0.3: - 窗口打开位置的处理更一致（吸附时和使用应用启动器时正确考虑中心长按） <br>
+                    - 修复 QQ / 微信的授权与自动关闭 <br>
+                    - 圆角更圆润 <br>
+                    - 切换到全屏更流畅（v1.0.2 的回归）<br>
+                    - 临时实现自由调整大小与移动（底部区域用于移动 / 右下、左下边缘用于调整大小）<br>
+                    2/1 - v1.0.2: - 新增操作（VPN、手电筒、注销） <br>
+                    - 关闭窗口后正确停止应用（例如修复 TikTok 继续运行的问题） <br>
+                    - 新增选项：在小窗中打开同一应用时自动关闭全屏应用（默认开启） <br>
+                    - 原生支持隐根（roothide） <br>
+                    - 更好的通用链接处理： <br>
+                    - 修复 iOS 17 的通知操作 <br>
+                    - 更好的后续处理 <br>
+                    - 在授权等特定情况下自动关闭窗口 <br>
+                    1/31 - v1.0.1: 优化性能，降低内存占用<br>
+                    1/30 - v1.0.0: 首次发布<br>
+                </p>
+            </details>
+        </div>
+    </div>
 </div>
 <!-- related-guides:start -->
 <section class="related_guides" hidden></section>
@@ -502,9 +510,9 @@
 <section class="other_tweaks" aria-labelledby="other-tweaks">
     <h2 class="h2" id="other-tweaks">其他插件</h2>
     <ul>
-        <li><a href="../../../tweak/mikkyy-pro/" hreflang="en"><img src="../../../web/images/Mikkyy.png" width="40" height="40" alt=""><span><b>Mikkyy Pro</b> <small class="other_tweaks_lang">英文</small><small>Modern, lightweight interface theming engine.</small></span></a></li>
-        <li><a href="../../../tweak/k2geisland/" hreflang="en"><img src="../../../web/images/K2geIsland.png" width="40" height="40" alt=""><span><b>K2geIsland</b> <small class="other_tweaks_lang">英文</small><small>Ultimate customization for Dynamic Island.</small></span></a></li>
-        <li><a href="../../../tweak/k2gecamen/" hreflang="en"><img src="../../../web/images/K2gecamen.png" width="40" height="40" alt=""><span><b>K2gecamen</b> <small class="other_tweaks_lang">英文</small><small>Capture moments anytime in the background.</small></span></a></li>
+        <li><a href="../mikkyy-pro/"><img src="../../../web/images/Mikkyy.png" width="40" height="40" alt=""><span><b>Mikkyy Pro</b><small>现代、轻量的界面主题引擎。</small></span></a></li>
+        <li><a href="../k2geisland/"><img src="../../../web/images/K2geIsland.png" width="40" height="40" alt=""><span><b>K2geIsland</b><small>全方位自定义灵动岛。</small></span></a></li>
+        <li><a href="../k2gecamen/"><img src="../../../web/images/K2gecamen.png" width="40" height="40" alt=""><span><b>K2gecamen</b><small>随时在后台记录每个瞬间。</small></span></a></li>
     </ul>
 </section>
 <!-- other-tweaks:end -->
@@ -512,7 +520,6 @@
 <script src="../../../web/js/lang-notice.js" defer></script>
 <!-- lang-notice:end -->
 <div class="footer">
-	© 2023-2026 mafu
+    © 2023-2026 mafu
 </div>
 </body>
-</html>

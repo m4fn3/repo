@@ -3,6 +3,18 @@ body {
     background-color: #E6DACB;
 }
 
+/* CJK pages: Latin keeps the same fonts; Han/Kana fall back to a font of the page's language
+   (avoids Japanese glyph shapes on Chinese pages and the reverse on systems without lang-aware fallback). */
+html:lang(ja) body {
+    font-family: Calibr, Candara, Segoe, Segoe UI, Optima, Arial, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, "Noto Sans JP", sans-serif;
+}
+html:lang(zh-Hans) body {
+    font-family: Calibr, Candara, Segoe, Segoe UI, Optima, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
+}
+html:lang(zh-Hant) body {
+    font-family: Calibr, Candara, Segoe, Segoe UI, Optima, Arial, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif;
+}
+
 p {
     color: #442424;
 }

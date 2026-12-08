@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Myrtle – 越獄多工插件：浮動視窗、分割畫面（iOS 15–26）</title>
+    <meta name="description" content="Myrtle 是一款越獄多工插件，將 App 切換、浮動視窗與系統操作整合到一次邊緣手勢中。支援 iOS 15–26 無根、隱根越獄。價格 1000 日圓。">
+    <link rel="canonical" href="https://mafu.dev/zh-hant/tweak/myrtle/">
+    <link rel="alternate" hreflang="en" href="https://mafu.dev/tweak/myrtle/">
+    <link rel="alternate" hreflang="ja" href="https://mafu.dev/ja/tweak/myrtle/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://mafu.dev/zh-hans/tweak/myrtle/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://mafu.dev/zh-hant/tweak/myrtle/">
+    <link rel="alternate" hreflang="x-default" href="https://mafu.dev/tweak/myrtle/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="mafu's repo">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:url" content="https://mafu.dev/zh-hant/tweak/myrtle/">
+    <meta property="og:title" content="Myrtle – 越獄多工插件：浮動視窗、分割畫面（iOS 15–26）">
+    <meta property="og:description" content="Myrtle 是一款越獄多工插件，將 App 切換、浮動視窗與系統操作整合到一次邊緣手勢中。支援 iOS 15–26 無根、隱根越獄。價格 1000 日圓。">
+    <meta property="og:image" content="https://mafu.dev/web/images/Myrtle.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Myrtle – 越獄多工插件：浮動視窗、分割畫面（iOS 15–26）">
+    <meta name="twitter:description" content="Myrtle 是一款越獄多工插件，將 App 切換、浮動視窗與系統操作整合到一次邊緣手勢中。支援 iOS 15–26 無根、隱根越獄。價格 1000 日圓。">
+    <meta name="twitter:image" content="https://mafu.dev/web/images/Myrtle.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mafu.dev/zh-hant/tweak/myrtle/#app",
+      "name": "Myrtle",
+      "description": "Myrtle 是一款越獄多工插件，將 App 切換、浮動視窗與系統操作整合到一次邊緣手勢中。支援 iOS 15–26 無根、隱根越獄。價格 1000 日圓。",
+      "url": "https://mafu.dev/zh-hant/tweak/myrtle/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "iOS 15 至 iOS 26（越獄：無根 rootless、隱根 roothide）",
+      "softwareVersion": "1.5.2",
+      "dateModified": "2026-11-20",
+      "inLanguage": "zh-Hant",
+      "image": "https://mafu.dev/web/images/Myrtle.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://mafu.dev/#person",
+        "name": "mafu",
+        "alternateName": "m4fn3",
+        "url": "https://mafu.dev/",
+        "sameAs": [
+          "https://github.com/m4fn3",
+          "https://twitter.com/m4fn3"
+        ]
+      },
+      "screenshot": [
+        "https://mafu.dev/web/images/Myrtle_preview1.png",
+        "https://mafu.dev/web/images/Myrtle_preview2.png",
+        "https://mafu.dev/web/images/Myrtle_preview3.png",
+        "https://mafu.dev/web/images/Myrtle_preview4.png",
+        "https://mafu.dev/web/images/Myrtle_preview5.png"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "1000",
+        "priceCurrency": "JPY",
+        "url": "https://ko-fi.com/s/48b067ed20",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "mafu's repo",
+          "item": "https://mafu.dev/zh-hant/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Myrtle",
+          "item": "https://mafu.dev/zh-hant/tweak/myrtle/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mafu.dev/zh-hant/tweak/myrtle/#faq",
+      "inLanguage": "zh-Hant",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Myrtle 支援哪些 iOS 版本與越獄環境？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支援 iOS 15 ~ 26 的 iPhone，無根（rootless）或隱根（roothide）越獄環境。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Myrtle 有哪些功能？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "將 App 切換、浮動視窗與系統操作整合到一次邊緣手勢中，不必離開目前的畫面就能繼續處理其他事情。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Myrtle 支援 iPad 嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不支援。Myrtle 僅適用於 iPhone，不支援 iPad。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "一組授權可以用在幾台裝置上？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一組授權最多可用於您本人的 2 台裝置，不可轉讓、不可共用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以退款嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "僅在插件的主要功能於網站明確列為支援的 iOS 版本上完全無法使用、於購買後 48 小時內回報，且無法在合理時間內提供修正時，才受理退款。"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="../../../web/css/style.css"/>
+    <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="../../../web/images/favicon.ico"/>
+    <link rel="icon" type="image/png" sizes="192x192" href="../../../web/images/icon-192.png"/>
+    <link rel="apple-touch-icon" href="../../../web/images/apple-touch-icon.png"/>
+</head>
+<body>
+<!-- site-header:start -->
+<header class="site_head">
+    <nav class="site_head_nav" aria-label="Site">
+        <a class="site_head_home" href="../../"><img src="../../../web/images/home-64.png" alt="" width="22" height="22">首頁</a>
+        <a href="../../../guide/">指南</a>
+    </nav>
+    <div class="site_head_right">
+        <details class="lang_menu">
+            <summary aria-label="語言: 繁體中文"><svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>繁體</span></summary>
+            <ul>
+                <li><a href="../../../tweak/myrtle/" hreflang="en" lang="en">English</a></li>
+                <li><a href="../../../ja/tweak/myrtle/" hreflang="ja" lang="ja">日本語</a></li>
+                <li><a href="../../../zh-hans/tweak/myrtle/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+                <li><a href="./" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li>
+            </ul>
+        </details>
+        <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3" aria-label="Twitter"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3" aria-label="GitHub"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+    </div>
+</header>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>
+<!-- site-header:end -->
+<div class="detail">
+    <div class="detail_title">
+        <div class="package">
+            <img src="../../../web/images/Myrtle.png" alt="Myrtle 圖示">
+            <div class="package_info">
+                <h1 class="package_name">Myrtle</h1>
+                <p class="package_desc">一個邊緣手勢，實現極致多工。</p>
+                <!-- version-line:start -->
+                <p class="package_meta">v1.5.2 · <time datetime="2026-11-20">2026年11月更新</time> · iOS 15–26</p>
+                <!-- version-line:end -->
+            </div>
+            <div class="purchase">
+                <p>價格：1000 日圓（≈5.99 美元）</p>
+                <a href="/buy/myrtle" rel="nofollow">購買</a>
+            </div>
+        </div>
+        <!-- add-repo:start -->
+        <div class="add_repo" role="group" aria-label="新增軟體源">
+            <span class="add_repo_label">新增軟體源</span>
+            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="已複製">複製</button></span>
+        </div>
+        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+        <!-- add-repo:end -->
+    </div>
+    <div class="detail_content">
+        <div class="detail_text">
+            <p>Myrtle 是一款多工插件：將 App 切換、浮動視窗與系統操作整合到一次邊緣手勢中，不必離開目前的畫面，就能用浮動視窗（類似分割畫面、分屏）同時處理其他事情。支援 iOS 15 ~ 26 的 iPhone，無根（rootless）或隱根（roothide）越獄環境。</p>
+
+            <div class="detail_preview_box">
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview1.png" alt="Myrtle 的半圓形邊緣選擇器，含 App 與系統操作">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview2.png" alt="在另一個 App 上方以浮動視窗開啟的社群 App">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview3.png" alt="字母 App 啟動器與鍵盤旁的浮動 App 視窗">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview4.png" alt="固定在字母 App 啟動器上方的影片視窗">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/Myrtle_preview5.png" alt="橫向畫面下的浮動視窗與鍵盤支援">
+                </div>
+            </div>
+
+            <h2 class="h1">相容性</h2>
+            <p>
+                iOS 15 ~ 26 的 iPhone，無根或隱根越獄環境。<br>
+                不支援 iPad。
+            </p>
+
+            <h2 class="h1">購買</h2>
+            <p>
+                點選上方的「購買」按鈕開啟結帳頁面，並仔細確認購買內容。<br>
+                可使用 PayPal 與信用卡付款。<br>
+                * 如需使用支付寶等中國支付方式，請透過官方經銷商購買（微信：henan-0318，需支付少量手續費）。<br>
+            </p>
+            <h2 class="h1">使用方法</h2>
+            <p>
+                1. 購買授權並複製授權碼。<br>
+                2. 新增<a href="../../" target="_blank">本軟體源</a>，然後安裝 Myrtle。<br>
+                3. 在設定 App 中開啟 Myrtle。<br>
+                4. 輸入授權碼並啟用 Myrtle。<br>
+                * 每次更新後需要重新啟用，但不必再次輸入授權碼。<br>
+                5. 在「Main Settings（主要設定）」中選擇你喜歡的行為。<br>
+                * 啟用時遇到問題，請透過 Twitter（@m4fn3）或寄信至 m4fn3q@gmail.com 聯絡。<br>
+                * 一組授權最多可用於您本人的 2 台裝置，不可轉讓、不可共用。
+            </p>
+
+            <h2 class="h1">功能</h2>
+            <p>你可以把 Myrtle 當作輕巧的單視窗多工工具，也可以在需要同時使用多個 App 時開啟多視窗模式。邊緣選擇器也讓常用 App 和日常系統操作隨手可得。</p>
+            <h3 class="h2">美觀的邊緣把手</h3>
+            <p>
+                可將輕巧的把手放在螢幕左側或右側邊緣，水平滑動一次即可開啟 Myrtle。<br>
+                把手礙事時可以上下移動，也可以在截圖與螢幕錄影中隱藏。<br>
+                打字時把手會自動避開鍵盤。<br>
+                點一下與長按可分別設定操作：開啟或關閉上一個視窗、固定視窗、交換全螢幕與視窗中的 App，或將視窗中的 App 切換為全螢幕。
+            </p>
+            <h3 class="h2">半圓形 App 選擇器</h3>
+            <p>
+                用喜愛的 App、最近使用的 App 與日常操作組成選擇器。<br>
+                可自訂內圈半徑、圓環間距、圖示大小，以及外圈圖示是否逐層縮小。<br>
+                開啟字母 App 選擇器，上下滑動選擇字母，再左右滑動選擇 App。<br>
+                可執行捷徑、開啟 URL、截圖、開始螢幕錄影、開啟控制中心或通知中心、切換行動數據、用滑桿調整亮度或音量、開啟 Snapper 3 或剪貼簿記錄，以及呼叫 K2gecamen 等支援的第三方插件。<br>
+                中心按鈕有「基本／快速／快速（反向）」三種樣式，可選擇一般選取時以全螢幕或視窗開啟 App。選用的懸停預覽讓選取更輕鬆。
+            </p>
+            <h3 class="h2">浮動視窗</h3>
+            <p>
+                可選擇單視窗模式（推薦）或多視窗模式。<br>
+                <br>
+                單視窗模式可快速叫出一個專注的浮動視窗，隨時切換視窗中的 App；也可以單獨固定一個 App，再在旁邊開啟另一個視窗，螢幕上最多同時顯示兩個 App。<br>
+                視窗可直接移動與調整大小，也可以滑動把手讓它吸附到上方角落。視窗大小、位置記憶、圓角、鍵盤位置與旋轉行為都可以設定。<br>
+                移動時可讓視窗始終留在螢幕內，鎖定再解鎖後可保留已固定的視窗，直向與橫向下鍵盤都能顯示在視窗外，方便輸入。<br>
+                <br>
+                多視窗模式可開啟多個獨立視窗，分別移動、調整大小或關閉。<br>
+                只有多視窗模式需要 Havoc 源的 <a href="https://havoc.app/package/aerial">Aerial by uz.ra</a>，單視窗模式不需要 Aerial。<br>
+                由 Aerial 本身造成的問題不在 Myrtle 的支援範圍內。<br>
+            </p>
+            <h3 class="h2">系統整合</h3>
+            <p>
+                通用連結、分享的檔案、AirDrop 與通知，都能直接在浮動視窗中開啟。<br>
+                選擇器也可以在你設定的時間內，優先顯示最近傳來通知的 App。
+            </p>
+            <h3 class="h2">支援 16:9 比例</h3>
+            <p>
+                單視窗模式可使用精簡的 16:9 版面，適合看影片，也更節省螢幕空間。<br>
+                可依 App 設定，也可以在視窗吸附到角落時或裝置橫向時自動套用。版面異常的 App 可以排除。
+            </p>
+            <h2 class="h1">Myrtle 有何不同</h2>
+            <p>
+                許多多工插件的設計前提是同時開著多個視窗，比較接近「幕前調度」（Stage Manager）。Myrtle 則專注在操作手感：從邊緣滑入、選好 App，它就以一個浮動視窗開在目前的畫面上；收起來也一樣快。沒有需要瞄準的小視窗按鈕，記住幾個簡單手勢後，就不需要任何手指特技。<br>
+                單視窗模式最多顯示兩個浮動視窗：正在使用的一個，以及（如果有固定）另一個。需要更多視窗時，可使用多視窗模式（需要 Aerial）。<br>
+                Myrtle 也支援多數多工插件沒有的功能：視窗會隨裡面的 App 自動旋轉，通用連結與通知可直接在視窗中開啟，影片還能使用精簡的 16:9 視窗。
+            </p>
+            <h2 class="h1">規格</h2>
+            <h3 class="h2">中心按鈕樣式</h3>
+            <p>
+                基本模式：中心按鈕是一個切換開關，決定選取 App 時要以全螢幕或視窗開啟（中心圖示顯示目前狀態）。<br>
+                    - 長按並放開中心按鈕，可開啟最後一個以視窗開啟的 App（僅限「以視窗開啟」狀態）。<br>
+                <br>
+                快速模式：中心按鈕用來開啟最後一個以視窗開啟的 App。<br>
+                    - 選取 App 時，會以全螢幕開啟。<br>
+                    - 按住中心按鈕再選取 App，會直接以視窗開啟。<br>
+                <br>
+                快速模式（反向）：中心按鈕用來開啟最後一個以視窗開啟的 App。<br>
+                    - 選取 App 時，會直接以視窗開啟。<br>
+                    - 按住中心按鈕再選取 App，會以全螢幕開啟。<br>
+                    - 長按並放開中心按鈕，會以全螢幕開啟最後一個以視窗開啟的 App。<br>
+                <br>
+                三種模式共同的行為：<br>
+                    - 已有 App 以視窗開啟時，無論處於哪種狀態，選取 App 都會以視窗開啟，中心按鈕會變成關閉視窗的按鈕。<br>
+                    - 已開啟的 App 吸附在上方角落時，無論處於哪種狀態，選取 App 都會以全螢幕開啟。<br>
+                    - 長按並放開中心的關閉按鈕，可將目前視窗中的 App 以全螢幕開啟（僅限單視窗模式）。<br>
+                <br>
+                長按中心按鈕到足以觸發中心長按操作時，會以觸覺回饋提示你。這個時間可在「Selector Settings（選擇器設定）」中調整。建議在熟悉之前不要調短，否則可能誤觸。
+            </p>
+            <h2 class="h1">退款政策</h2>
+            <p>
+                僅在使用者於購買後 48 小時內回報，插件的主要功能在網站明確列為支援的 iOS 版本上完全無法使用，且我無法在合理時間內提供修正時，才受理退款。若符合上述條件並希望申請退款，請來訊並附上裝置資訊、問題詳情（附截圖或螢幕錄影）以及購買資訊。
+            </p>
+            <h2 class="h1" id="faq">常見問題</h2>
+            <h3 class="h2">Myrtle 支援哪些 iOS 版本與越獄環境？</h3>
+            <p>支援 iOS 15 ~ 26 的 iPhone，無根（rootless）或隱根（roothide）越獄環境。</p>
+            <h3 class="h2">Myrtle 有哪些功能？</h3>
+            <p>將 App 切換、浮動視窗與系統操作整合到一次邊緣手勢中，不必離開目前的畫面就能繼續處理其他事情。</p>
+            <h3 class="h2">Myrtle 支援 iPad 嗎？</h3>
+            <p>不支援。Myrtle 僅適用於 iPhone，不支援 iPad。</p>
+            <h3 class="h2">一組授權可以用在幾台裝置上？</h3>
+            <p>一組授權最多可用於您本人的 2 台裝置，不可轉讓、不可共用。</p>
+            <h3 class="h2">可以退款嗎？</h3>
+            <p>僅在插件的主要功能於網站明確列為支援的 iOS 版本上完全無法使用、於購買後 48 小時內回報，且無法在合理時間內提供修正時，才受理退款。</p>
+
+            <h2 class="h1">更新日誌</h2>
+            <p>
+                所有插件的更新都會在更新公告 QQ 群（556484926）中通知，歡迎加入。<br><br>
+                11/20 - v1.5.2: - 修正：連續使用 Snapper3 操作時 SpringBoard 當機 <br>
+                11/19 - v1.5.1: - 修正：iOS 16 與 17 上視窗中的 App 不斷跳出 Face ID 提示 <br>
+                - 修正：iOS 26 上視窗中 App 的相機 <br>
+                8/15 - v1.5.0: - 新功能：支援 iOS 26 <br>
+                - 修正：iOS 26 上系統將場景移至背景時，視窗中的 App 變成白畫面 <br>
+                - 修正：iOS 18 以上版本橫向適配完全無效 <br>
+                - 修正：iOS 26 上開啟 App 時 SpringBoard 當機 <br>
+                - 修正：iOS 26 上設定頁面的圖示過大 <br>
+                7/30 - v1.4.1: - 新功能：中心按鈕新增快速模式（反向）。選取 App 時直接以視窗開啟，按住中心按鈕再選取 App 則以全螢幕開啟。長按並放開中心按鈕，會以全螢幕開啟最後一個以視窗開啟的 App。 <br>
+                - 新功能：新增限制移動範圍的選項，移動視窗時讓視窗保持在螢幕內 <br>
+                - 修正：某些情況下視窗吸附會在不知不覺中失效，直到重新啟動 SpringBoard（自 v1.3.6 起的回歸問題） <br>
+                5/9 - v1.4.0: - 新功能：新增字母 App 啟動器，上下滑動選擇 a-z，左右滑動選擇 App。與音量滑桿一樣，在選擇器中長按該項目即可進入選單。 <br>
+                - 新功能：可為點一下與長按把手自訂操作，例如交換全螢幕與視窗中的 App、將視窗中的 App 以全螢幕開啟等<br>
+            </p>
+            <details class="changelog_older">
+                <summary>顯示更早的版本</summary>
+                <p>
+                    5/2 - v1.3.7: - 增強：改善前景 App 的偵測，解決以下已知情況 <br>
+                    1. 以全螢幕開啟已在視窗中開啟的 App 時，視窗不會關閉 <br>
+                    2. 在一般視窗中開啟已在固定視窗中開啟的 App 時，視窗不會關閉 <br>
+                    3. 以全螢幕冷啟動 App 並立即關閉時，該 App 不會被記錄到最近使用的 App <br>
+                    - 新功能：行動數據開關 <br>
+                    4/18 - v1.3.6: - 修正：重新啟動 SpringBoard 後音量滑桿歸零 <br>
+                    - 修正：新動畫帶來的錯誤 <br>
+                    - 1. 開啟或切換 App 後立刻吸附視窗，可能造成視窗異常 <br>
+                    - 2. 冷啟動部分 App（如時鐘或巨魔 TrollStore）會在啟動動畫後立刻關閉視窗 <br>
+                    - 3. 重新載入上述 App 會造成視窗出現非預期的行為 <br>
+                    4/11 - v1.3.5: 修正 v1.3.4 帶來的問題 <br>
+                    - 修正：開啟 App 時 SpringBoard 隨機當機的問題<br>
+                    - 修正：動畫開關的值未正確反映的問題<br>
+                    - 修正：啟動動畫期間視窗吸附失效的問題<br>
+                    4/11 - v1.3.4: - 新功能：可自訂圖示大小 <br>
+                    - 新功能：調整螢幕亮度／音量的新操作。需要長按圖示才會開啟這些操作的滑桿。 <br>
+                    - 改善：視窗操作的動畫更流暢。也可以在其他設定（misc）中改回舊的快速動畫。 <br>
+                    - 新功能：開啟 Snapper3 記錄的新操作 <br>
+                    4/5 - v1.3.3: - 新功能：現在可以自訂圓環半徑與圓環間距，也可以選擇統一圖示大小。 <br>
+                    - 增強：現在可以選擇在旋轉裝置時保留視窗！ <br>
+                    - 增強：新增解鎖裝置後保留已固定視窗的選項 <br>
+                    - 修正：視窗吸附且 App 旋轉為橫向時，正確限制視窗寬度 <br>
+                    - 修正：插件設定中部分儲存格錯位 <br>
+                    4/3 - v1.3.2: - 單視窗模式新功能：現在可以長按把手，單獨固定與取消固定某一個 App！適合在視窗中播放影片，讓它獨立留在螢幕上。（也就是現在最多可同時顯示 2 個視窗） <br>
+                    - 改善啟動動畫的背景顏色，使用該 App 的正確顏色 <br>
+                    - 修正從鎖定畫面相機掃描 QR Code 並開啟 URL 時鎖定畫面不會關閉、視窗出錯的問題／從控制中心模組開啟部分 App 時控制中心不會關閉的問題 <br>
+                    - 修正使用視窗時鍵盤偶爾不出現的小問題 <br>
+                    - 開啟位置記憶選項時，為了清楚起見，在設定中隱藏視窗大小選項 <br>
+                    3/12 - v1.3.1: - 新增操作：使用 HammerIt 或 TransLux 進行全螢幕翻譯與剪貼簿文字翻譯 <br>
+                    - 新增操作：使用 CopyLog、Kayoko 或 CopyVault 開啟剪貼簿記錄（如果你正在使用「show copylog snippets」操作，請改用此操作） <br>
+                    - 稍微改善與視窗相關的動畫 <br>
+                    - 修正視窗開啟過程中點選外部關閉視窗，可能造成空白畫面的小問題 <br>
+                    - 修正某些條件下視窗大小被自動限制為最大 90% 的小問題 <br>
+                    3/7 - v1.3.0: - 支援在 App 為橫向、裝置為直向時顯示鍵盤。需要將 MyrtleSupport 注入目標 App 才能正確顯示鍵盤。也支援 App 與裝置都為橫向時顯示鍵盤。 <br>
+                    - 修正使用主畫面指示條切換 App 時鍵盤閃爍的小錯誤 <br>
+                    - 為更多 App 加入第三方鍵盤震動支援（不會繞過先前提到的越獄環境特有限制） <br>
+                    - 小幅改善選擇器動畫，讓它更流暢、反應更快 <br>
+                    - 修正某些條件下把手無法正確探出的問題 <br>
+                    - 新增停用選擇器動畫並使用舊式醒目提示的選項 <br>
+                    2/28 - v1.2.6: - 為第三方鍵盤加入觸覺回饋。需要開啟將 MyrtleSupport 注入 App 的鍵盤延伸功能。（能否注入 App 的外掛取決於各越獄工具。我不清楚每種越獄是否可行，請不要問我。已確認 Dopamine 可用，nathanlr 與 Bootstrap 似乎不支援。） <br>
+                    - 在視窗中開啟通知後，正確關閉通知 <br>
+                    - 在 iOS 15 上強制開啟時，視窗也會跟著深色／淺色切換 <br>
+                    - 在 iOS 15 上，用切換操作在直向與橫向 App 之間切換時恢復先前的行為，以避免奇怪的問題 <br>
+                    - 修正啟動動畫仍在播放時切換到全螢幕，可能會回到主畫面的小問題 <br>
+                    - 新增觸發 Myrtle 視窗的外部 API。如果你是開發者，並有興趣讓 Myrtle 與你的插件整合，歡迎私訊我了解詳情。 <br>
+                    2/25 - v1.2.5: - 修正啟動畫面尚未完全結束時關閉或切換到全螢幕，導致視窗位置異常的問題 <br>
+                    - 改善動態調整大小，體驗更流暢 <br>
+                    - 變更通用連結黑名單的行為： <br>
+                    1. 舊方式：只停用「任何 App -> 被封鎖的 App」 <br>
+                    2. 新方式：同時停用「任何 App -> 被封鎖的 App」與「被封鎖的 App -> 任何 App」 <br>
+                    如果有 App 的通用連結無法正常運作（例如無法登入），請將它加入黑名單。 <br>
+                    - 即使在視窗關閉期間系統主題改變，也會跟著系統深色／淺色主題 <br>
+                    - 新增選項：在 App 啟動器中按 Return 鍵時，選擇開啟 App 或只關閉鍵盤 <br>
+                    2/24 - v1.2.4: - 原生支援捷徑！**需要刪除並重新加入現有的捷徑** <br>
+                    - 現在可以在設定中點選操作的圖示來自訂圖示 <br>
+                    - 支援更高的更新率 <br>
+                    - 可能修正了部分 App 在啟動畫面當機的問題 <br>
+                    - 為「點選外部時的操作」加入上下的排除區域，避免與系統手勢衝突 <br>
+                    - 修正開啟「在鎖定畫面隱藏」選項時，把手被鍵盤遮住的問題 <br>
+                    2/22 - v1.2.3: - 修正 v1.2.2 的回歸問題： <br>
+                    1. 修正冷啟動橫向 App 時的旋轉問題 <br>
+                    2. 修正開啟相同 App 或切換時的黑畫面 <br>
+                    - 再次修正橫向時的鍵盤避讓 <br>
+                    - 將電話通話畫面從最近使用的 App 清單中排除 <br>
+                    - 修正部分使用者在載入啟動畫面時 App 當機的問題 <br>
+                    - 改善全螢幕與視窗之間的切換：可能支援直向與橫向之間的切換 <br>
+                    2/22 - v1.2.2: - 現在有像樣的啟動動畫了！ <br>
+                    - 修正冷啟動 App 時吸附或調整視窗大小會破壞視窗版面的錯誤 <br>
+                    - 新增第 4 個圓環，可放更多 App <br>
+                    - 修正橫向時視窗與鍵盤重疊，有時不會自動避開鍵盤的問題 <br>
+                    - 新增重新載入視窗中 App 的操作 <br>
+                    - 為點選外部時的操作新增更多選項：關閉視窗／吸附視窗（僅限直向） <br>
+                    - 再次修正 iOS 15 的橫向適配 <br>
+                    2/21 - v1.2.1: - 修正未開啟雙側手勢時開啟點選外部操作造成的當機 <br>
+                    2/21 - v1.2.0: - 新增點選視窗外部時的操作選項：不執行任何動作／關閉視窗／吸附視窗 <br>
+                    - 改善橫向適配：現在支援在微信、X 等使用不同旋轉方式的 App 內旋轉（可能還有更多 App） <br>
+                    - 修正橫向時的安全區域問題（現在一律使用原本的安全區域） <br>
+                    - 修正裝置主動旋轉時或某些情況下，把手消失或位置錯誤的問題 <br>
+                    - 再次修正橫向時 App 啟動器被鍵盤遮住的問題（因為 iOS 有時會給出錯誤的值） <br>
+                    - 新增在鎖定畫面停用把手的選項 <br>
+                    2/20 - v1.1.7: - 修正橫向時 App 啟動器被鍵盤遮住的問題 <br>
+                    - 修正 iOS 15 上 App 旋轉的自動適配 <br>
+                    - 修正 iOS 15 與 16.0.x 上透過通用連結登入後自動關閉視窗時的當機 <br>
+                    - 修正「在螢幕擷取中隱藏選擇器與把手」選項的異常行為。現在視窗在錄影中一律會正確顯示。 <br>
+                    - 支援冷啟動橫向 App <br>
+                    2/19 - v1.1.6: - 新增在特定條件下記住視窗最後位置與大小的選項！ <br>
+                    1. 裝置為直向且視窗為直向時，儲存視窗大小與位置。 <br>
+                    2. 視窗已吸附且視窗為直向時，儲存視窗大小。 <br>
+                    這也是為了想把視窗放在螢幕邊緣或中央的使用者。 <br>
+                    - 變更向上滑動的行為：當視窗已離開預設吸附位置時，向上滑動會把視窗移回預設吸附位置，而不是吸附到另一個角落。 <br>
+                    2/16 - v1.1.5: - 修正以全螢幕開啟視窗中的 App（16:9）時版面被破壞的錯誤（v1.1.4 的回歸） <br>
+                    - 修正向下滑動時預設位置出現的小縫隙 <br>
+                    2/15 - v1.1.4: - 新增開啟選擇器／選取 App／觸發中心長按時的動畫 <br>
+                    - 修正切換全螢幕 App 時部分 App 被中斷的問題 <br>
+                    2/14 - v1.1.3: - 修正某些情況下鍵盤沒有反應的問題（代價：在找到解決方法之前，輸入區域不會再被放到底部） <br>
+                    - 變更取得最近使用 App 的方式，改為手動記錄並考慮在視窗中開啟的 App（視窗中開啟的 App 仍不會顯示在 App 切換器中／會排除已在選擇器中的 App） <br>
+                    - 最佳化 App 啟動器： <br>
+                    1. 更可靠地自動開啟鍵盤 <br>
+                    2. 按 Return 鍵選取並開啟第一個結果 <br>
+                    3. 最佳化結果排序演算法 <br>
+                    - 重新排列設定中的部分項目 <br>
+                    2/13 - v1.1.2: - 自動調整鍵盤高度：使用 16:9 比例時避免輸入區域被鍵盤遮住！視窗吸附時也讓輸入區域保持在底部！ <br>
+                    - 新增「智慧開啟通知」選項：視窗已吸附或位於主畫面時，從通知以全螢幕開啟 App，否則以視窗開啟 <br>
+                    - 調整選擇器顏色以維持更好的可視性，並支援淺色模式 <br>
+                    - 新增操作（直向鎖定／深色・淺色模式／Wi-Fi／定位服務） <br>
+                    2/12 - v1.1.1: - 新增交換視窗與全螢幕 App 的操作！ <br>
+                    - 新增結束背景 App／正在播放的 App 的操作 <br>
+                    - 在鎖定畫面開啟選擇器時，自動關閉鎖定畫面 <br>
+                    - 修正在通知中心點選部分 App 的通知時出現非預期行為的問題 <br>
+                    - 為 Snapper（凍結）加入延遲 <br>
+                    - 調整提示（toast）的位置與大小 <br>
+                    2/10 - v1.1.0: - 新增播放音效回饋的選項 <br>
+                    - 調整 App 資料庫的設計與顏色 <br>
+                    - 針對 iOS 15 的調整 <br>
+                    1. 由於先前的 16:9 支援會破壞多項功能，在 iOS 15 上再次停用 16:9（修正橫向與全螢幕問題） <br>
+                    2. 作為替代，實作了部分支援，使用與 iOS 16 不同的方法。尚未完成，還需要進一步研究。 <br>
+                    2/7 - v1.0.7: - 更完整地支援系統淺色模式（設定圖示與視窗邊框） <br>
+                    - 修正從螢幕最邊緣滑動時可能無法正確辨識的錯誤 <br>
+                    - 修正視窗中 App 的相機 <br>
+                    - 新增執行操作時停用觸覺回饋／顯示提示的選項 <br>
+                    - 現在選擇器會顯示開關類操作的狀態！（例如螢幕錄影、K2gecamen 錄影、VPN 等） <br>
+                    - 新增忽略不小心快速滑動的選項 <br>
+                    2/6 - v1.0.6: - 修正 iOS 15 裝置上 16:9 無法正確套用的問題 <br>
+                    - 修正 iOS 15 與 16.0.x 裝置上的系統整合（通知與通用連結） <br>
+                    2/5 - v1.0.5: - 新增允許雙側手勢的選項！ <br>
+                    - 把手位置會自動配合觸發手勢的位置 <br>
+                    - 可停用把手移動 <br>
+                    - 可自訂視窗圓角 <br>
+                    - 可設定選擇器與螢幕邊緣的距離 <br>
+                    - 關閉「在錄影中隱藏」時延遲截圖 <br>
+                    2/4 - v1.0.4: - 一段時間沒有操作後自動隱藏把手 <br>
+                    - 可自訂高度與額外的手勢區域 <br>
+                    - 可自訂把手透明度 <br>
+                    2/3 - v1.0.3: - 視窗開啟位置的處理更一致（吸附時與使用 App 啟動器時正確考慮中心長按） <br>
+                    - 修正 QQ／微信的授權與自動關閉 <br>
+                    - 圓角更圓 <br>
+                    - 切換到全螢幕更流暢（v1.0.2 的回歸）<br>
+                    - 暫時實作自由調整大小與移動（底部區域用於移動／右下、左下邊緣用於調整大小）<br>
+                    2/1 - v1.0.2: - 新增操作（VPN、手電筒、重新啟動 SpringBoard） <br>
+                    - 關閉視窗後正確停止 App（例如修正 TikTok 持續執行的問題） <br>
+                    - 新增選項：在視窗中開啟同一個 App 時，自動關閉全螢幕的 App（預設開啟） <br>
+                    - 原生支援隱根（roothide） <br>
+                    - 更好的通用連結處理： <br>
+                    - 修正 iOS 17 的通知操作 <br>
+                    - 更好的後續處理 <br>
+                    - 在授權等特定情況下自動關閉視窗 <br>
+                    1/31 - v1.0.1: 最佳化效能，降低記憶體用量<br>
+                    1/30 - v1.0.0: 首次發布<br>
+                </p>
+            </details>
+        </div>
+    </div>
+</div>
+<!-- related-guides:start -->
+<section class="related_guides" hidden></section>
+<!-- related-guides:end -->
+<!-- other-tweaks:start -->
+<section class="other_tweaks" aria-labelledby="other-tweaks">
+    <h2 class="h2" id="other-tweaks">其他插件</h2>
+    <ul>
+        <li><a href="../mikkyy-pro/"><img src="../../../web/images/Mikkyy.png" width="40" height="40" alt=""><span><b>Mikkyy Pro</b><small>現代、輕量的介面主題引擎。</small></span></a></li>
+        <li><a href="../k2geisland/"><img src="../../../web/images/K2geIsland.png" width="40" height="40" alt=""><span><b>K2geIsland</b><small>全方位自訂靈動島。</small></span></a></li>
+        <li><a href="../k2gecamen/"><img src="../../../web/images/K2gecamen.png" width="40" height="40" alt=""><span><b>K2gecamen</b><small>隨時在背景記錄每個瞬間。</small></span></a></li>
+    </ul>
+</section>
+<!-- other-tweaks:end -->
+<!-- lang-notice:start -->
+<script src="../../../web/js/lang-notice.js" defer></script>
+<!-- lang-notice:end -->
+<div class="footer">
+    © 2023-2026 mafu
+</div>
+</body>

@@ -1028,6 +1028,93 @@ def check_guide(pg: Page, r: Report):
             r.err(w, "video without poster")
 
 
+def _app(pg: Page) -> dict:
+    return next((n for n in pg.nodes_of("SoftwareApplication") if n.get("@id") == pg.url + "#app"), {})
+
+
+def _numbers(s: str) -> list[str]:
+    return sorted(set(re.findall(r"\d+(?:\.\d+)?", s or "")))
+
+
+def _preview_imgs(pg: Page) -> list[str]:
+    """Preview media file names; a localized copy (name_ja.PNG) counts as the same image."""
+    return [re.sub(r"_(?:ja|zh_?hans|zh_?hant|zh|tw)(?=\.\w+$)", "", os.path.basename(m), flags=re.I).lower()
+            for m in re.findall(r'<div class="detail_preview">\s*<(?:img|video)[^>]*\bsrc="([^"]+)"', pg.raw)]
+
+
+def _preview_norm(urls) -> list[str]:
+    return [re.sub(r"_(?:ja|zh_?hans|zh_?hant|zh|tw)(?=\.\w+$)", "", u, flags=re.I).lower() for u in (urls or [])]
+
+
+def check_translations(pages: list[Page], r: Report):
+    """Translated tweak pages carry the same facts as the English page, and every page of a tweak
+    lists every language version of it in hreflang (plus x-default = English)."""
+    by_slug: dict[str, dict[str, Page]] = {}
+    for pg in pages:
+        if pg.tweak_slug and pg.is_product:
+            by_slug.setdefault(pg.tweak_slug, {})[lang_of(pg)] = pg
+    for slug, versions in by_slug.items():
+        en = versions.get("en")
+        if en is None:
+            for pg in versions.values():
+                r.err(pg.rel, f"translated tweak page without an English page tweak/{slug}/")
+            continue
+        if len(versions) > 1:
+            want = {l: p.url for l, p in versions.items()}
+            want["x-default"] = en.url
+            for pg in versions.values():
+                if pg.alternates != want:
+                    missing = sorted(set(want) - set(pg.alternates))
+                    extra = sorted(set(pg.alternates) - set(want))
+                    r.err(pg.rel, f"hreflang set must list every language version of {slug} "
+                                  f"(missing {missing}, unexpected {extra}, or wrong URLs)")
+        ea = _app(en)
+        e_offer = ea.get("offers") or {}
+        e_price = re.search(r'<div class="purchase">\s*<p>(.*?)</p>', en.raw, re.S)
+        e_faq = sum(len(f.get("mainEntity", [])) for f in en.nodes_of("FAQPage"))
+        for lang, pg in versions.items():
+            if lang == "en":
+                continue
+            w = pg.rel
+            a = _app(pg)
+            if not a:
+                r.err(w, "no SoftwareApplication node with @id <url>#app")
+                continue
+            if a.get("inLanguage") != lang:
+                r.err(w, f"SoftwareApplication.inLanguage {a.get('inLanguage')!r} is not the page language {lang}")
+            for f in pg.nodes_of("FAQPage"):
+                if f.get("inLanguage") != lang:
+                    r.err(w, f"FAQPage.inLanguage {f.get('inLanguage')!r} is not the page language {lang}")
+            for key in ("softwareVersion", "dateModified", "image", "applicationCategory", "screenshot"):
+                same = (_preview_norm(a.get(key)) == _preview_norm(ea.get(key))) if key == "screenshot" \
+                    else a.get(key) == ea.get(key)
+                if not same:
+                    r.err(w, f"JSON-LD {key} differs from the English page")
+            offer = a.get("offers") or {}
+            for key in ("price", "priceCurrency", "url", "availability"):
+                if offer.get(key) != e_offer.get(key):
+                    r.err(w, f"Offer.{key} {offer.get(key)!r} differs from the English page ({e_offer.get(key)!r})")
+            if _numbers(a.get("operatingSystem", "")) != _numbers(ea.get("operatingSystem", "")):
+                r.err(w, f"operatingSystem numbers differ from the English page: {a.get('operatingSystem')!r}")
+            price = re.search(r'<div class="purchase">\s*<p>(.*?)</p>', pg.raw, re.S)
+            if bool(price) != bool(e_price) or (price and _numbers(price.group(1)) != _numbers(e_price.group(1))):
+                r.err(w, "visible price line differs from the English page (JPY amount and USD hint)")
+            if (f'href="/buy/{slug}"' in pg.raw) != (f'href="/buy/{slug}"' in en.raw):
+                r.err(w, "buy button differs from the English page")
+            n_faq = sum(len(f.get("mainEntity", [])) for f in pg.nodes_of("FAQPage"))
+            if n_faq != e_faq:
+                r.err(w, f"FAQ has {n_faq} questions, the English page {e_faq}")
+            if _preview_imgs(pg) != _preview_imgs(en):
+                r.err(w, "preview images/videos differ from the English page (same files, same order)")
+            crumbs = pg.nodes_of("BreadcrumbList")
+            if crumbs:
+                items = crumbs[0].get("itemListElement", [])
+                if not items or items[0].get("item") != BASE_URL + LANG_DIR.get(lang, ""):
+                    r.err(w, "BreadcrumbList must start at the language top")
+                if not items or items[-1].get("item") != pg.url:
+                    r.err(w, "BreadcrumbList last item must be the page URL")
+
+
 def run_check() -> int:
     r = Report()
     pages = all_pages()
@@ -1127,6 +1214,8 @@ def run_check() -> int:
             r.err(pg.rel, f"<html lang={lang_of(pg)}> but the folder says {expected}")
         if pg.tweak_slug in LINE_TWEAKS and lang_of(pg) in NO_LINE_LANGS:
             r.err(pg.rel, "LINE tweak page in a language where LINE is not available (decision 2026-12-09)")
+
+    check_translations(pages, r)
 
     # tools/releases.json: one entry per tweak, version = the newest in Packages
     releases = read_releases()

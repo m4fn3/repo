@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>K2gecamen – 背景拍照、錄影與錄音越獄插件（iOS 14–26）</title>
+    <meta name="description" content="K2gecamen 是一款背景拍照、錄影與錄音插件，支援 iOS 14–26 的有根、無根、隱根越獄環境，可透過實體按鍵手勢或控制中心開始／停止。價格 1000 日圓。">
+    <link rel="canonical" href="https://mafu.dev/zh-hant/tweak/k2gecamen/">
+    <link rel="alternate" hreflang="en" href="https://mafu.dev/tweak/k2gecamen/">
+    <link rel="alternate" hreflang="ja" href="https://mafu.dev/ja/tweak/k2gecamen/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://mafu.dev/zh-hans/tweak/k2gecamen/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://mafu.dev/zh-hant/tweak/k2gecamen/">
+    <link rel="alternate" hreflang="x-default" href="https://mafu.dev/tweak/k2gecamen/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="mafu's repo">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:url" content="https://mafu.dev/zh-hant/tweak/k2gecamen/">
+    <meta property="og:title" content="K2gecamen – 背景拍照、錄影與錄音越獄插件（iOS 14–26）">
+    <meta property="og:description" content="K2gecamen 是一款背景拍照、錄影與錄音插件，支援 iOS 14–26 的有根、無根、隱根越獄環境，可透過實體按鍵手勢或控制中心開始／停止。價格 1000 日圓。">
+    <meta property="og:image" content="https://mafu.dev/web/images/K2gecamen.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="K2gecamen – 背景拍照、錄影與錄音越獄插件（iOS 14–26）">
+    <meta name="twitter:description" content="K2gecamen 是一款背景拍照、錄影與錄音插件，支援 iOS 14–26 的有根、無根、隱根越獄環境，可透過實體按鍵手勢或控制中心開始／停止。價格 1000 日圓。">
+    <meta name="twitter:image" content="https://mafu.dev/web/images/K2gecamen.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mafu.dev/zh-hant/tweak/k2gecamen/#app",
+      "name": "K2gecamen",
+      "description": "K2gecamen 是一款背景拍照、錄影與錄音插件，支援 iOS 14–26 的有根、無根、隱根越獄環境，可透過實體按鍵手勢或控制中心開始／停止。價格 1000 日圓。",
+      "url": "https://mafu.dev/zh-hant/tweak/k2gecamen/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "iOS 14 至 iOS 26（越獄：有根 rootful、無根 rootless、隱根 roothide）",
+      "softwareVersion": "1.1.3",
+      "dateModified": "2026-11-20",
+      "inLanguage": "zh-Hant",
+      "image": "https://mafu.dev/web/images/K2gecamen.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://mafu.dev/#person",
+        "name": "mafu",
+        "alternateName": "m4fn3",
+        "url": "https://mafu.dev/",
+        "sameAs": [
+          "https://github.com/m4fn3",
+          "https://twitter.com/m4fn3"
+        ]
+      },
+      "screenshot": [
+        "https://mafu.dev/web/images/K2gecamen_preview1.png",
+        "https://mafu.dev/web/images/K2gecamen_preview2.png"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "1000",
+        "priceCurrency": "JPY",
+        "url": "https://ko-fi.com/s/cf224c3069",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "mafu's repo",
+          "item": "https://mafu.dev/zh-hant/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "K2gecamen",
+          "item": "https://mafu.dev/zh-hant/tweak/k2gecamen/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mafu.dev/zh-hant/tweak/k2gecamen/#faq",
+      "inLanguage": "zh-Hant",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "K2gecamen 支援哪些 iOS 版本與越獄？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支援 iOS 14 至 26 的 iPhone 與 iPad，有根、無根、隱根越獄環境皆可。使用支援 daemon 注入的版本時，支援 NathanLR v2 與 Bootstrap v2。不支援 Serotonin。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何開始與停止背景拍攝？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "將 K2gecamen 的模組加入控制中心，或在 K2gecamen 設定中為每種拍攝類型選擇要使用的實體按鍵手勢。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以拍攝哪些內容？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "照片、影片與音訊，皆在背景進行，不必離開目前畫面上的 App。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "一組授權可以用在幾台裝置上？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一組授權最多可用於您本人擁有的 2 台裝置。授權不可轉讓、不可共用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支援哪些付款方式？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可在 Ko-fi 結帳頁面使用 PayPal 與信用卡付款。如需使用支付寶等中國支付方式，請透過官方經銷商購買（微信：henan-0318，需支付少量手續費）。"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="../../../web/css/style.css"/>
+    <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="../../../web/images/favicon.ico"/>
+    <link rel="icon" type="image/png" sizes="192x192" href="../../../web/images/icon-192.png"/>
+    <link rel="apple-touch-icon" href="../../../web/images/apple-touch-icon.png"/>
+</head>
+<body>
+<!-- site-header:start -->
+<header class="site_head">
+    <nav class="site_head_nav" aria-label="Site">
+        <a class="site_head_home" href="../../"><img src="../../../web/images/home-64.png" alt="" width="22" height="22">首頁</a>
+        <a href="../../../guide/">指南</a>
+    </nav>
+    <div class="site_head_right">
+        <details class="lang_menu">
+            <summary aria-label="語言: 繁體中文"><svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>繁體</span></summary>
+            <ul>
+                <li><a href="../../../tweak/k2gecamen/" hreflang="en" lang="en">English</a></li>
+                <li><a href="../../../ja/tweak/k2gecamen/" hreflang="ja" lang="ja">日本語</a></li>
+                <li><a href="../../../zh-hans/tweak/k2gecamen/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+                <li><a href="./" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li>
+            </ul>
+        </details>
+        <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3" aria-label="Twitter"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3" aria-label="GitHub"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+    </div>
+</header>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>
+<!-- site-header:end -->
+<div class="detail">
+    <div class="detail_title">
+        <div class="package">
+            <img src="../../../web/images/K2gecamen.png" alt="K2gecamen 圖示">
+            <div class="package_info">
+                <h1 class="package_name">K2gecamen</h1>
+                <p class="package_desc">隨時在背景記錄每個瞬間。</p>
+                <!-- version-line:start -->
+                <p class="package_meta">v1.1.3 · <time datetime="2026-11-20">2026年11月更新</time> · iOS 14–26</p>
+                <!-- version-line:end -->
+            </div>
+            <div class="purchase">
+                <p>價格：1000 日圓（≈5.99 美元）</p>
+                <a href="/buy/k2gecamen" rel="nofollow">購買</a>
+            </div>
+        </div>
+        <!-- add-repo:start -->
+        <div class="add_repo" role="group" aria-label="新增軟體源">
+            <span class="add_repo_label">新增軟體源</span>
+            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="已複製">複製</button></span>
+        </div>
+        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+        <!-- add-repo:end -->
+    </div>
+    <div class="detail_content">
+        <div class="detail_text">
+            <p>K2gecamen 讓你不必離開目前畫面上的 App，就能在背景拍照、錄影或錄音。支援 iOS 14 ~ 26 的有根（rootful）、無根（rootless）、隱根（roothide）越獄環境。可透過實體按鍵手勢或專用的控制中心模組開始與停止。</p>
+
+            <div class="detail_preview_box">
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2gecamen_preview1.png" alt="相機鏡頭、畫質、影格率與拍攝觸發方式的設定畫面">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2gecamen_preview2.png" alt="背景錄製、儲存位置、音訊與觸覺回饋的設定畫面">
+                </div>
+            </div>
+
+            <h2 class="h1">相容性</h2>
+            <p>
+                iPhone 與 iPad，iOS 14 ~ 26 的有根、無根、隱根越獄環境。<br>
+                使用支援 daemon 注入（daemon injection）的版本時，支援 NathanLR v2 與 Bootstrap v2。不支援 Serotonin。<br>
+            </p>
+
+            <h2 class="h1">購買</h2>
+            <p>
+                點擊上方的「購買」按鈕開啟結帳頁面，並仔細確認購買內容。<br>
+                可使用 PayPal 與信用卡付款。<br>
+                * 如需使用支付寶等中國支付方式，請透過官方經銷商購買（微信：henan-0318，需支付少量手續費）。
+            </p>
+            <h2 class="h1">使用方法</h2>
+            <p>
+                1. 購買授權並複製授權碼。<br>
+                2. 新增<a href="../../" target="_blank">本軟體源</a>，然後安裝 K2gecamen。<br>
+                3. 在設定 App 中打開 K2gecamen。<br>
+                4. 輸入授權碼並啟用插件。<br>
+                * 每次更新後需要重新啟用，但不必再次輸入授權碼。<br>
+                5. 將 K2gecamen 的模組加入控制中心。<br>
+                6. 為每種拍攝類型選擇要使用的實體按鍵手勢。<br>
+                * 如啟用時遇到問題，請透過 Twitter 聯絡 @m4fn3，或寄信至 m4fn3q@gmail.com。<br>
+                * 一組授權最多可用於您本人擁有的 2 台裝置。授權不可轉讓、不可共用。
+            </p>
+
+            <h2 class="h1">功能</h2>
+            <h3 class="h2">背景錄影</h3>
+            <p>
+                在另一個 App 保持顯示且可正常操作的同時錄製影片。<br>
+                可選擇前置或後置鏡頭、0.5x 超廣角或 1x 鏡頭、480p 至 4K 的解析度，以及 5 至 240 FPS 的影格率（視裝置支援而定）。影片可儲存到相機膠捲或指定的資料夾。<br>
+                持續自動白平衡，避免影片開頭幾秒畫面偏藍。<br>
+                可透過控制中心、長按或連按兩下音量鍵、長按電源鍵，或同時按下音量增減鍵來開始與停止錄影。
+            </p>
+            <h3 class="h2">背景錄音</h3>
+            <p>
+                在繼續使用目前 App 的同時錄製音訊。<br>
+                可透過控制中心的麥克風模組，或同樣可自訂的實體按鍵手勢開始與停止。錄音會儲存到所選的資料夾。
+            </p>
+            <h3 class="h2">背景拍照</h3>
+            <p>
+                不必打開或切換到相機 App 就能拍照。<br>
+                可選擇前置或後置鏡頭、0.5x 超廣角或 1x 鏡頭、畫質與儲存位置。K2gecamen 會等待自動白平衡與曝光穩定後再拍攝，避免照片偏藍。<br>
+                以實體按鍵手勢觸發快門。
+            </p>
+            <h3 class="h2">錄製指示燈控制</h3>
+            <p>
+                可選設定：拍攝時隱藏狀態列中的綠色或黃色指示燈。<br>
+                請僅在允許的場合使用背景拍攝與錄音，並依當地法律取得必要的同意。
+            </p>
+            <h3 class="h2">播放音樂與通話時也能錄製</h3>
+            <p>
+                K2gecamen 錄製時不會中斷其他音訊，音樂或通話可以繼續。此功能預設開啟，且不會改變播放狀態與揚聲器音量。
+            </p>
+            <h3 class="h2">拍攝回饋與防誤觸</h3>
+            <p>
+                可選擇儲存位置與檔名格式，在裝置鎖定或其他音訊播放時停用手勢，並在拍攝開始、停止、失敗或中斷時收到觸覺回饋。<br>
+                K2gecamen 也能讓在 Apple 相機 App 中開始的錄影繼續在背景執行。此選項可能導致裝置過熱，不建議長時間使用。
+            </p>
+            <h2 class="h1">K2gecamen 與 SneakyCam</h2>
+            <p>
+                SneakyCam 曾是經典的背景相機插件，但最後一次更新是在 2020 年 7 月，其頁面標示的支援範圍為 iOS 9.0 至 14.3。K2gecamen 原生支援更新的 iOS（最高至 iOS 26），並增加了錄音、超廣角鏡頭以及更多開始拍攝的方式。
+            </p>
+            <table class="compare">
+                <thead><tr><th></th><th>K2gecamen</th><th>SneakyCam</th></tr></thead>
+                <tbody>
+                    <tr><th>iOS</th><td>14–26，iPhone 與 iPad</td><td>9.0–14.3</td></tr>
+                    <tr><th>越獄</th><td>有根、無根、隱根</td><td>僅有根安裝包</td></tr>
+                    <tr><th>拍攝內容</th><td>照片、影片、純音訊</td><td>照片、影片</td></tr>
+                    <tr><th>鏡頭</th><td>前置、後置 1x、後置 0.5x 超廣角</td><td>前置、後置</td></tr>
+                    <tr><th>影片</th><td>480p–4K，5–240 FPS</td><td>288p–2160p，30–240 FPS</td></tr>
+                    <tr><th>開始／停止</th><td>控制中心模組（錄影、錄音）；長按或連按兩下音量鍵；長按電源鍵；同時按音量增減鍵</td><td>連按兩下音量增／減鍵；Activator</td></tr>
+                    <tr><th>播放音樂與通話時</th><td>不中斷，繼續播放</td><td>可設定在播放時停用</td></tr>
+                    <tr><th>最後更新</th><td>持續更新中</td><td>2.0.6（2020 年 7 月）</td></tr>
+                    <tr><th>價格</th><td>1000 日圓</td><td>免費</td></tr>
+                </tbody>
+            </table>
+            <p class="compare_note">SneakyCam 的資訊來自 SparkDev 的套件頁面及其 2.0.6 版的設定項目，於 2026 年 12 月 9 日核對。</p>
+            <h2 class="h1">退款政策</h2>
+            <p>
+                僅在以下情況接受退款：使用者在購買後 48 小時內回報，插件的主要功能在網站明確標示支援的 iOS 版本上完全無法使用，且作者無法在合理時間內提供修正。如符合上述條件並希望申請退款，請傳送訊息並附上裝置資訊、問題詳情（附截圖或螢幕錄影）以及購買資訊。
+            </p>
+            <h2 class="h1" id="faq">常見問題</h2>
+            <h3 class="h2">K2gecamen 支援哪些 iOS 版本與越獄？</h3>
+            <p>支援 iOS 14 至 26 的 iPhone 與 iPad，有根、無根、隱根越獄環境皆可。使用支援 daemon 注入的版本時，支援 NathanLR v2 與 Bootstrap v2。不支援 Serotonin。</p>
+            <h3 class="h2">如何開始與停止背景拍攝？</h3>
+            <p>將 K2gecamen 的模組加入控制中心，或在 K2gecamen 設定中為每種拍攝類型選擇要使用的實體按鍵手勢。</p>
+            <h3 class="h2">可以拍攝哪些內容？</h3>
+            <p>照片、影片與音訊，皆在背景進行，不必離開目前畫面上的 App。</p>
+            <h3 class="h2">一組授權可以用在幾台裝置上？</h3>
+            <p>一組授權最多可用於您本人擁有的 2 台裝置。授權不可轉讓、不可共用。</p>
+            <h3 class="h2">支援哪些付款方式？</h3>
+            <p>可在 Ko-fi 結帳頁面使用 PayPal 與信用卡付款。如需使用支付寶等中國支付方式，請透過官方經銷商購買（微信：henan-0318，需支付少量手續費）。</p>
+
+            <h2 class="h1">更新紀錄</h2>
+            <p>
+                所有插件的更新都會在更新公告 QQ 群（556484926）中通知，歡迎加入。<br><br>
+                v1.1.3：修正在沒有閃光燈的裝置（iPad）上拍照時 SpringBoard 崩潰的問題；修正啟用後設定 App 崩潰的問題。<br>
+                v1.1.2：提升穩定性。<br>
+                v1.1.1：支援 iOS 26（背景相機拍攝與設定頁面）；新增背景錄影時開啟的補光燈（手電筒）；修正 iPad 上的錄影與錄音。<br>
+                v1.1.0：新增在播放音樂或通話時錄音／錄影而不中斷它們的選項（預設開啟）<br>
+                        等待自動白平衡穩定後再拍攝，修正照片及影片開頭幾秒偏藍的問題<br>
+                        設定介面新增英文／日文／簡體中文，並更新設定介面（SF Symbols、重設按鈕）<br>
+                        支援隱根（roothide），並修正音量增＋減的操作<br>
+                v1.0.5：新增操作：長按電源鍵／修正截圖時誤觸連按兩下操作的問題<br>
+                        改善狀態處理／失敗或中斷時播放觸覺回饋<br>
+                        調整開始／停止的觸覺回饋，使其更容易察覺<br>
+            </p>
+            <details class="changelog_older">
+                <summary>顯示更早的版本</summary>
+                <p>
+                    v1.0.4：支援 NathanLR 下的 iOS 17！<br>
+                    v1.0.3：新增允許內建相機在背景執行的選項／手機播放聲音時停用操作的選項<br>
+                            修正鎖定畫面時停用操作的問題<br>
+                    v1.0.2：新增觸覺回饋！<br>
+                            拍照時關閉快門聲，並修正操作選擇的問題<br>
+                    v1.0.1：新增 FPS 設定、觸發方式選擇以及鎖定畫面時停用操作的選項<br>
+                            支援超廣角鏡頭（0.5x）／改善拍照<br>
+                    v1.0.0：首次發布<br>
+                </p>
+            </details>
+        </div>
+    </div>
+</div>
+<!-- related-guides:start -->
+<section class="related_guides" hidden></section>
+<!-- related-guides:end -->
+<!-- other-tweaks:start -->
+<section class="other_tweaks" aria-labelledby="other-tweaks">
+    <h2 class="h2" id="other-tweaks">其他插件</h2>
+    <ul>
+        <li><a href="../mikkyy-pro/"><img src="../../../web/images/Mikkyy.png" width="40" height="40" alt=""><span><b>Mikkyy Pro</b><small>現代、輕量的介面主題引擎。</small></span></a></li>
+        <li><a href="../myrtle/"><img src="../../../web/images/Myrtle.png" width="40" height="40" alt=""><span><b>Myrtle</b><small>一個邊緣手勢，實現極致多工。</small></span></a></li>
+        <li><a href="../k2geisland/"><img src="../../../web/images/K2geIsland.png" width="40" height="40" alt=""><span><b>K2geIsland</b><small>全方位自訂靈動島。</small></span></a></li>
+    </ul>
+</section>
+<!-- other-tweaks:end -->
+<!-- lang-notice:start -->
+<script src="../../../web/js/lang-notice.js" defer></script>
+<!-- lang-notice:end -->
+<div class="footer">
+    © 2023-2026 mafu
+</div>
+</body>

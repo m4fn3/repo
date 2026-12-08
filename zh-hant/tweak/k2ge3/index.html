@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>K2ge3 – LINE 插件（已停止更新，後繼版本為 K2ge3Air）</title>
+    <meta name="description" content="K2ge3 是已停止更新的 LINE 插件，支援越獄與巨魔（TrollStore），最高支援到 LINE v14.9.2。已無法購買，後繼版本為 K2ge3Air。">
+    <link rel="canonical" href="https://mafu.dev/zh-hant/tweak/k2ge3/">
+    <link rel="alternate" hreflang="en" href="https://mafu.dev/tweak/k2ge3/">
+    <link rel="alternate" hreflang="ja" href="https://mafu.dev/ja/tweak/k2ge3/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://mafu.dev/zh-hant/tweak/k2ge3/">
+    <link rel="alternate" hreflang="x-default" href="https://mafu.dev/tweak/k2ge3/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="mafu's repo">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:url" content="https://mafu.dev/zh-hant/tweak/k2ge3/">
+    <meta property="og:title" content="K2ge3 – LINE 插件（已停止更新，後繼版本為 K2ge3Air）">
+    <meta property="og:description" content="K2ge3 是已停止更新的 LINE 插件，支援越獄與巨魔（TrollStore），最高支援到 LINE v14.9.2。已無法購買，後繼版本為 K2ge3Air。">
+    <meta property="og:image" content="https://mafu.dev/web/images/K2ge3.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="K2ge3 – LINE 插件（已停止更新，後繼版本為 K2ge3Air）">
+    <meta name="twitter:description" content="K2ge3 是已停止更新的 LINE 插件，支援越獄與巨魔（TrollStore），最高支援到 LINE v14.9.2。已無法購買，後繼版本為 K2ge3Air。">
+    <meta name="twitter:image" content="https://mafu.dev/web/images/K2ge3.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mafu.dev/zh-hant/tweak/k2ge3/#app",
+      "name": "K2ge3",
+      "description": "K2ge3 是已停止更新的 LINE 插件，支援越獄與巨魔（TrollStore），最高支援到 LINE v14.9.2。已無法購買，後繼版本為 K2ge3Air。",
+      "url": "https://mafu.dev/zh-hant/tweak/k2ge3/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "iOS（越獄：有根／無根，或巨魔 TrollStore）",
+      "softwareVersion": "1.0.6",
+      "inLanguage": "zh-Hant",
+      "image": "https://mafu.dev/web/images/K2ge3.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://mafu.dev/#person",
+        "name": "mafu",
+        "alternateName": "m4fn3",
+        "url": "https://mafu.dev/",
+        "sameAs": [
+          "https://github.com/m4fn3",
+          "https://twitter.com/m4fn3"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "mafu's repo",
+          "item": "https://mafu.dev/zh-hant/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "K2ge3",
+          "item": "https://mafu.dev/zh-hant/tweak/k2ge3/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mafu.dev/zh-hant/tweak/k2ge3/#faq",
+      "inLanguage": "zh-Hant",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "現在還能購買 K2ge3 嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。K2ge3 已停止更新，也無法新購買。後繼版本 K2ge3Air 支援最新版 LINE。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "K2ge3 支援哪些 LINE 版本？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LINE v13.x 與 v14.x，最高到 v14.9.2。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "K2ge3 支援 iPad 或側載嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不支援。K2ge3 不支援 iPad 版，也不支援巨魔（TrollStore）以外的側載方式。"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="../../../web/css/style.css"/>
+    <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="../../../web/images/favicon.ico"/>
+    <link rel="icon" type="image/png" sizes="192x192" href="../../../web/images/icon-192.png"/>
+    <link rel="apple-touch-icon" href="../../../web/images/apple-touch-icon.png"/>
+</head>
+<body>
+<!-- site-header:start -->
+<header class="site_head">
+    <nav class="site_head_nav" aria-label="Site">
+        <a class="site_head_home" href="../../"><img src="../../../web/images/home-64.png" alt="" width="22" height="22">首頁</a>
+        <a href="../../../guide/">指南</a>
+    </nav>
+    <div class="site_head_right">
+        <details class="lang_menu">
+            <summary aria-label="語言: 繁體中文"><svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>繁體</span></summary>
+            <ul>
+                <li><a href="../../../tweak/k2ge3/" hreflang="en" lang="en">English</a></li>
+                <li><a href="../../../ja/tweak/k2ge3/" hreflang="ja" lang="ja">日本語</a></li>
+                <li><a href="../../../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文 <small>首页</small></a></li>
+                <li><a href="./" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li>
+            </ul>
+        </details>
+        <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3" aria-label="Twitter"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3" aria-label="GitHub"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+    </div>
+</header>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>
+<!-- site-header:end -->
+<div class="detail">
+    <div class="detail_title">
+        <div class="package">
+            <img src="../../../web/images/K2ge3.png" alt="K2ge3 圖示">
+            <div class="package_info">
+                <h1 class="package_name">K2ge3</h1>
+                <p class="package_desc">讓 LINE 更好用！</p>
+                <!-- version-line:start -->
+                <p class="package_meta">v1.0.6 · 已停止更新</p>
+                <!-- version-line:end -->
+            </div>
+            <div class="purchase">
+                <p>已停止販售</p>
+            </div>
+        </div>
+        <!-- add-repo:start -->
+        <div class="add_repo" role="group" aria-label="新增軟體源">
+            <span class="add_repo_label">新增軟體源</span>
+            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="已複製">複製</button></span>
+        </div>
+        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+        <!-- add-repo:end -->
+    </div>
+    <div class="detail_content">
+        <div class="detail_text">
+            <br>
+            <hr>
+            <h2 class="h1">重要公告</h2>
+            <p>
+                支援最新版 LINE 的新版本 <a href="../k2ge3air/">K2ge3Air</a> 已經推出，請考慮改用 K2ge3Air。
+                K2ge3 已停止更新，僅支援到 v14.9.2，也已無法新購買。敬請見諒。
+            </p>
+            <hr>
+            <br>
+            <p>K2ge3 是一款 LINE 插件，為 LINE 加入官方 App 沒有的特殊功能，讓 LINE 更好用。支援 LINE v13.x / v14.x（最高到 v14.9.2），可在有根與無根越獄環境及巨魔（TrollStore）下使用。</p>
+            <h2 class="h1">支援環境</h2>
+            <p>
+                支援 LINE v13.x / v14.x（~14.9.2）<br>
+                ・越獄：有根與無根環境<br>
+                ・巨魔：<a href="https://ios.cfw.guide/installing-trollstore/">TrollStore</a> 支援的版本<br>
+                <strong>K2ge3 目前不支援 iPad 版，也不支援巨魔（TrollStore）以外的側載方式。</strong>
+            </p>
+
+            <h2 class="h1">使用方法</h2>
+            <p>
+                1. 準備好您的授權碼（已停止新購買）。<br>
+                2. 從<a href="../../../" target="_blank">這裡</a>加入軟體源並安裝 K2ge3。<br>
+                   巨魔（TrollStore）使用者請依照<a href="https://github.com/m4fn3/k2ge3_trollstore/blob/master/README.md" target="_blank">這裡</a>的說明安裝。<br>
+                3. 在 LINE App 的設定中開啟插件設定。<br>
+                4. 第一次使用時，請輸入授權碼並啟用插件。<br>
+                * 若要在其他帳號使用 K2ge3，請另外購買授權。<br>
+                * 完整的注意事項請見<a href="../../../ja/tweak/k2ge3/terms/" target="_blank">這裡</a>（日文）
+            </p>
+
+            <h2 class="h1">功能</h2>
+            <h3 class="h2">顯示已讀成員</h3>
+            <p>可以查看群組中已讀您訊息的成員。<br>
+                長按訊息，在選單中點選「已讀成員」按鈕即可查看。
+            </p>
+            <h3 class="h2">防止收回訊息</h3>
+            <p>您與對方收回的訊息都會繼續顯示。<br>
+                被收回的訊息結尾會加上「[unsend]」。</p>
+            <h3 class="h2">隱藏已讀</h3>
+            <p>不讓對方收到已讀通知。</p>
+            <p>（可依設定，在下次傳訊息給該好友／群組時再送出已讀）</p>
+            <h3 class="h2">移除廣告</h3>
+            <p>移除主頁、聊天、錢包分頁以及社群上方的廣告。<br>
+                * 目前聊天分頁的廣告不會完全消失，而是顯示為「沒有可用的廣告」</p>
+            <h3 class="h2">主題管理</h3>
+            <p>可以下載主題小舖中的主題，並在插件設定中切換。<br>
+                若要換回原本的主題，請在 LINE 的設定中更改主題。<br>
+                此功能請僅用於試用主題。</p>
+            <h3 class="h2">分頁管理</h3>
+            <p>可以隱藏特定分頁。</p>
+            <h3 class="h2">其他功能</h3>
+            <p>可以用 mid（每位使用者專屬的 ID）搜尋使用者<br>
+                也可以在使用者個人檔案中複製 mid。</p>
+            <h2 class="h1" id="faq">常見問題</h2>
+            <h3 class="h2">現在還能購買 K2ge3 嗎？</h3>
+            <p>不能。K2ge3 已停止更新，也無法新購買。後繼版本 K2ge3Air 支援最新版 LINE。</p>
+            <h3 class="h2">K2ge3 支援哪些 LINE 版本？</h3>
+            <p>LINE v13.x 與 v14.x，最高到 v14.9.2。</p>
+            <h3 class="h2">K2ge3 支援 iPad 或側載嗎？</h3>
+            <p>不支援。K2ge3 不支援 iPad 版，也不支援巨魔（TrollStore）以外的側載方式。</p>
+
+            <h2 class="h1">更新日誌</h2>
+            <p>
+                v1.0.6：修正 14.9.0 以上版本閃退的問題<br>
+                v1.0.5：更換授權伺服器。因此 v1.0.5 之前的版本已無法啟用。<br>
+                        新增繁體中文翻譯。<br>
+                v1.0.4：修正分頁位置錯誤／自訂主題下載失效／LYP Premium 區塊與設定重疊的問題<br>
+                        新增「回覆時是否送出已讀」的設定<br>
+                v1.0.3：支援巨魔（TrollStore）。修正帳號中心區塊蓋住 K2ge3 設定的問題<br>
+                v1.0.2：在聊天中傳送訊息時，會自動送出先前已讀訊息的已讀通知。<br>
+            </p>
+            <details class="changelog_older">
+                <summary>顯示更早的版本</summary>
+                <p>
+                    v1.0.1：修正部分裝置上分頁管理無法運作的問題<br>
+                    v1.0.0：首次發布<br>
+                </p>
+            </details>
+        </div>
+    </div>
+</div>
+<!-- related-guides:start -->
+<section class="related_guides" hidden></section>
+<!-- related-guides:end -->
+<!-- other-tweaks:start -->
+<section class="other_tweaks" aria-labelledby="other-tweaks">
+    <h2 class="h2" id="other-tweaks">其他插件</h2>
+    <ul>
+        <li><a href="../mikkyy-pro/"><img src="../../../web/images/Mikkyy.png" width="40" height="40" alt=""><span><b>Mikkyy Pro</b><small>現代、輕量的介面主題引擎。</small></span></a></li>
+        <li><a href="../myrtle/"><img src="../../../web/images/Myrtle.png" width="40" height="40" alt=""><span><b>Myrtle</b><small>一個邊緣手勢，實現極致多工。</small></span></a></li>
+        <li><a href="../k2geisland/"><img src="../../../web/images/K2geIsland.png" width="40" height="40" alt=""><span><b>K2geIsland</b><small>全方位自訂靈動島。</small></span></a></li>
+        <li><a href="../k2gecamen/"><img src="../../../web/images/K2gecamen.png" width="40" height="40" alt=""><span><b>K2gecamen</b><small>隨時在背景記錄每個瞬間。</small></span></a></li>
+        <li><a href="../k2ge3air/"><img src="../../../web/images/K2ge3Air.png" width="40" height="40" alt=""><span><b>K2ge3Air</b><small>讓 LINE 更好用！</small></span></a></li>
+    </ul>
+</section>
+<!-- other-tweaks:end -->
+<!-- lang-notice:start -->
+<script src="../../../web/js/lang-notice.js" defer></script>
+<!-- lang-notice:end -->
+<div class="footer">
+    © 2023-2026 mafu
+</div>
+</body>
+</html>

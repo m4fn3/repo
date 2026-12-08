@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mikkyy Pro – SnowBoard 互換のテーマ Tweak（iOS 16–17 脱獄）</title>
+    <meta name="description" content="Mikkyy Pro は iOS 16・17（rootless・roothide）の脱獄向けテーマエンジン。アプリアイコン、設定、コントロールセンター、ステータスバー、Dock などにテーマを適用できます。800円。">
+    <link rel="canonical" href="https://mafu.dev/ja/tweak/mikkyy-pro/">
+    <link rel="alternate" hreflang="en" href="https://mafu.dev/tweak/mikkyy-pro/">
+    <link rel="alternate" hreflang="ja" href="https://mafu.dev/ja/tweak/mikkyy-pro/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://mafu.dev/zh-hans/tweak/mikkyy-pro/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://mafu.dev/zh-hant/tweak/mikkyy-pro/">
+    <link rel="alternate" hreflang="x-default" href="https://mafu.dev/tweak/mikkyy-pro/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="mafu's repo">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:url" content="https://mafu.dev/ja/tweak/mikkyy-pro/">
+    <meta property="og:title" content="Mikkyy Pro – SnowBoard 互換のテーマ Tweak（iOS 16–17 脱獄）">
+    <meta property="og:description" content="Mikkyy Pro は iOS 16・17（rootless・roothide）の脱獄向けテーマエンジン。アプリアイコン、設定、コントロールセンター、ステータスバー、Dock などにテーマを適用できます。800円。">
+    <meta property="og:image" content="https://mafu.dev/web/images/Mikkyy.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Mikkyy Pro – SnowBoard 互換のテーマ Tweak（iOS 16–17 脱獄）">
+    <meta name="twitter:description" content="Mikkyy Pro は iOS 16・17（rootless・roothide）の脱獄向けテーマエンジン。アプリアイコン、設定、コントロールセンター、ステータスバー、Dock などにテーマを適用できます。800円。">
+    <meta name="twitter:image" content="https://mafu.dev/web/images/Mikkyy.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mafu.dev/ja/tweak/mikkyy-pro/#app",
+      "name": "Mikkyy Pro",
+      "description": "Mikkyy Pro は iOS 16・17（rootless・roothide）の脱獄向けテーマエンジン。アプリアイコン、設定、コントロールセンター、ステータスバー、Dock などにテーマを適用できます。800円。",
+      "url": "https://mafu.dev/ja/tweak/mikkyy-pro/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "iOS 16、iOS 17（脱獄: rootless、roothide）",
+      "softwareVersion": "1.0.9",
+      "dateModified": "2026-11-21",
+      "inLanguage": "ja",
+      "image": "https://mafu.dev/web/images/Mikkyy.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://mafu.dev/#person",
+        "name": "mafu",
+        "alternateName": "m4fn3",
+        "url": "https://mafu.dev/",
+        "sameAs": [
+          "https://github.com/m4fn3",
+          "https://twitter.com/m4fn3"
+        ]
+      },
+      "screenshot": [
+        "https://mafu.dev/web/images/MikkyyPro_preview1.png",
+        "https://mafu.dev/web/images/MikkyyPro_preview2.png",
+        "https://mafu.dev/web/images/MikkyyPro_preview3.png",
+        "https://mafu.dev/web/images/MikkyyPro_preview4.png",
+        "https://mafu.dev/web/images/MikkyyPro_preview5.png",
+        "https://mafu.dev/web/images/MikkyyPro_preview6.png"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "800",
+        "priceCurrency": "JPY",
+        "url": "https://ko-fi.com/s/e9bf43fc5c",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "mafu's repo",
+          "item": "https://mafu.dev/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mikkyy Pro",
+          "item": "https://mafu.dev/ja/tweak/mikkyy-pro/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mafu.dev/ja/tweak/mikkyy-pro/#faq",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Mikkyy Pro はどの iOS バージョンと脱獄に対応していますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "rootless・roothide の脱獄環境で iOS 16・17 を使っている iPhone に対応しています。ほかの iOS バージョンは今後のアップデートで対応する予定です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mikkyy と Mikkyy Pro の違いは何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mikkyy は無料で、iOS がアプリアイコンを表示するあらゆる場所でアイコンをテーマに変えます。Pro は同じエンジンで、アプリアイコン以外のすべてが使えるようになったものです：システム UI（設定の項目、コントロールセンター、共有シート）、ステータスバー、アイコンマスク、アイコンバッジとエフェクト、Dock のテーマ、アイコンの調整。Pro をインストールすると無料版と置き換わり、設定はそのまま引き継がれます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "今使っている SnowBoard のテーマは使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。SnowBoard のテーマはそのまま使え、WinterBoard・Anemone のテーマにも対応しています。先に SnowBoard 本体を削除してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "1 つのライセンスで何台の端末に使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "1 つのライセンスで、ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "返金はできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "サイトで対応と明記している iOS バージョンで Tweak の主な機能がまったく動かず、購入から 48 時間以内にご報告いただき、妥当な期間内に修正を提供できない場合に限り、返金を受け付けます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="../../../web/css/style.css"/>
+    <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="../../../web/images/favicon.ico"/>
+    <link rel="icon" type="image/png" sizes="192x192" href="../../../web/images/icon-192.png"/>
+    <link rel="apple-touch-icon" href="../../../web/images/apple-touch-icon.png"/>
+</head>
+<body>
+<!-- site-header:start -->
+<header class="site_head">
+    <nav class="site_head_nav" aria-label="Site">
+        <a class="site_head_home" href="../../"><img src="../../../web/images/home-64.png" alt="" width="22" height="22">ホーム</a>
+        <a href="../../../guide/">ガイド</a>
+    </nav>
+    <div class="site_head_right">
+        <details class="lang_menu">
+            <summary aria-label="言語: 日本語"><svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>JA</span></summary>
+            <ul>
+                <li><a href="../../../tweak/mikkyy-pro/" hreflang="en" lang="en">English</a></li>
+                <li><a href="./" hreflang="ja" lang="ja" aria-current="true">日本語</a></li>
+                <li><a href="../../../zh-hans/tweak/mikkyy-pro/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+                <li><a href="../../../zh-hant/tweak/mikkyy-pro/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+            </ul>
+        </details>
+        <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3" aria-label="Twitter"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3" aria-label="GitHub"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+    </div>
+</header>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>
+<!-- site-header:end -->
+<div class="detail">
+    <div class="detail_title">
+        <div class="package">
+            <img src="../../../web/images/Mikkyy.png" alt="Mikkyy Pro のアイコン">
+            <div class="package_info">
+                <h1 class="package_name">Mikkyy Pro</h1>
+                <p class="package_desc">モダンで軽量なテーマエンジン。</p>
+                <!-- version-line:start -->
+                <p class="package_meta">v1.0.9 · <time datetime="2026-11-21">2026年11月更新</time> · iOS 16–17</p>
+                <!-- version-line:end -->
+            </div>
+            <div class="purchase">
+                <p>価格: 800円（≒4.99USD）</p>
+                <a href="/buy/mikkyy-pro" rel="nofollow">購入</a>
+            </div>
+        </div>
+        <!-- add-repo:start -->
+        <div class="add_repo" role="group" aria-label="リポジトリを追加">
+            <span class="add_repo_label">リポジトリを追加</span>
+            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="コピーしました">コピー</button></span>
+        </div>
+        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+        <!-- add-repo:end -->
+    </div>
+    <div class="detail_content">
+        <div class="detail_text">
+            <p>Mikkyy Pro は、rootless・roothide の脱獄環境で iOS 16・17 を使っている iPhone 向けの、モダンで軽量なテーマエンジンです。アプリアイコン、システムのグリフ、設定の項目、コントロールセンター、アイコンバッジ、ステータスバー、アプリ内の画像までテーマを適用でき、SnowBoard のテーマもそのまま使えます。</p>
+            <p>Mikkyy 本体は無料で、iOS がアプリアイコンを表示するあらゆる場所でアイコンをテーマに変えます。Pro は同じエンジンで、アプリアイコン以外のすべてが使えるようになったものです。Pro をインストールすると無料版と置き換わり、設定はそのまま引き継がれます。</p>
+            <p>大きなテーマでも速いままです。Mikkyy はテーマの中身を一度だけ読み込み、描画済みの画像を使い回すので、数千枚の画像を含むテーマでもアプリの起動やホーム画面が遅くなりません。</p>
+
+            <div class="detail_preview_box">
+                <div class="detail_preview">
+                    <img src="../../../web/images/MikkyyPro_preview1.png" alt="Mikkyy Pro の設定画面：全体のスイッチ、テーマの選択、アイコンマスク、アイコンエフェクト、UI のテーマ">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/MikkyyPro_preview2.png" alt="Mikkyy Pro の設定画面：角丸の半径、アイコンサイズ、ホーム画面のオプション">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/MikkyyPro_preview3.png" alt="テーマを適用したホーム画面：独自のアプリアイコン、テーマを適用した Dock、動く時計アイコン、ステータスバーの画像">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/MikkyyPro_preview4.png" alt="Safari の中まで、メニューのアイコンにもテーマが適用された画面">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/MikkyyPro_preview5.png" alt="テーマを適用した共有シート。アクションのアイコンがテーマの画像に変わっている">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/MikkyyPro_preview6.png" alt="テーマを適用したコントロールセンターのモジュールとタイル">
+                </div>
+            </div>
+
+            <h2 class="h1">対応環境</h2>
+            <p>
+                rootless・roothide の脱獄環境で iOS 16・17 を使っている iPhone。<br>
+                ほかの iOS バージョンは今後のアップデートで対応する予定です。<br>
+                SnowBoard のテーマはそのまま使え、WinterBoard・Anemone のテーマにも対応しています。先に SnowBoard 本体を削除してください。
+            </p>
+
+            <h2 class="h1">購入</h2>
+            <p>
+                上の「購入」ボタンから購入ページを開き、購入内容をよくご確認ください。<br>
+                PayPal とクレジットカードでお支払いいただけます。<br>
+                * 支付宝（Alipay）など中国の決済方法をご希望の場合は、正規代理人（WeChat: henan-0318）からご購入ください（少額の手数料がかかります）。<br>
+                * 1 つのライセンスで、ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。
+            </p>
+
+            <h2 class="h1">使い方</h2>
+            <p>
+                1. ライセンスを購入し、ライセンスキーをコピーします。<br>
+                2. <a href="../../../" target="_blank">このリポジトリ</a>を追加し、Mikkyy Pro をインストールします。無料の Mikkyy が入っている場合は置き換わります。<br>
+                3. 設定アプリから Mikkyy を開きます。<br>
+                4. ライセンスキーを入力して有効化します。<br>
+                * アップデートの後は有効化をやり直す必要がありますが、キーを入力し直す必要はありません。<br>
+                5. Sileo や <code>.deb</code> からテーマをインストールするか、テーマのフォルダーを次の場所に自分で置きます：<code>/var/jb/Library/Themes</code><br>
+                6. Mikkyy をオンにし、テーマを選んで、好みのオプションを設定します。<br>
+                7. 「Reload themes from disk」（テーマをディスクから再読み込み）をタップして適用します。<br>
+                * 有効化でお困りの場合は、Twitter の @m4fn3 またはメール（m4fn3q@gmail.com）までご連絡ください。<br>
+                * 1 つのライセンスで、ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。
+            </p>
+
+            <h2 class="h1">機能</h2>
+            <p>無料の Mikkyy でできること（ホーム画面、Dock、Appスイッチャー、共有シート、設定のアプリ一覧、フォルダーのプレビュー、App ライブラリのアプリアイコンのテーマ、さらにカレンダーの日付と時計の文字盤・針のリアルタイム表示）に加えて、インターフェースのそれ以外の部分もテーマに変えられます。</p>
+            <h3 class="h2">システム UI のテーマ</h3>
+            <p>
+                テーマで次のようなインターフェースを変えられます：<br>
+                ・設定の項目 — Wi-Fi、Bluetooth、バッテリーなど<br>
+                ・システム全体のグリフ<br>
+                ・コントロールセンターのモジュールとタイル<br>
+                ・共有シートのアクションのアイコン<br>
+                ・スイッチとスライダーのつまみ<br>
+                ・メッセージの吹き出し（吹き出しを置き換えるテーマの場合）<br>
+                オプション：UI のテーマには専用のスイッチがあるので、アプリアイコンはテーマのまま、ほかのインターフェースは標準のままにもできます。
+            </p>
+            <h3 class="h2">ステータスバーのテーマ</h3>
+            <p>
+                バッテリー、電波のバー、Wi-Fi の表示がテーマの画像に変わります。<br>
+                テーマを適用したバッテリーも本物と同じように動きます。残量が少ないと赤、低電力モードでは黄色になり、充電中の稲妻マークを表示し、残量の％も読みやすいままです。コントロールセンターのバッテリーも同じテーマになります。<br>
+                <b>オプション：</b>「ステータスバーアートに色を付ける」をオンにすると、画像をシステムの色で塗り直さず、テーマ本来の色のまま表示します。
+            </p>
+            <h3 class="h2">アイコンマスク</h3>
+            <p>
+                マスクを選ぶと、ホーム画面のすべてのアイコンがその形に切り抜かれます。円、四角、そのほかマスクが決める形にでき、テーマにアイコンが無いアプリも含まれるので、画面全体の統一感が保たれます。<br>
+                使っているテーマに独自のマスクが入っていれば、自動で使われます。フォルダーの背景も同じ形に切り抜かれます。
+                アイコンマスクは角丸より優先されるため、マスクを選んでいるときは角丸のオプションは無視されます。
+            </p>
+            <h3 class="h2">アイコンバッジとエフェクト</h3>
+            <p>
+                バッジの画像が入ったテーマでは、赤い数字の丸がその画像に置き換わり、数字もテーマ独自のスタイルになります。<br>
+                アイコンエフェクト（ホーム画面の各アイコンと一緒に描かれるオーバーレイ・アンダーレイ・影の画像）は、それを含むテーマから、SnowBoard や Anemone と同じ配置で適用されます。オーバーレイはアイコンの上に、アンダーレイは後ろに重なり、影はアイコンの外側まで広がります。<br>
+                <b>オプション：</b>エフェクトは、アイコンの画像のように重ねるのではなく、「アイコンエフェクト」で 1 つのテーマから選びます。
+            </p>
+            <h3 class="h2">Dock のテーマ</h3>
+            <p>
+                テーマで Dock の背景を置き換えたり、マスクをかけたりできます。透明なマスクなら Dock そのものを隠せます。<br>
+                アイコンの反射、ぼかした反射、クラシックな Dock など、SnowBoard 向けに作られた Dock のオプションも使えます。<br>
+                <b>オプション：</b>Dock も、アイコンエフェクトと同じく「Dock」で 1 つのテーマから選びます。
+            </p>
+            <h3 class="h2">アイコンの調整</h3>
+            <p>
+                ・角丸の半径 — iOS の標準より丸く、または角張らせる<br>
+                ・アイコンサイズ — アイコンを小さくする<br>
+                ・アイコンの名前を隠す — アイコンの下の名前を消す<br>
+                ・タッチ時の暗転を隠す — アイコンを押している間に iOS が重ねる暗い表示を消す<br>
+                ・3x の画像を優先 — テーマに複数のサイズがあるとき、より鮮明な画像を使う<br>
+                アイコンマスクを選んでいる間は形をマスクが決めるため、角丸は無視されます。
+            </p>
+            <h3 class="h2">アプリ内アートワーク</h3>
+            <p>
+                アイコンだけでなく、特定のアプリの中まで飾るテーマもあります。「アプリ内アートワーク」をオンにすると、そのアプリを使っている間その画像が適用されます。<br>
+                <b>オプション：</b>初期設定はオフです。テーマがこの種類の画像を含む場合だけオンにしてください。
+            </p>
+            <h3 class="h2">テーマの扱い</h3>
+            <p>
+                テーマを 1 つだけ使うか、選択を「All themes (layered)」（すべてのテーマを重ねる）のままにして、インストールしたすべてのテーマを同時に有効にできます（先に一致したものが優先）。<br>
+                「Reload themes from disk」で、追加・編集・切り替えたテーマを適用します。<br>
+                全体のスイッチで、何もアンインストールせずにすべてをオフにし、標準のアイコンに戻せます。
+            </p>
+
+            <h2 class="h1">Mikkyy Pro と SnowBoard の違い</h2>
+            <p>
+                SnowBoard は無料で歴史のあるテーマエンジンで、Mikkyy Pro はそのテーマをそのまま読み込めます。違いは iOS 16・17 への対応の新しさです。Mikkyy Pro はこれらのバージョン向けに作られていて軽量ですが、SnowBoard は更新が少なく（最後のリリースは 2024 年 7 月のベータ版）、これらのバージョンでは既知の不具合があります。
+            </p>
+            <table class="compare">
+                <thead><tr><th></th><th>Mikkyy Pro</th><th>SnowBoard</th></tr></thead>
+                <tbody>
+                    <tr><th>更新</th><td>継続して更新</td><td>最後のリリースは 1.5.37-Beta4（2024年7月）</td></tr>
+                    <tr><th>iOS</th><td>iOS 16・17 にしっかり対応</td><td>17.6 までと記載</td></tr>
+                    <tr><th>脱獄</th><td>rootless、roothide</td><td>rootful、rootless</td></tr>
+                    <tr><th>テーマ</th><td>SnowBoard、WinterBoard、Anemone</td><td>SnowBoard ほかの形式</td></tr>
+                    <tr><th>既知の不具合</th><td>—</td><td>iOS 16・17 で SpringBoard がクラッシュしてセーフモードになることがある。iOS 17 で一部の拡張が動かない。不具合が直っていない</td></tr>
+                    <tr><th>価格</th><td>800円（アプリアイコンだけなら無料の Mikkyy）</td><td>無料</td></tr>
+                </tbody>
+            </table>
+            <p class="compare_note">
+                SparkDev 自身の変更履歴にも、2024 年 7 月のこのベータ版まで iOS 16.x でバッジのテーマが動かなかったと書かれています。SnowBoard のバージョン・対応 iOS・価格は SparkDev のパッケージのページによります（2026年12月9日に確認）。
+            </p>
+
+            <h2 class="h1">返金ポリシー</h2>
+            <p>
+                購入から 48 時間以内に、サイトで対応と明記している iOS バージョンで Tweak の主な機能がまったく動かないとご報告いただき、かつ妥当な期間内に修正を提供できない場合に限り、返金を受け付けます。条件を満たしていて返金を希望される場合は、端末の情報、問題の詳細（スクリーンショットまたは画面収録を添えて）、購入情報をメッセージでお送りください。
+            </p>
+
+            <h2 class="h1" id="faq">よくある質問</h2>
+            <h3 class="h2">Mikkyy Pro はどの iOS バージョンと脱獄に対応していますか？</h3>
+            <p>rootless・roothide の脱獄環境で iOS 16・17 を使っている iPhone に対応しています。ほかの iOS バージョンは今後のアップデートで対応する予定です。</p>
+            <h3 class="h2">Mikkyy と Mikkyy Pro の違いは何ですか？</h3>
+            <p>Mikkyy は無料で、iOS がアプリアイコンを表示するあらゆる場所でアイコンをテーマに変えます。Pro は同じエンジンで、アプリアイコン以外のすべてが使えるようになったものです：システム UI（設定の項目、コントロールセンター、共有シート）、ステータスバー、アイコンマスク、アイコンバッジとエフェクト、Dock のテーマ、アイコンの調整。Pro をインストールすると無料版と置き換わり、設定はそのまま引き継がれます。</p>
+            <h3 class="h2">今使っている SnowBoard のテーマは使えますか？</h3>
+            <p>はい。SnowBoard のテーマはそのまま使え、WinterBoard・Anemone のテーマにも対応しています。先に SnowBoard 本体を削除してください。</p>
+            <h3 class="h2">1 つのライセンスで何台の端末に使えますか？</h3>
+            <p>1 つのライセンスで、ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。</p>
+            <h3 class="h2">返金はできますか？</h3>
+            <p>サイトで対応と明記している iOS バージョンで Tweak の主な機能がまったく動かず、購入から 48 時間以内にご報告いただき、妥当な期間内に修正を提供できない場合に限り、返金を受け付けます。</p>
+
+            <h2 class="h1">更新履歴</h2>
+            <p>
+                11/21 - v1.0.9: - 修正：アイコンエフェクトを使っているときに変更を適用するとクラッシュする問題 <br>
+                - 修正：テーマ使用時にタブバーのグリフが小さすぎる問題 <br>
+                - 修正：iOS 16 の共有シートの「"ファイル"に保存」のグリフ <br>
+                11/20 - v1.0.8: - 修正：一部のテーマで、iOS 16 のファイルアプリで項目を選ぶとクラッシュする問題 <br>
+                - 修正：InstaLauncher 2 でアイコンがつぶれる問題 <br>
+                - 改善：安定性 <br>
+                11/18 - v1.0.7: - 新機能：角丸の半径とアイコンサイズのスイッチ。各スライダーの行にオン／オフのスイッチが付き、オフにするとアイコンの形と開閉のアニメーションを iOS の標準に戻します <br>
+                - 修正：Plus・Pro Max サイズのアイコンで、アイコンエフェクトのオーバーレイが下にずれる問題 <br>
+                - 修正：アイコンマスクを使っているときにテーマや Dock を変えると、システムのサービスがクラッシュする問題 <br>
+                - 改善：テーマを切り替えるときの安定性 <br>
+                - 改善：設定を変えても、すべてのアプリでテーマを適用し直さなくなりました <br>
+                - 改善：アプリの起動の速さ <br>
+                9/26 - v1.0.5: - 新機能：Dock のテーマ。Dock のテーマに対応し、どのテーマの Dock を使うかを選ぶ「Dock」のページを追加 <br>
+                - 新機能：アイコンエフェクトの影。テーマ独自の影の画像を各アイコンの下に描くようになりました <br>
+                - 修正：設定のコントロールセンターのモジュールで、テーマのアイコンが出ない、または黒や標準色の縁が出る問題 <br>
+                - 修正：設定でテーマを適用したアイコンの周りに輪郭が出る問題 <br>
+                - 修正：iOS 16 で共有シートのアイコンにテーマが適用されない問題（テーマを変えた後、Reload をタップして適用してください） <br>
+                - 修正：Mikkyy Pro の設定で文字が重なる問題 <br>
+                9/10 - v1.0.4: - 修正：Custom Corner Radius がアプリの開閉のアニメーションに反映されない問題 <br>
+                - 修正：Filza などのアプリで、編集中のリストの行を選ぶとクラッシュする問題 <br>
+                - 修正：共有シートの AirDrop のアイコンがアイコンマスクに従わない問題 <br>
+            </p>
+            <details class="changelog_older">
+                <summary>以前のバージョンを表示</summary>
+                <p>
+                    9/6 - v1.0.3: - 新機能：iOS 16 に対応（これまで Mikkyy Pro は iOS 17 のみ） <br>
+                    - 修正：テーマの静止した時計アイコンが使われない問題 <br>
+                    - 修正：時計などのアプリを開閉するとき、アイコンの周りに黒い縁が出る問題 <br>
+                    - 修正：Data Collection が <code>UIImages</code> のグリフを正しく集められない問題 <br>
+                    - 修正：一部のテーマでホーム画面のスクロールが遅くなる問題 <br>
+                    - 修正：Tweak の一部の設定が反映されない問題 <br>
+                    9/2 - v1.0.2: - 新機能：テーマ作者向けのデータ収集モード。テーマにできるすべての画像を、そのまま描き込めるテーマのひな形として書き出します（SnowBoard の collector と同じ構成） <br>
+                    - 新機能：カレンダーアイコンの日付の文字の大きさと位置を調整できるようになりました <br>
+                    - 新機能：フォルダー名に短いバンドル名を使うテーマに対応 <br>
+                    - 改善：テーマのグリフがより鮮明に、正しいサイズで描かれるようになりました <br>
+                    - 改善：バッテリーを含むステータスバーのテーマ <br>
+                    - 改善：設定の項目のアイコンと共有シートのアイコンのテーマ <br>
+                    - 改善：時計アイコンにも、ほかのアイコンと同じくアイコンエフェクトと Custom Icon Size が適用されるようになりました <br>
+                    - 改善：小さいアイコンの拡大縮小とアイコンの描画の速さ <br>
+                    - 修正：ライト／ダークの外観でのテーマのグリフの色 <br>
+                    - 修正：テーマのグリフが標準のシンボルの枠に正しく収まるようになりました <br>
+                    - 修正：ロック画面の一部のグリフに意図せずテーマが適用される問題 <br>
+                    8/22 - v1.0.1: - 新機能：アイコンバッジに対応。バッジの画像が入ったテーマでは、赤い数字の丸が置き換わります <br>
+                    - 新機能：アイコンエフェクトに対応。テーマのオーバーレイ・アンダーレイ・影の画像をホーム画面の各アイコンと一緒に描きます <br>
+                    - 新機能：テーマのフォルダーが無い場合、インストール時に作成するようになりました <br>
+                    - パスコードの画像を <code>&lt;digit&gt;Passcode</code> と名付けている古いテーマ向けの互換レイヤーを追加 <br>
+                    - 修正：電話アプリの通話ボタンにテーマが適用されない問題 <br>
+                    - 修正：デュアル SIM の端末で、ステータスバーのテーマでクラッシュするおそれがある問題 <br>
+                    8/21 - v1.0.0: 初回リリース<br>
+                </p>
+            </details>
+        </div>
+    </div>
+</div>
+<!-- related-guides:start -->
+<section class="related_guides" hidden></section>
+<!-- related-guides:end -->
+<!-- other-tweaks:start -->
+<section class="other_tweaks" aria-labelledby="other-tweaks">
+    <h2 class="h2" id="other-tweaks">ほかの tweak</h2>
+    <ul>
+        <li><a href="../myrtle/"><img src="../../../web/images/Myrtle.png" width="40" height="40" alt=""><span><b>Myrtle</b><small>画面端のジェスチャー 1 つで、究極のマルチタスク。</small></span></a></li>
+        <li><a href="../k2geisland/"><img src="../../../web/images/K2geIsland.png" width="40" height="40" alt=""><span><b>K2geIsland</b><small>Dynamic Island を思いのままにカスタマイズ。</small></span></a></li>
+        <li><a href="../k2gecamen/"><img src="../../../web/images/K2gecamen.png" width="40" height="40" alt=""><span><b>K2gecamen</b><small>いつでもバックグラウンドで、その瞬間を記録。</small></span></a></li>
+    </ul>
+</section>
+<!-- other-tweaks:end -->
+<!-- lang-notice:start -->
+<script src="../../../web/js/lang-notice.js" defer></script>
+<!-- lang-notice:end -->
+<div class="footer">
+    © 2023-2026 mafu
+</div>
+</body>

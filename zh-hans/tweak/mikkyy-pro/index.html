@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mikkyy Pro – 兼容 SnowBoard 的越狱主题美化插件（iOS 16–17）</title>
+    <meta name="description" content="Mikkyy Pro 是适用于 iOS 16、17 越狱（无根、隐根）的主题引擎插件，可作为 SnowBoard 替代，美化应用图标、设置、控制中心、状态栏、程序坞等界面。价格 800 日元。">
+    <link rel="canonical" href="https://mafu.dev/zh-hans/tweak/mikkyy-pro/">
+    <link rel="alternate" hreflang="en" href="https://mafu.dev/tweak/mikkyy-pro/">
+    <link rel="alternate" hreflang="ja" href="https://mafu.dev/ja/tweak/mikkyy-pro/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://mafu.dev/zh-hans/tweak/mikkyy-pro/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://mafu.dev/zh-hant/tweak/mikkyy-pro/">
+    <link rel="alternate" hreflang="x-default" href="https://mafu.dev/tweak/mikkyy-pro/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="mafu's repo">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:url" content="https://mafu.dev/zh-hans/tweak/mikkyy-pro/">
+    <meta property="og:title" content="Mikkyy Pro – 兼容 SnowBoard 的越狱主题美化插件（iOS 16–17）">
+    <meta property="og:description" content="Mikkyy Pro 是适用于 iOS 16、17 越狱（无根、隐根）的主题引擎插件，可作为 SnowBoard 替代，美化应用图标、设置、控制中心、状态栏、程序坞等界面。价格 800 日元。">
+    <meta property="og:image" content="https://mafu.dev/web/images/Mikkyy.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Mikkyy Pro – 兼容 SnowBoard 的越狱主题美化插件（iOS 16–17）">
+    <meta name="twitter:description" content="Mikkyy Pro 是适用于 iOS 16、17 越狱（无根、隐根）的主题引擎插件，可作为 SnowBoard 替代，美化应用图标、设置、控制中心、状态栏、程序坞等界面。价格 800 日元。">
+    <meta name="twitter:image" content="https://mafu.dev/web/images/Mikkyy.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mafu.dev/zh-hans/tweak/mikkyy-pro/#app",
+      "name": "Mikkyy Pro",
+      "description": "Mikkyy Pro 是适用于 iOS 16、17 越狱（无根、隐根）的主题引擎插件，可作为 SnowBoard 替代，美化应用图标、设置、控制中心、状态栏、程序坞等界面。价格 800 日元。",
+      "url": "https://mafu.dev/zh-hans/tweak/mikkyy-pro/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "iOS 16、iOS 17（越狱：无根 rootless、隐根 roothide）",
+      "softwareVersion": "1.0.9",
+      "dateModified": "2026-11-21",
+      "inLanguage": "zh-Hans",
+      "image": "https://mafu.dev/web/images/Mikkyy.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://mafu.dev/#person",
+        "name": "mafu",
+        "alternateName": "m4fn3",
+        "url": "https://mafu.dev/",
+        "sameAs": [
+          "https://github.com/m4fn3",
+          "https://twitter.com/m4fn3"
+        ]
+      },
+      "screenshot": [
+        "https://mafu.dev/web/images/MikkyyPro_preview1.png",
+        "https://mafu.dev/web/images/MikkyyPro_preview2.png",
+        "https://mafu.dev/web/images/MikkyyPro_preview3.png",
+        "https://mafu.dev/web/images/MikkyyPro_preview4.png",
+        "https://mafu.dev/web/images/MikkyyPro_preview5.png",
+        "https://mafu.dev/web/images/MikkyyPro_preview6.png"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "800",
+        "priceCurrency": "JPY",
+        "url": "https://ko-fi.com/s/e9bf43fc5c",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "mafu's repo",
+          "item": "https://mafu.dev/zh-hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mikkyy Pro",
+          "item": "https://mafu.dev/zh-hans/tweak/mikkyy-pro/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mafu.dev/zh-hans/tweak/mikkyy-pro/#faq",
+      "inLanguage": "zh-Hans",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Mikkyy Pro 支持哪些 iOS 版本和越狱？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持运行 iOS 16、17 的 iPhone，无根（rootless）、隐根（roothide）越狱环境。其他 iOS 版本计划在后续更新中支持。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mikkyy 和 Mikkyy Pro 有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mikkyy 免费，可在 iOS 显示应用图标的所有位置美化图标。Pro 使用同一个引擎，并解锁应用图标以外的全部功能：系统界面（设置列表、控制中心、分享面板）、状态栏、图标蒙版、图标角标与特效、程序坞（Dock）主题以及图标调整。安装 Pro 会替换免费版，设置会保留。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "现有的 SnowBoard 主题能用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。现有的 SnowBoard 主题可以直接使用，也支持 WinterBoard 和 Anemone 主题。使用前需先卸载 SnowBoard。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "一份许可证可以用在几台设备上？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一份许可证最多可用于您本人的 2 台设备，不可转让或共享。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以退款吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "仅当插件的主要功能在网站明确列出的支持 iOS 版本上完全无法使用、在购买后 48 小时内反馈，且无法在合理时间内提供修复时，才接受退款。"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="../../../web/css/style.css"/>
+    <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="../../../web/images/favicon.ico"/>
+    <link rel="icon" type="image/png" sizes="192x192" href="../../../web/images/icon-192.png"/>
+    <link rel="apple-touch-icon" href="../../../web/images/apple-touch-icon.png"/>
+</head>
+<body>
+<!-- site-header:start -->
+<header class="site_head">
+    <nav class="site_head_nav" aria-label="Site">
+        <a class="site_head_home" href="../../"><img src="../../../web/images/home-64.png" alt="" width="22" height="22">首页</a>
+        <a href="../../../guide/">指南</a>
+    </nav>
+    <div class="site_head_right">
+        <details class="lang_menu">
+            <summary aria-label="语言: 简体中文"><svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>简体</span></summary>
+            <ul>
+                <li><a href="../../../tweak/mikkyy-pro/" hreflang="en" lang="en">English</a></li>
+                <li><a href="../../../ja/tweak/mikkyy-pro/" hreflang="ja" lang="ja">日本語</a></li>
+                <li><a href="./" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li>
+                <li><a href="../../../zh-hant/tweak/mikkyy-pro/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+            </ul>
+        </details>
+        <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3" aria-label="Twitter"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3" aria-label="GitHub"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+    </div>
+</header>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>
+<!-- site-header:end -->
+<div class="detail">
+    <div class="detail_title">
+        <div class="package">
+            <img src="../../../web/images/Mikkyy.png" alt="Mikkyy Pro 图标">
+            <div class="package_info">
+                <h1 class="package_name">Mikkyy Pro</h1>
+                <p class="package_desc">现代、轻量的界面主题引擎。</p>
+                <!-- version-line:start -->
+                <p class="package_meta">v1.0.9 · <time datetime="2026-11-21">2026年11月更新</time> · iOS 16–17</p>
+                <!-- version-line:end -->
+            </div>
+            <div class="purchase">
+                <p>价格：800 日元（≈4.99 美元）</p>
+                <a href="/buy/mikkyy-pro" rel="nofollow">购买</a>
+            </div>
+        </div>
+        <!-- add-repo:start -->
+        <div class="add_repo" role="group" aria-label="添加软件源">
+            <span class="add_repo_label">添加软件源</span>
+            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="已复制">复制</button></span>
+        </div>
+        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+        <!-- add-repo:end -->
+    </div>
+    <div class="detail_content">
+        <div class="detail_text">
+            <p>Mikkyy Pro 是一款现代、轻量的界面主题引擎，适用于无根（rootless）、隐根（roothide）越狱的 iOS 16、17 iPhone。应用图标、系统图标、设置列表、控制中心、图标角标、状态栏以及应用内的图像都能美化，现有的 SnowBoard 主题可以直接使用。</p>
+            <p>Mikkyy 本体免费，可在 iOS 显示应用图标的所有位置美化图标。Pro 使用同一个引擎，并解锁应用图标以外的全部功能。安装 Pro 会替换免费版，设置会保留。</p>
+            <p>大型主题也依然流畅。Mikkyy 只读取一次主题内容，并重复使用已绘制的图像，因此即使主题包含数千张图片，也不会拖慢应用启动或主屏幕。</p>
+
+            <div class="detail_preview_box">
+                <div class="detail_preview">
+                    <img src="../../../web/images/MikkyyPro_preview1.png" alt="Mikkyy Pro 设置页面：总开关、主题选择、图标蒙版、图标特效与界面主题化">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/MikkyyPro_preview2.png" alt="Mikkyy Pro 设置页面：圆角半径、图标大小与主屏幕选项">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/MikkyyPro_preview3.png" alt="应用主题后的主屏幕：自定义应用图标、美化后的程序坞、实时时钟图标与状态栏图像">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/MikkyyPro_preview4.png" alt="Safari 内部也已美化，连菜单图标都换成了主题图像">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/MikkyyPro_preview5.png" alt="美化后的分享面板，操作图标换成了主题图像">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/MikkyyPro_preview6.png" alt="美化后的控制中心模块与按钮">
+                </div>
+            </div>
+
+            <h2 class="h1">兼容性</h2>
+            <p>
+                运行 iOS 16、17 的 iPhone，无根、隐根越狱环境。<br>
+                其他 iOS 版本计划在后续更新中支持。<br>
+                现有的 SnowBoard 主题可以直接使用，也支持 WinterBoard 和 Anemone 主题。使用前需先卸载 SnowBoard。
+            </p>
+
+            <h2 class="h1">购买</h2>
+            <p>
+                点击上方的“购买”按钮打开结账页面，并仔细确认购买内容。<br>
+                支持 PayPal 和信用卡付款。<br>
+                * 如需使用支付宝等中国支付方式，请通过官方经销商购买（微信：henan-0318，需支付少量手续费）。<br>
+                * 一份许可证最多可用于您本人的 2 台设备，不可转让或共享。
+            </p>
+
+            <h2 class="h1">使用方法</h2>
+            <p>
+                1. 购买许可证并复制许可证密钥。<br>
+                2. 添加<a href="../../../" target="_blank">本软件源</a>，然后安装 Mikkyy Pro。如已安装免费版 Mikkyy，会被直接替换。<br>
+                3. 在设置 App 中打开 Mikkyy。<br>
+                4. 输入许可证密钥并激活插件。<br>
+                * 每次更新后需要重新激活，但无需再次输入密钥。<br>
+                5. 通过 Sileo 或 <code>.deb</code> 安装主题，或自行将主题文件夹放到：<code>/var/jb/Library/Themes</code><br>
+                6. 打开 Mikkyy，选择主题并设置所需选项。<br>
+                7. 点击“Reload themes from disk”（从磁盘重新加载主题）以应用。<br>
+                * 激活遇到问题，请在 Twitter 联系 @m4fn3，或发送邮件至 m4fn3q@gmail.com。<br>
+                * 一份许可证最多可用于您本人的 2 台设备，不可转让或共享。
+            </p>
+
+            <h2 class="h1">功能</h2>
+            <p>包含免费版 Mikkyy 的全部功能——主屏幕、程序坞、应用切换器、分享面板、设置中的应用列表、文件夹预览和 App 资源库中的应用图标美化，以及实时日历日期和实时时钟表盘与指针——并在此基础上美化界面的其余部分。</p>
+            <h3 class="h2">系统界面美化</h3>
+            <p>
+                主题可以美化以下界面：<br>
+                ・设置列表——无线局域网、蓝牙、电池等<br>
+                ・全局系统图标<br>
+                ・控制中心模块与按钮<br>
+                ・分享面板的操作图标<br>
+                ・开关与滑块的圆钮<br>
+                ・信息气泡（适用于替换气泡的主题）<br>
+                选项：界面主题化有独立开关，可以只保留应用图标主题，界面其余部分保持原样。
+            </p>
+            <h3 class="h2">状态栏美化</h3>
+            <p>
+                电池、信号格和无线局域网图标会换成主题图像。<br>
+                美化后的电池仍像原生电池一样工作：电量低时变红，低电量模式下变黄，充电时显示闪电标志，电量百分比依然清晰可读。控制中心的电池也会同步美化。<br>
+                <b>选项：</b>打开“彩色状态栏图像”可保留主题自身的颜色，而不是按系统颜色给图像重新着色。
+            </p>
+            <h3 class="h2">图标蒙版</h3>
+            <p>
+                选择一种蒙版后，主屏幕上的所有图标都会被裁成该形状——圆形、方形或蒙版定义的任意形状——包括主题中没有图标的应用，让整个屏幕风格统一。<br>
+                如果当前主题自带蒙版，会自动使用。文件夹背景也会裁成同样的形状。
+                图标蒙版优先于圆角设置，选中蒙版时圆角选项将被忽略。
+            </p>
+            <h3 class="h2">图标角标与特效</h3>
+            <p>
+                主题若带有角标图像，会替换红色数字角标，数字文字也会采用主题自己的样式。<br>
+                图标特效——与每个主屏幕图标一起绘制的覆盖层（overlay）、底层（underlay）和阴影图像——会从带有特效的主题中应用，布局与 SnowBoard、Anemone 相同。覆盖层位于图标上方，底层位于图标后方，阴影会延伸到图标边界之外。<br>
+                <b>选项：</b>特效在“图标特效”中一次从一个主题选取，而不是像图标图像那样叠加。
+            </p>
+            <h3 class="h2">程序坞（Dock）美化</h3>
+            <p>
+                主题可以替换程序坞背景，或给它加蒙版——透明蒙版会完全隐藏程序坞。<br>
+                为 SnowBoard 制作的程序坞选项，如图标倒影、模糊倒影和经典程序坞，同样可用。<br>
+                <b>选项：</b>与图标特效一样，程序坞在“程序坞”中一次从一个主题选取。
+            </p>
+            <h3 class="h2">图标调整</h3>
+            <p>
+                ・圆角半径——让图标比 iOS 默认更圆或更方<br>
+                ・图标大小——把图标调小<br>
+                ・隐藏图标名称——去掉图标下方的名称<br>
+                ・隐藏按压遮罩——去掉按住图标时 iOS 显示的变暗效果<br>
+                ・优先使用 3x 图像——主题提供多种尺寸时使用更清晰的图像<br>
+                选中图标蒙版时，形状由蒙版决定，因此圆角设置会被忽略。
+            </p>
+            <h3 class="h2">应用内图像</h3>
+            <p>
+                有些主题不只美化图标，还会美化某个应用的内部界面。打开“应用内图像”后，使用该应用时就会应用这些图像。<br>
+                <b>选项：</b>默认关闭——仅当主题包含此类图像时再打开。
+            </p>
+            <h3 class="h2">主题管理</h3>
+            <p>
+                可以只使用一个主题，也可以让选择保持“All themes (layered)”（叠加所有主题），同时启用所有已安装的主题，优先采用最先匹配的主题。<br>
+                “Reload themes from disk”用于应用新添加、编辑过或切换的主题。<br>
+                总开关可关闭全部功能并恢复原生图标，无需卸载任何东西。
+            </p>
+
+            <h2 class="h1">Mikkyy Pro 与 SnowBoard 对比</h2>
+            <p>
+                SnowBoard 免费且历史悠久，Mikkyy Pro 可以直接读取它的主题。两者的区别在于对 iOS 16、17 的适配程度：Mikkyy Pro 专为这些版本打造，并保持轻量；而 SnowBoard 更新不频繁（最后一次发布是 2024 年 7 月的测试版），在这些版本上存在已知问题。
+            </p>
+            <table class="compare">
+                <thead><tr><th></th><th>Mikkyy Pro</th><th>SnowBoard</th></tr></thead>
+                <tbody>
+                    <tr><th>更新</th><td>持续更新</td><td>最后发布 1.5.37-Beta4（2024 年 7 月）</td></tr>
+                    <tr><th>iOS</th><td>稳定支持 iOS 16、17</td><td>标注支持至 17.6</td></tr>
+                    <tr><th>越狱类型</th><td>无根、隐根</td><td>有根、无根</td></tr>
+                    <tr><th>主题</th><td>SnowBoard、WinterBoard、Anemone</td><td>SnowBoard 及其他格式</td></tr>
+                    <tr><th>已知问题</th><td>—</td><td>在 iOS 16、17 上可能导致 SpringBoard 崩溃并进入安全模式；部分扩展在 iOS 17 上无法使用；存在未修复的错误</td></tr>
+                    <tr><th>价格</th><td>800 日元（只美化应用图标可用免费版 Mikkyy）</td><td>免费</td></tr>
+                </tbody>
+            </table>
+            <p class="compare_note">
+                SparkDev 自己的更新日志也提到，直到 2024 年 7 月的这个测试版之前，角标美化在 iOS 16.x 上无法使用。SnowBoard 的版本、支持的 iOS 范围和价格来自 SparkDev 的软件包页面，确认于 2026 年 12 月 9 日。
+            </p>
+
+            <h2 class="h1">退款政策</h2>
+            <p>
+                仅当用户在购买后 48 小时内反馈插件的主要功能在网站明确列出的支持 iOS 版本上完全无法使用，且作者无法在合理时间内提供修复时，才接受退款。如符合上述条件并希望申请退款，请发送消息并附上设备信息、问题详情（附截图或录屏）以及购买信息。
+            </p>
+
+            <h2 class="h1" id="faq">常见问题</h2>
+            <h3 class="h2">Mikkyy Pro 支持哪些 iOS 版本和越狱？</h3>
+            <p>支持运行 iOS 16、17 的 iPhone，无根（rootless）、隐根（roothide）越狱环境。其他 iOS 版本计划在后续更新中支持。</p>
+            <h3 class="h2">Mikkyy 和 Mikkyy Pro 有什么区别？</h3>
+            <p>Mikkyy 免费，可在 iOS 显示应用图标的所有位置美化图标。Pro 使用同一个引擎，并解锁应用图标以外的全部功能：系统界面（设置列表、控制中心、分享面板）、状态栏、图标蒙版、图标角标与特效、程序坞（Dock）主题以及图标调整。安装 Pro 会替换免费版，设置会保留。</p>
+            <h3 class="h2">现有的 SnowBoard 主题能用吗？</h3>
+            <p>可以。现有的 SnowBoard 主题可以直接使用，也支持 WinterBoard 和 Anemone 主题。使用前需先卸载 SnowBoard。</p>
+            <h3 class="h2">一份许可证可以用在几台设备上？</h3>
+            <p>一份许可证最多可用于您本人的 2 台设备，不可转让或共享。</p>
+            <h3 class="h2">可以退款吗？</h3>
+            <p>仅当插件的主要功能在网站明确列出的支持 iOS 版本上完全无法使用、在购买后 48 小时内反馈，且无法在合理时间内提供修复时，才接受退款。</p>
+
+            <h2 class="h1">更新日志</h2>
+            <p>
+                所有插件的更新都会在更新公告 QQ 群（556484926）中通知，欢迎加入。<br><br>
+                11/21 - v1.0.9: - 修复：使用图标特效时应用更改导致崩溃 <br>
+                - 修复：使用主题时标签栏图标过小 <br>
+                - 修复：iOS 16 分享面板中“存储到文件”的图标 <br>
+                11/20 - v1.0.8: - 修复：部分主题下，在 iOS 16 的“文件”App 中选择项目时崩溃 <br>
+                - 修复：InstaLauncher 2 中图标被压扁 <br>
+                - 改进：稳定性 <br>
+                11/18 - v1.0.7: - 新功能：圆角半径和图标大小开关——每个滑块行新增开关，关闭后图标形状和打开/关闭动画恢复为 iOS 默认 <br>
+                - 修复：Plus 和 Pro Max 尺寸图标上，图标特效的覆盖层位置偏低 <br>
+                - 修复：使用图标蒙版时更改主题或程序坞导致系统服务崩溃 <br>
+                - 改进：切换主题时的稳定性 <br>
+                - 改进：更改设置后不再在所有应用中重新应用主题 <br>
+                - 改进：应用启动性能 <br>
+                9/26 - v1.0.5: - 新功能：程序坞主题——支持程序坞主题，并新增“程序坞”页面，用于选择使用哪个主题的程序坞 <br>
+                - 新功能：图标特效阴影——主题自带的阴影图像现在会绘制在每个图标下方 <br>
+                - 修复：设置中的控制中心模块不显示主题图标，或出现黑色/原生颜色的边缘 <br>
+                - 修复：设置中美化后的图标周围出现轮廓线 <br>
+                - 修复：iOS 16 上分享面板图标未被美化——更换主题后，请点击 Reload 并应用 <br>
+                - 修复：Mikkyy Pro 设置中文字重叠 <br>
+                9/10 - v1.0.4: - 修复：Custom Corner Radius 未作用于应用打开和关闭动画 <br>
+                - 修复：在 Filza 等应用的编辑列表中选择某一行时崩溃 <br>
+                - 修复：分享面板中的 AirDrop 图标未跟随图标蒙版 <br>
+            </p>
+            <details class="changelog_older">
+                <summary>显示更早的版本</summary>
+                <p>
+                    9/6 - v1.0.3: - 新功能：支持 iOS 16——此前 Mikkyy Pro 仅支持 iOS 17 <br>
+                    - 修复：未使用主题中的静态时钟图标 <br>
+                    - 修复：打开和关闭时钟等应用时图标周围出现黑边 <br>
+                    - 修复：Data Collection 无法正确收集 <code>UIImages</code> 图标 <br>
+                    - 修复：部分主题下主屏幕滚动变慢 <br>
+                    - 修复：插件的部分设置不生效 <br>
+                    9/2 - v1.0.2: - 新功能：面向主题作者的数据收集模式——将所有可美化的图片导出为可直接绘制的主题骨架，结构与 SnowBoard 的 collector 一致 <br>
+                    - 新功能：实时日历图标的日期文字支持调整大小和位置 <br>
+                    - 新功能：兼容以简短 bundle 名称命名文件夹的主题 <br>
+                    - 改进：美化后的系统图标更清晰，并以正确尺寸绘制 <br>
+                    - 改进：状态栏美化，包括电池 <br>
+                    - 改进：设置列表图标和分享面板图标的美化 <br>
+                    - 改进：时钟图标现在也会像其他图标一样应用图标特效和 Custom Icon Size <br>
+                    - 改进：小图标缩放与图标绘制性能 <br>
+                    - 修复：浅色与深色外观下美化图标的颜色 <br>
+                    - 修复：美化后的图标现在能正确放入原生符号框内 <br>
+                    - 修复：部分锁屏图标被意外美化 <br>
+                    8/22 - v1.0.1: - 新功能：支持图标角标——主题若带有角标图像，会替换红色数字角标 <br>
+                    - 新功能：支持图标特效——主题的覆盖层、底层和阴影图像会与每个主屏幕图标一起绘制 <br>
+                    - 新功能：安装时若主题文件夹不存在则自动创建 <br>
+                    - 为将密码图像命名为 <code>&lt;digit&gt;Passcode</code> 的旧主题添加兼容层 <br>
+                    - 修复：拨号界面的通话按钮未被美化 <br>
+                    - 修复：双卡设备上状态栏美化可能崩溃 <br>
+                    8/21 - v1.0.0: 首次发布<br>
+                </p>
+            </details>
+        </div>
+    </div>
+</div>
+<!-- related-guides:start -->
+<section class="related_guides" hidden></section>
+<!-- related-guides:end -->
+<!-- other-tweaks:start -->
+<section class="other_tweaks" aria-labelledby="other-tweaks">
+    <h2 class="h2" id="other-tweaks">其他插件</h2>
+    <ul>
+        <li><a href="../myrtle/"><img src="../../../web/images/Myrtle.png" width="40" height="40" alt=""><span><b>Myrtle</b><small>一个边缘手势，玩转极致多任务。</small></span></a></li>
+        <li><a href="../k2geisland/"><img src="../../../web/images/K2geIsland.png" width="40" height="40" alt=""><span><b>K2geIsland</b><small>全方位自定义灵动岛。</small></span></a></li>
+        <li><a href="../k2gecamen/"><img src="../../../web/images/K2gecamen.png" width="40" height="40" alt=""><span><b>K2gecamen</b><small>随时在后台记录每个瞬间。</small></span></a></li>
+    </ul>
+</section>
+<!-- other-tweaks:end -->
+<!-- lang-notice:start -->
+<script src="../../../web/js/lang-notice.js" defer></script>
+<!-- lang-notice:end -->
+<div class="footer">
+    © 2023-2026 mafu
+</div>
+</body>

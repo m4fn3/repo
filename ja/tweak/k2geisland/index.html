@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>K2geIsland – iOS 16〜17 の Dynamic Island カスタマイズ Tweak</title>
+    <meta name="description" content="K2geIsland は通知を Dynamic Island に表示し、色・不透明度・位置・サイズ・表示内容・動作を細かくカスタマイズできる Tweak です。脱獄した iOS 16〜17（rootless・roothide）に対応。750円。">
+    <link rel="canonical" href="https://mafu.dev/ja/tweak/k2geisland/">
+    <link rel="alternate" hreflang="en" href="https://mafu.dev/tweak/k2geisland/">
+    <link rel="alternate" hreflang="ja" href="https://mafu.dev/ja/tweak/k2geisland/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://mafu.dev/zh-hans/tweak/k2geisland/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://mafu.dev/zh-hant/tweak/k2geisland/">
+    <link rel="alternate" hreflang="x-default" href="https://mafu.dev/tweak/k2geisland/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="mafu's repo">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:url" content="https://mafu.dev/ja/tweak/k2geisland/">
+    <meta property="og:title" content="K2geIsland – iOS 16〜17 の Dynamic Island カスタマイズ Tweak">
+    <meta property="og:description" content="K2geIsland は通知を Dynamic Island に表示し、色・不透明度・位置・サイズ・表示内容・動作を細かくカスタマイズできる Tweak です。脱獄した iOS 16〜17（rootless・roothide）に対応。750円。">
+    <meta property="og:image" content="https://mafu.dev/web/images/K2geIsland.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="K2geIsland – iOS 16〜17 の Dynamic Island カスタマイズ Tweak">
+    <meta name="twitter:description" content="K2geIsland は通知を Dynamic Island に表示し、色・不透明度・位置・サイズ・表示内容・動作を細かくカスタマイズできる Tweak です。脱獄した iOS 16〜17（rootless・roothide）に対応。750円。">
+    <meta name="twitter:image" content="https://mafu.dev/web/images/K2geIsland.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mafu.dev/ja/tweak/k2geisland/#app",
+      "name": "K2geIsland",
+      "description": "K2geIsland は通知を Dynamic Island に表示し、色・不透明度・位置・サイズ・表示内容・動作を細かくカスタマイズできる Tweak です。脱獄した iOS 16〜17（rootless・roothide）に対応。750円。",
+      "url": "https://mafu.dev/ja/tweak/k2geisland/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "iOS 16、iOS 17（脱獄: rootless、roothide）",
+      "softwareVersion": "1.1.2",
+      "dateModified": "2026-11-20",
+      "inLanguage": "ja",
+      "image": "https://mafu.dev/web/images/K2geIsland.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://mafu.dev/#person",
+        "name": "mafu",
+        "alternateName": "m4fn3",
+        "url": "https://mafu.dev/",
+        "sameAs": [
+          "https://github.com/m4fn3",
+          "https://twitter.com/m4fn3"
+        ]
+      },
+      "screenshot": [
+        "https://mafu.dev/web/images/K2geIsland_preview1.png",
+        "https://mafu.dev/web/images/K2geIsland_preview2.png",
+        "https://mafu.dev/web/images/K2geIsland_preview3.png",
+        "https://mafu.dev/web/images/K2geIsland_preview4.png",
+        "https://mafu.dev/web/images/K2geIsland_preview5.png",
+        "https://mafu.dev/web/images/K2geIsland_preview6.png",
+        "https://mafu.dev/web/images/K2geIsland_preview7.png"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "750",
+        "priceCurrency": "JPY",
+        "url": "https://ko-fi.com/s/4f5c0a29c0",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "mafu's repo",
+          "item": "https://mafu.dev/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "K2geIsland",
+          "item": "https://mafu.dev/ja/tweak/k2geisland/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mafu.dev/ja/tweak/k2geisland/#faq",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "K2geIsland はどの iOS バージョンと脱獄に対応していますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 16〜17 の iPhone で、rootless または roothide の脱獄環境に対応しています。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dynamic Island のない iPhone でも使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "純正の Dynamic Island、または対応する Dynamic Island の有効化ツール（enabler）が必要です。ノッチのある端末で Dynamic Island がまだ有効になっていない場合は、DynamicCow などの対応ツールで有効にしてください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "何をカスタマイズできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dynamic Island の色・不透明度・位置・サイズ・表示内容・動作に加え、Dynamic Island に表示する通知のジェスチャー・見た目・表示時間・触覚フィードバックを設定できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "1 つのライセンスで何台まで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "1 つのライセンスで、ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="../../../web/css/style.css"/>
+    <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="../../../web/images/favicon.ico"/>
+    <link rel="icon" type="image/png" sizes="192x192" href="../../../web/images/icon-192.png"/>
+    <link rel="apple-touch-icon" href="../../../web/images/apple-touch-icon.png"/>
+</head>
+<body>
+<!-- site-header:start -->
+<header class="site_head">
+    <nav class="site_head_nav" aria-label="Site">
+        <a class="site_head_home" href="../../"><img src="../../../web/images/home-64.png" alt="" width="22" height="22">ホーム</a>
+        <a href="../../../guide/">ガイド</a>
+    </nav>
+    <div class="site_head_right">
+        <details class="lang_menu">
+            <summary aria-label="言語: 日本語"><svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>JA</span></summary>
+            <ul>
+                <li><a href="../../../tweak/k2geisland/" hreflang="en" lang="en">English</a></li>
+                <li><a href="./" hreflang="ja" lang="ja" aria-current="true">日本語</a></li>
+                <li><a href="../../../zh-hans/tweak/k2geisland/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+                <li><a href="../../../zh-hant/tweak/k2geisland/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+            </ul>
+        </details>
+        <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3" aria-label="Twitter"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3" aria-label="GitHub"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+    </div>
+</header>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>
+<!-- site-header:end -->
+<div class="detail">
+    <div class="detail_title">
+        <div class="package">
+            <img src="../../../web/images/K2geIsland.png" alt="K2geIsland のアイコン">
+            <div class="package_info">
+                <h1 class="package_name">K2geIsland</h1>
+                <p class="package_desc">Dynamic Island を思いのままにカスタマイズ。</p>
+                <!-- version-line:start -->
+                <p class="package_meta">v1.1.2 · <time datetime="2026-11-20">2026年11月更新</time> · iOS 16–17</p>
+                <!-- version-line:end -->
+            </div>
+            <div class="purchase">
+                <p>価格: 750円（≒4.99USD）</p>
+                <a href="/buy/k2geisland" rel="nofollow">購入</a>
+            </div>
+        </div>
+        <!-- add-repo:start -->
+        <div class="add_repo" role="group" aria-label="リポジトリを追加">
+            <span class="add_repo_label">リポジトリを追加</span>
+            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="コピーしました">コピー</button></span>
+        </div>
+        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+        <!-- add-repo:end -->
+    </div>
+    <div class="detail_content">
+        <div class="detail_text">
+            <p>K2geIsland は通知を Dynamic Island に表示し、色・不透明度・位置・サイズ・表示内容・動作を細かく設定できる Tweak です。rootless または roothide の脱獄環境の iOS 16〜17 の iPhone で動作し、純正の Dynamic Island か、対応する Dynamic Island の有効化ツール（enabler）が必要です。</p>
+
+            <div class="detail_preview_box">
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview1.png" alt="K2geIsland のメイン設定（色、サイズ、表示内容、通知、アプリの管理）">
+                </div><div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview7.png" alt="Dynamic Island に表示された通知と、ジェスチャー・見た目の設定">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview2.png" alt="Dynamic Island の色と不透明度の設定">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview3.png" alt="Dynamic Island の位置とサイズの設定">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview4.png" alt="Dynamic Island のアクティビティの表示内容の見た目の設定">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview5.png" alt="ブラックリストの設定：Dynamic Island に表示してよいアプリとアクティビティの種類（AirDrop、Bluetooth、集中モード、画面収録など）を選ぶ画面">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview6.png" alt="その他の設定：待機中は Dynamic Island を隠す、対称性を無視して場所を空ける、縁取りの色と不透明度を指定する">
+                </div>
+            </div>
+
+            <h2 class="h1">対応環境</h2>
+            <p>
+                rootless または roothide の脱獄環境の iOS 16〜17 の iPhone に対応しています。<br>
+                純正の Dynamic Island、または対応する Dynamic Island の有効化ツール（enabler）が必要です。<br>
+            </p>
+
+            <h2 class="h1">購入</h2>
+            <p>
+                上の「購入」ボタンから購入ページを開き、購入内容をよくご確認ください。<br>
+                PayPal とクレジットカードに対応しています。<br>
+                * 支付宝（Alipay）など中国の決済方法をご希望の場合は、正規代理人（WeChat: henan-0318）からご購入ください（少額の手数料がかかります）。
+            </p>
+            <h2 class="h1">使い方</h2>
+            <p>
+                1. ライセンスを購入し、ライセンスキーをコピーします。<br>
+                2. <a href="../../" target="_blank">このリポジトリ</a>を追加して、K2geIsland をインストールします。<br>
+                3. 設定アプリから K2geIsland を開きます。<br>
+                4. ライセンスキーを入力して Tweak を有効化します。<br>
+                * アップデート後は有効化をやり直す必要がありますが、キーを再入力する必要はありません。<br>
+                5. ノッチのある端末で Dynamic Island がまだ有効になっていない場合は、<a href="https://github.com/matteozappia/DynamicCowTS/releases/latest">DynamicCow</a> などの対応ツールで有効にしてください。<br>
+                * 有効化でお困りの場合は、Twitter の @m4fn3 またはメール（m4fn3q@gmail.com）までご連絡ください。<br>
+                * 1 つのライセンスで、ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。
+            </p>
+
+            <h2 class="h1">機能</h2>
+            <h3 class="h2">Dynamic Island に通知を表示</h3>
+            <p>
+                届いた通知を、アプリのアイコンまたは連絡先の写真、メッセージの内容、時刻、対応する添付ファイルとともに Dynamic Island の中に表示します。<br>
+                タップ・長押し・下スワイプでの動作を選び、表示時間と触覚フィードバックを調整できます。<br>
+                バナーの見た目は通知元のアプリに合わせるか、背景色・不透明度・グロー・角丸・余白・アイコンのサイズ・文字の配置を自分で設定できます。
+            </p>
+            <h3 class="h2">色と不透明度のカスタマイズ</h3>
+            <p>
+                Island の不透明度を設定し、4 つのカラーモードから選べます。<br>
+                ・Static（固定）：好きな色を 1 つ常に使います。<br>
+                ・Dynamic（ダイナミック）：システムが指定する縁取りの色に合わせます。<br>
+                ・Random（ランダム）：選んだ最大 10 色を順に切り替えます。<br>
+                ・Custom（カスタム）：対応するアクティビティの種類ごとに別の色を割り当てます。<br>
+                * 対応する種類：AirDrop、Bluetooth、通話、充電、集中モード、ロック、Face ID、マップ、再生中の項目、画面ミラーリング、画面収録、消音モード、タイマー、ボイスメモなど。
+            </p>
+            <h3 class="h2">位置とサイズの調整</h3>
+            <p>
+                Dynamic Island を左右・上下に動かしたり、アクティビティの表示内容を引き伸ばさずに中央部分のサイズを変えたりできます。<br>
+                ノッチの形や画面のレイアウトが違っても、表示内容が隠れないようにするのに役立ちます。<br>
+            </p>
+            <h3 class="h2">アプリとアクティビティの種類の管理</h3>
+            <p>
+                Dynamic Island に表示してよいアクティビティの種類を選び、必要に応じてアプリを個別にブラックリストに入れられます。
+            </p>
+            <h3 class="h2">アクティビティの見た目を変更</h3>
+            <p>
+                アクティビティの不透明度・背景色・角丸を変えて、すっきりした見た目にも個性的な見た目にもできます。<br>
+                * 一部のシステムのアクティビティは Island の背景が黒であることを前提にしており、今のところ上書きできない色が含まれています。
+            </p>
+            <h3 class="h2">その他の設定</h3>
+            <p>
+                待機中は Dynamic Island を隠す、左右対称の余白を無視してステータスバーの場所を空ける、色付きの縁取りをカスタマイズまたは非表示にする、といった設定ができます。
+            </p>
+            <h2 class="h1">返金ポリシー</h2>
+            <p>
+                購入から 48 時間以内に、Web サイトで対応と明記している iOS バージョンで Tweak の主な機能がまったく動作しないとご報告いただき、かつ妥当な期間内に修正を提供できない場合に限り、返金を受け付けます。この条件を満たし返金をご希望の場合は、端末の情報、問題の詳細（スクリーンショットまたは画面収録を添えて）、購入情報をメッセージでお送りください。
+            </p>
+            <h2 class="h1" id="faq">よくある質問</h2>
+            <h3 class="h2">K2geIsland はどの iOS バージョンと脱獄に対応していますか？</h3>
+            <p>iOS 16〜17 の iPhone で、rootless または roothide の脱獄環境に対応しています。</p>
+            <h3 class="h2">Dynamic Island のない iPhone でも使えますか？</h3>
+            <p>純正の Dynamic Island、または対応する Dynamic Island の有効化ツール（enabler）が必要です。ノッチのある端末で Dynamic Island がまだ有効になっていない場合は、DynamicCow などの対応ツールで有効にしてください。</p>
+            <h3 class="h2">何をカスタマイズできますか？</h3>
+            <p>Dynamic Island の色・不透明度・位置・サイズ・表示内容・動作に加え、Dynamic Island に表示する通知のジェスチャー・見た目・表示時間・触覚フィードバックを設定できます。</p>
+            <h3 class="h2">1 つのライセンスで何台まで使えますか？</h3>
+            <p>1 つのライセンスで、ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。</p>
+
+            <h2 class="h1">更新履歴</h2>
+            <p>
+                v1.1.2: Dynamic Island の位置の設定が反映されない問題を修正<br>
+                v1.1.1: iOS 17 で消音モードとロックのブラックリストが効かない問題を修正。設定を少し整理<br>
+                v1.1.0: roothide のネイティブのパッケージを追加。再度有効化したときに SpringBoard がクラッシュすることがある問題を修正<br>
+                v1.0.1: Dynamic Island に通知を表示する機能を追加（ジェスチャー・見た目・表示時間・触覚フィードバックを設定可能）<br>
+                v1.0.0: 初回リリース
+            </p>
+        </div>
+    </div>
+</div>
+<!-- related-guides:start -->
+<section class="related_guides" hidden></section>
+<!-- related-guides:end -->
+<!-- other-tweaks:start -->
+<section class="other_tweaks" aria-labelledby="other-tweaks">
+    <h2 class="h2" id="other-tweaks">ほかの tweak</h2>
+    <ul>
+        <li><a href="../mikkyy-pro/"><img src="../../../web/images/Mikkyy.png" width="40" height="40" alt=""><span><b>Mikkyy Pro</b><small>モダンで軽量なテーマエンジン。</small></span></a></li>
+        <li><a href="../myrtle/"><img src="../../../web/images/Myrtle.png" width="40" height="40" alt=""><span><b>Myrtle</b><small>画面端のジェスチャー 1 つで、究極のマルチタスク。</small></span></a></li>
+        <li><a href="../k2gecamen/"><img src="../../../web/images/K2gecamen.png" width="40" height="40" alt=""><span><b>K2gecamen</b><small>いつでもバックグラウンドで、その瞬間を記録。</small></span></a></li>
+    </ul>
+</section>
+<!-- other-tweaks:end -->
+<!-- lang-notice:start -->
+<script src="../../../web/js/lang-notice.js" defer></script>
+<!-- lang-notice:end -->
+<div class="footer">
+    © 2023-2026 mafu
+</div>
+</body>

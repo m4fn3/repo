@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>K2geIsland – 灵动岛美化与自定义插件（iOS 16–17 越狱）</title>
+    <meta name="description" content="K2geIsland 可将通知显示在灵动岛中，并自定义灵动岛的颜色、透明度、位置、大小、内容与行为。支持 iOS 16–17 越狱（无根、隐根）。价格 750 日元。">
+    <link rel="canonical" href="https://mafu.dev/zh-hans/tweak/k2geisland/">
+    <link rel="alternate" hreflang="en" href="https://mafu.dev/tweak/k2geisland/">
+    <link rel="alternate" hreflang="ja" href="https://mafu.dev/ja/tweak/k2geisland/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://mafu.dev/zh-hans/tweak/k2geisland/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://mafu.dev/zh-hant/tweak/k2geisland/">
+    <link rel="alternate" hreflang="x-default" href="https://mafu.dev/tweak/k2geisland/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="mafu's repo">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:url" content="https://mafu.dev/zh-hans/tweak/k2geisland/">
+    <meta property="og:title" content="K2geIsland – 灵动岛美化与自定义插件（iOS 16–17 越狱）">
+    <meta property="og:description" content="K2geIsland 可将通知显示在灵动岛中，并自定义灵动岛的颜色、透明度、位置、大小、内容与行为。支持 iOS 16–17 越狱（无根、隐根）。价格 750 日元。">
+    <meta property="og:image" content="https://mafu.dev/web/images/K2geIsland.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="K2geIsland – 灵动岛美化与自定义插件（iOS 16–17 越狱）">
+    <meta name="twitter:description" content="K2geIsland 可将通知显示在灵动岛中，并自定义灵动岛的颜色、透明度、位置、大小、内容与行为。支持 iOS 16–17 越狱（无根、隐根）。价格 750 日元。">
+    <meta name="twitter:image" content="https://mafu.dev/web/images/K2geIsland.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mafu.dev/zh-hans/tweak/k2geisland/#app",
+      "name": "K2geIsland",
+      "description": "K2geIsland 可将通知显示在灵动岛中，并自定义灵动岛的颜色、透明度、位置、大小、内容与行为。支持 iOS 16–17 越狱（无根、隐根）。价格 750 日元。",
+      "url": "https://mafu.dev/zh-hans/tweak/k2geisland/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "iOS 16、iOS 17（越狱：无根 rootless、隐根 roothide）",
+      "softwareVersion": "1.1.2",
+      "dateModified": "2026-11-20",
+      "inLanguage": "zh-Hans",
+      "image": "https://mafu.dev/web/images/K2geIsland.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://mafu.dev/#person",
+        "name": "mafu",
+        "alternateName": "m4fn3",
+        "url": "https://mafu.dev/",
+        "sameAs": [
+          "https://github.com/m4fn3",
+          "https://twitter.com/m4fn3"
+        ]
+      },
+      "screenshot": [
+        "https://mafu.dev/web/images/K2geIsland_preview1.png",
+        "https://mafu.dev/web/images/K2geIsland_preview2.png",
+        "https://mafu.dev/web/images/K2geIsland_preview3.png",
+        "https://mafu.dev/web/images/K2geIsland_preview4.png",
+        "https://mafu.dev/web/images/K2geIsland_preview5.png",
+        "https://mafu.dev/web/images/K2geIsland_preview6.png",
+        "https://mafu.dev/web/images/K2geIsland_preview7.png"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "750",
+        "priceCurrency": "JPY",
+        "url": "https://ko-fi.com/s/4f5c0a29c0",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "mafu's repo",
+          "item": "https://mafu.dev/zh-hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "K2geIsland",
+          "item": "https://mafu.dev/zh-hans/tweak/k2geisland/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mafu.dev/zh-hans/tweak/k2geisland/#faq",
+      "inLanguage": "zh-Hans",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "K2geIsland 支持哪些 iOS 版本和越狱环境？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持 iOS 16–17 的 iPhone，无根（rootless）或隐根（roothide）越狱环境。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "没有灵动岛的 iPhone 能用 K2geIsland 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "需要原生灵动岛，或兼容的灵动岛启用工具（enabler）。刘海屏机型如果尚未启用灵动岛，请先用 DynamicCow 或其他兼容工具启用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以自定义哪些内容？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "灵动岛的颜色、透明度、位置、大小、内容与行为；以及在灵动岛中显示的通知，可设置手势、外观、显示时长和触感反馈。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "一份许可证可以用在几台设备上？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一份许可证最多可用于您本人的 2 台设备，不可转让、不可共享。"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="../../../web/css/style.css"/>
+    <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="../../../web/images/favicon.ico"/>
+    <link rel="icon" type="image/png" sizes="192x192" href="../../../web/images/icon-192.png"/>
+    <link rel="apple-touch-icon" href="../../../web/images/apple-touch-icon.png"/>
+</head>
+<body>
+<!-- site-header:start -->
+<header class="site_head">
+    <nav class="site_head_nav" aria-label="Site">
+        <a class="site_head_home" href="../../"><img src="../../../web/images/home-64.png" alt="" width="22" height="22">首页</a>
+        <a href="../../../guide/">指南</a>
+    </nav>
+    <div class="site_head_right">
+        <details class="lang_menu">
+            <summary aria-label="语言: 简体中文"><svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>简体</span></summary>
+            <ul>
+                <li><a href="../../../tweak/k2geisland/" hreflang="en" lang="en">English</a></li>
+                <li><a href="../../../ja/tweak/k2geisland/" hreflang="ja" lang="ja">日本語</a></li>
+                <li><a href="./" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li>
+                <li><a href="../../../zh-hant/tweak/k2geisland/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+            </ul>
+        </details>
+        <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3" aria-label="Twitter"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3" aria-label="GitHub"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+    </div>
+</header>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>
+<!-- site-header:end -->
+<div class="detail">
+    <div class="detail_title">
+        <div class="package">
+            <img src="../../../web/images/K2geIsland.png" alt="K2geIsland 图标">
+            <div class="package_info">
+                <h1 class="package_name">K2geIsland</h1>
+                <p class="package_desc">全方位自定义灵动岛。</p>
+                <!-- version-line:start -->
+                <p class="package_meta">v1.1.2 · <time datetime="2026-11-20">2026年11月更新</time> · iOS 16–17</p>
+                <!-- version-line:end -->
+            </div>
+            <div class="purchase">
+                <p>价格：750 日元（≈4.99 美元）</p>
+                <a href="/buy/k2geisland" rel="nofollow">购买</a>
+            </div>
+        </div>
+        <!-- add-repo:start -->
+        <div class="add_repo" role="group" aria-label="添加软件源">
+            <span class="add_repo_label">添加软件源</span>
+            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="已复制">复制</button></span>
+        </div>
+        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+        <!-- add-repo:end -->
+    </div>
+    <div class="detail_content">
+        <div class="detail_text">
+            <p>K2geIsland 可将通知显示在灵动岛中，并让您精细调整灵动岛的颜色、透明度、位置、大小、内容与行为。适用于 iOS 16–17 的无根或隐根越狱 iPhone，需要原生灵动岛，或兼容的灵动岛启用工具（enabler）。</p>
+
+            <div class="detail_preview_box">
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview1.png" alt="K2geIsland 主设置：颜色、大小、内容、通知与应用管理">
+                </div><div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview7.png" alt="灵动岛中显示的通知，以及手势与外观设置">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview2.png" alt="灵动岛的颜色与透明度设置">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview3.png" alt="灵动岛的位置与大小设置">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview4.png" alt="灵动岛活动内容的外观设置">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview5.png" alt="黑名单设置：选择可以显示在灵动岛中的应用和活动类型（隔空投送、蓝牙、专注模式、屏幕录制等）">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2geIsland_preview6.png" alt="其他选项：空闲时隐藏灵动岛、忽略对称以节省空间、自定义描边颜色与透明度">
+                </div>
+            </div>
+
+            <h2 class="h1">兼容性</h2>
+            <p>
+                支持 iOS 16–17 的 iPhone，无根或隐根越狱环境。<br>
+                需要原生灵动岛，或兼容的灵动岛启用工具（enabler）。<br>
+            </p>
+
+            <h2 class="h1">购买</h2>
+            <p>
+                点击上方的“购买”按钮打开结账页面，并仔细确认购买内容。<br>
+                支持 PayPal 和信用卡付款。<br>
+                * 如需使用支付宝等中国支付方式，请通过官方经销商购买（微信：henan-0318，需支付少量手续费）。
+            </p>
+            <h2 class="h1">使用方法</h2>
+            <p>
+                1. 购买许可证并复制许可证密钥。<br>
+                2. 添加<a href="../../" target="_blank">本软件源</a>，然后安装 K2geIsland。<br>
+                3. 在设置 App 中打开 K2geIsland。<br>
+                4. 输入许可证密钥并激活插件。<br>
+                * 每次更新后需要重新激活，但无需再次输入密钥。<br>
+                5. 刘海屏机型如果尚未启用灵动岛，请使用 <a href="https://github.com/matteozappia/DynamicCowTS/releases/latest">DynamicCow</a> 或其他兼容工具启用。<br>
+                * 激活遇到问题，请在 Twitter 上联系 @m4fn3，或发送邮件至 m4fn3q@gmail.com。<br>
+                * 一份许可证最多可用于您本人的 2 台设备，不可转让、不可共享。
+            </p>
+
+            <h2 class="h1">功能</h2>
+            <h3 class="h2">在灵动岛中显示通知</h3>
+            <p>
+                将收到的通知显示在灵动岛内，包括应用图标或联系人头像、消息内容、时间以及支持的附件。<br>
+                可设置轻点、长按和下滑的操作，并调整显示时长与触感反馈。<br>
+                横幅可跟随来源应用的配色，也可自行设置背景颜色、透明度、光晕、圆角、间距、图标大小和文字排版。
+            </p>
+            <h3 class="h2">自定义颜色与透明度</h3>
+            <p>
+                设置灵动岛的透明度，并从四种颜色模式中选择。<br>
+                ・Static（固定）：始终使用一种喜欢的颜色。<br>
+                ・Dynamic（动态）：跟随系统提供的描边颜色。<br>
+                ・Random（随机）：在最多 10 种所选颜色之间轮换。<br>
+                ・Custom（自定义）：为支持的活动类型分别指定颜色。<br>
+                * 支持的类型包括隔空投送、蓝牙、通话、充电、专注模式、锁定、面容 ID、地图、正在播放、屏幕镜像、屏幕录制、静音模式、计时器和语音备忘录等。
+            </p>
+            <h3 class="h2">调整位置与大小</h3>
+            <p>
+                可水平或垂直移动灵动岛，并在不拉伸活动内容的情况下调整中间区域的大小。<br>
+                这样在不同的刘海形状和屏幕布局下，都能让内容保持可见。<br>
+            </p>
+            <h3 class="h2">管理应用与活动类型</h3>
+            <p>
+                选择哪些支持的活动类型可以显示在灵动岛中，并可按需将个别应用加入黑名单。
+            </p>
+            <h3 class="h2">重新设计活动内容外观</h3>
+            <p>
+                修改活动的透明度、背景颜色和圆角，打造更简洁或更有个性的外观。<br>
+                * 部分系统活动默认灵动岛背景为黑色，其中包含目前无法覆盖的颜色。
+            </p>
+            <h3 class="h2">其他控制</h3>
+            <p>
+                空闲时隐藏灵动岛、忽略对称间距以节省状态栏空间，或自定义、隐藏彩色描边。
+            </p>
+            <h2 class="h1">退款政策</h2>
+            <p>
+                仅在以下情况下接受退款：用户在购买后 48 小时内反馈，插件的主要功能在网站明确列为支持的 iOS 版本上完全无法使用，且作者无法在合理时间内提供修复。如符合上述条件并希望申请退款，请发送消息并附上您的设备信息、问题详情（附截图或录屏）以及购买信息。
+            </p>
+            <h2 class="h1" id="faq">常见问题</h2>
+            <h3 class="h2">K2geIsland 支持哪些 iOS 版本和越狱环境？</h3>
+            <p>支持 iOS 16–17 的 iPhone，无根（rootless）或隐根（roothide）越狱环境。</p>
+            <h3 class="h2">没有灵动岛的 iPhone 能用 K2geIsland 吗？</h3>
+            <p>需要原生灵动岛，或兼容的灵动岛启用工具（enabler）。刘海屏机型如果尚未启用灵动岛，请先用 DynamicCow 或其他兼容工具启用。</p>
+            <h3 class="h2">可以自定义哪些内容？</h3>
+            <p>灵动岛的颜色、透明度、位置、大小、内容与行为；以及在灵动岛中显示的通知，可设置手势、外观、显示时长和触感反馈。</p>
+            <h3 class="h2">一份许可证可以用在几台设备上？</h3>
+            <p>一份许可证最多可用于您本人的 2 台设备，不可转让、不可共享。</p>
+
+            <h2 class="h1">更新日志</h2>
+            <p>
+                所有插件的更新都会在更新公告 QQ 群（556484926）中通知，欢迎加入。<br><br>
+                v1.1.2：修复灵动岛位置设置不生效的问题<br>
+                v1.1.1：修复 iOS 17 上静音与锁定的黑名单问题；小幅整理设置<br>
+                v1.1.0：新增原生隐根（roothide）安装包；修复再次激活时可能导致 SpringBoard 崩溃的问题<br>
+                v1.0.1：新增在灵动岛中显示通知，可设置手势、外观、显示时长和触感反馈<br>
+                v1.0.0：首次发布
+            </p>
+        </div>
+    </div>
+</div>
+<!-- related-guides:start -->
+<section class="related_guides" hidden></section>
+<!-- related-guides:end -->
+<!-- other-tweaks:start -->
+<section class="other_tweaks" aria-labelledby="other-tweaks">
+    <h2 class="h2" id="other-tweaks">其他插件</h2>
+    <ul>
+        <li><a href="../mikkyy-pro/"><img src="../../../web/images/Mikkyy.png" width="40" height="40" alt=""><span><b>Mikkyy Pro</b><small>现代、轻量的界面主题引擎。</small></span></a></li>
+        <li><a href="../myrtle/"><img src="../../../web/images/Myrtle.png" width="40" height="40" alt=""><span><b>Myrtle</b><small>一个边缘手势，玩转极致多任务。</small></span></a></li>
+        <li><a href="../k2gecamen/"><img src="../../../web/images/K2gecamen.png" width="40" height="40" alt=""><span><b>K2gecamen</b><small>随时在后台记录每个瞬间。</small></span></a></li>
+    </ul>
+</section>
+<!-- other-tweaks:end -->
+<!-- lang-notice:start -->
+<script src="../../../web/js/lang-notice.js" defer></script>
+<!-- lang-notice:end -->
+<div class="footer">
+    © 2023-2026 mafu
+</div>
+</body>

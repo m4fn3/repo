@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>K2gecamen – バックグラウンド録画・録音の脱獄 Tweak（iOS 14〜26）</title>
+    <meta name="description" content="K2gecamen は、脱獄した iOS 14〜26（rootful・rootless・roothide）で写真・動画・音声をバックグラウンドで撮影・録音できる Tweak です。ハードウェアボタンのジェスチャーやコントロールセンターから開始・停止できます。1000円。">
+    <link rel="canonical" href="https://mafu.dev/ja/tweak/k2gecamen/">
+    <link rel="alternate" hreflang="en" href="https://mafu.dev/tweak/k2gecamen/">
+    <link rel="alternate" hreflang="ja" href="https://mafu.dev/ja/tweak/k2gecamen/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://mafu.dev/zh-hans/tweak/k2gecamen/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://mafu.dev/zh-hant/tweak/k2gecamen/">
+    <link rel="alternate" hreflang="x-default" href="https://mafu.dev/tweak/k2gecamen/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="mafu's repo">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:url" content="https://mafu.dev/ja/tweak/k2gecamen/">
+    <meta property="og:title" content="K2gecamen – バックグラウンド録画・録音の脱獄 Tweak（iOS 14〜26）">
+    <meta property="og:description" content="K2gecamen は、脱獄した iOS 14〜26（rootful・rootless・roothide）で写真・動画・音声をバックグラウンドで撮影・録音できる Tweak です。ハードウェアボタンのジェスチャーやコントロールセンターから開始・停止できます。1000円。">
+    <meta property="og:image" content="https://mafu.dev/web/images/K2gecamen.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="K2gecamen – バックグラウンド録画・録音の脱獄 Tweak（iOS 14〜26）">
+    <meta name="twitter:description" content="K2gecamen は、脱獄した iOS 14〜26（rootful・rootless・roothide）で写真・動画・音声をバックグラウンドで撮影・録音できる Tweak です。ハードウェアボタンのジェスチャーやコントロールセンターから開始・停止できます。1000円。">
+    <meta name="twitter:image" content="https://mafu.dev/web/images/K2gecamen.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mafu.dev/ja/tweak/k2gecamen/#app",
+      "name": "K2gecamen",
+      "description": "K2gecamen は、脱獄した iOS 14〜26（rootful・rootless・roothide）で写真・動画・音声をバックグラウンドで撮影・録音できる Tweak です。ハードウェアボタンのジェスチャーやコントロールセンターから開始・停止できます。1000円。",
+      "url": "https://mafu.dev/ja/tweak/k2gecamen/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "iOS 14〜iOS 26（脱獄: rootful, rootless, roothide）",
+      "softwareVersion": "1.1.3",
+      "dateModified": "2026-11-20",
+      "inLanguage": "ja",
+      "image": "https://mafu.dev/web/images/K2gecamen.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://mafu.dev/#person",
+        "name": "mafu",
+        "alternateName": "m4fn3",
+        "url": "https://mafu.dev/",
+        "sameAs": [
+          "https://github.com/m4fn3",
+          "https://twitter.com/m4fn3"
+        ]
+      },
+      "screenshot": [
+        "https://mafu.dev/web/images/K2gecamen_preview1.png",
+        "https://mafu.dev/web/images/K2gecamen_preview2.png"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "1000",
+        "priceCurrency": "JPY",
+        "url": "https://ko-fi.com/s/cf224c3069",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "mafu's repo",
+          "item": "https://mafu.dev/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "K2gecamen",
+          "item": "https://mafu.dev/ja/tweak/k2gecamen/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mafu.dev/ja/tweak/k2gecamen/#faq",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "K2gecamen はどの iOS と脱獄に対応していますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 14〜26 の iPhone・iPad で、rootful・rootless・roothide の脱獄に対応しています。NathanLR v2 と Bootstrap v2 は、デーモンへの注入に対応したリリースを使う場合に対応します。Serotonin には対応していません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "バックグラウンドでの撮影はどうやって開始・停止しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "コントロールセンターに K2gecamen のモジュールを追加するか、K2gecamen の設定で撮影の種類ごとに使いたいハードウェアボタンのジェスチャーを選んでください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "何を撮影・録音できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "写真・動画・音声を、いま画面に出ているアプリを開いたまま、バックグラウンドで記録できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "1 つのライセンスで何台の端末に使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "1 つのライセンスで、ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支払い方法は何がありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ko-fi の購入ページで PayPal とクレジットカードがご利用いただけます。支付宝（Alipay）など中国の決済方法をご希望の場合は、正規代理人（WeChat: henan-0318）からご購入ください（少額の手数料がかかります）。"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="../../../web/css/style.css"/>
+    <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="../../../web/images/favicon.ico"/>
+    <link rel="icon" type="image/png" sizes="192x192" href="../../../web/images/icon-192.png"/>
+    <link rel="apple-touch-icon" href="../../../web/images/apple-touch-icon.png"/>
+</head>
+<body>
+<!-- site-header:start -->
+<header class="site_head">
+    <nav class="site_head_nav" aria-label="Site">
+        <a class="site_head_home" href="../../"><img src="../../../web/images/home-64.png" alt="" width="22" height="22">ホーム</a>
+        <a href="../../../guide/">ガイド</a>
+    </nav>
+    <div class="site_head_right">
+        <details class="lang_menu">
+            <summary aria-label="言語: 日本語"><svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>JA</span></summary>
+            <ul>
+                <li><a href="../../../tweak/k2gecamen/" hreflang="en" lang="en">English</a></li>
+                <li><a href="./" hreflang="ja" lang="ja" aria-current="true">日本語</a></li>
+                <li><a href="../../../zh-hans/tweak/k2gecamen/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+                <li><a href="../../../zh-hant/tweak/k2gecamen/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+            </ul>
+        </details>
+        <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3" aria-label="Twitter"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3" aria-label="GitHub"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+    </div>
+</header>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>
+<!-- site-header:end -->
+<div class="detail">
+    <div class="detail_title">
+        <div class="package">
+            <img src="../../../web/images/K2gecamen.png" alt="K2gecamen のアイコン">
+            <div class="package_info">
+                <h1 class="package_name">K2gecamen</h1>
+                <p class="package_desc">いつでもバックグラウンドで、その瞬間を記録。</p>
+                <!-- version-line:start -->
+                <p class="package_meta">v1.1.3 · <time datetime="2026-11-20">2026年11月更新</time> · iOS 14–26</p>
+                <!-- version-line:end -->
+            </div>
+            <div class="purchase">
+                <p>価格: 1000円（≒5.99USD）</p>
+                <a href="/buy/k2gecamen" rel="nofollow">購入</a>
+            </div>
+        </div>
+        <!-- add-repo:start -->
+        <div class="add_repo" role="group" aria-label="リポジトリを追加">
+            <span class="add_repo_label">リポジトリを追加</span>
+            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="コピーしました">コピー</button></span>
+        </div>
+        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+        <!-- add-repo:end -->
+    </div>
+    <div class="detail_content">
+        <div class="detail_text">
+            <p>K2gecamen を使うと、いま画面に出ているアプリを開いたまま、バックグラウンドで写真の撮影・動画の録画・音声の録音ができます。iOS 14〜26 の rootful・rootless・roothide 脱獄に対応しています。ハードウェアボタンのジェスチャーや、専用のコントロールセンターのモジュールで開始・停止できます。</p>
+
+            <div class="detail_preview_box">
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2gecamen_preview1.png" alt="カメラ・画質・フレームレート・撮影の操作方法の設定画面">
+                </div>
+                <div class="detail_preview">
+                    <img src="../../../web/images/K2gecamen_preview2.png" alt="バックグラウンド録画・保存先・音声・触覚フィードバックの設定画面">
+                </div>
+            </div>
+
+            <h2 class="h1">対応環境</h2>
+            <p>
+                iPhone・iPad、iOS 14〜26 の rootful・rootless・roothide 脱獄環境。<br>
+                NathanLR v2 と Bootstrap v2 は、デーモンへの注入（daemon injection）に対応したリリースを使う場合に対応します。Serotonin には対応していません。<br>
+            </p>
+
+            <h2 class="h1">購入</h2>
+            <p>
+                上の「購入」ボタンから購入ページを開き、購入内容をよくご確認ください。<br>
+                PayPal とクレジットカードでお支払いいただけます。<br>
+                * 支付宝（Alipay）など中国の決済方法をご希望の場合は、正規代理人（WeChat: henan-0318）からご購入ください（少額の手数料がかかります）。
+            </p>
+            <h2 class="h1">使い方</h2>
+            <p>
+                1. ライセンスを購入し、ライセンスキーをコピーします。<br>
+                2. <a href="../../" target="_blank">このリポジトリ</a>を追加し、K2gecamen をインストールします。<br>
+                3. 設定アプリから K2gecamen を開きます。<br>
+                4. ライセンスキーを入力して有効化（ライセンス認証）します。<br>
+                * アップデート後は有効化をやり直す必要がありますが、キーを入力し直す必要はありません。<br>
+                5. コントロールセンターに K2gecamen のモジュールを追加します。<br>
+                6. 撮影の種類ごとに、使いたいハードウェアボタンのジェスチャーを選びます。<br>
+                * 有効化でお困りの場合は、Twitter の @m4fn3 またはメール（m4fn3q@gmail.com）までご連絡ください。<br>
+                * 1 つのライセンスで、ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。
+            </p>
+
+            <h2 class="h1">機能</h2>
+            <h3 class="h2">バックグラウンドで動画を録画</h3>
+            <p>
+                別のアプリを画面に表示して操作したまま、動画を録画できます。<br>
+                前面・背面カメラ、0.5倍の超広角または 1倍のレンズ、480p〜4K の解像度、5〜240 FPS のフレームレート（端末が対応する範囲）を選べます。録画はカメラロールか、指定したフォルダに保存できます。<br>
+                オートホワイトバランスを継続して調整するので、録画の最初の数秒が青っぽくなるのを防げます。<br>
+                録画の開始・停止は、コントロールセンター、音量ボタンの長押しまたは 2 回押し、電源ボタンの長押し、音量の上下ボタンの同時押しで行えます。
+            </p>
+            <h3 class="h2">バックグラウンドで録音</h3>
+            <p>
+                いまのアプリを使い続けながら、音声を録音できます。<br>
+                コントロールセンターのマイクのモジュール、または同じく設定できるハードウェアボタンのジェスチャーで開始・停止します。録音は選んだフォルダに保存されます。
+            </p>
+            <h3 class="h2">バックグラウンドで写真を撮影</h3>
+            <p>
+                カメラアプリを開いたり切り替えたりせずに、写真を撮れます。<br>
+                前面・背面カメラ、0.5倍の超広角または 1倍のレンズ、画質、保存先を選べます。K2gecamen はオートホワイトバランスと露出が落ち着くのを待ってから撮るので、写真が青っぽくなるのを防げます。<br>
+                シャッターはハードウェアボタンのジェスチャーで切ります。
+            </p>
+            <h3 class="h2">録画インジケーターの表示</h3>
+            <p>
+                オプションの設定で、撮影中にステータスバーに出る緑または黄色のインジケーターを隠せます。<br>
+                バックグラウンドでの撮影・録音は許可された場所でのみ行い、現地の法律で必要な同意は必ず得てください。
+            </p>
+            <h3 class="h2">音楽の再生中・通話中も録画・録音</h3>
+            <p>
+                K2gecamen で録画・録音している間も、ほかの音声を止めずに音楽や通話を続けられます。この動作は初期状態で有効で、再生やスピーカーの音量は変わりません。
+            </p>
+            <h3 class="h2">撮影時のフィードバックと誤操作の防止</h3>
+            <p>
+                保存先やファイル名の形式を選んだり、端末のロック中やほかの音声の再生中はジェスチャーを無効にしたりできます。撮影の開始・停止・失敗・中断は触覚フィードバックで知らせます。<br>
+                また、Apple 純正のカメラアプリで始めた録画を、バックグラウンドで続けさせることもできます。発熱の原因になることがあるため、長時間の使用にはおすすめしません。
+            </p>
+            <h2 class="h1">K2gecamen と SneakyCam</h2>
+            <p>
+                SneakyCam はバックグラウンドカメラの定番の Tweak でしたが、最後の更新は 2020 年 7 月で、ページに書かれた対応は iOS 9.0〜14.3 です。K2gecamen は iOS 26 までの新しい iOS にネイティブで対応し、さらに録音、超広角レンズ、撮影を始めるためのより多くの方法を備えています。
+            </p>
+            <table class="compare">
+                <thead><tr><th></th><th>K2gecamen</th><th>SneakyCam</th></tr></thead>
+                <tbody>
+                    <tr><th>iOS</th><td>14〜26、iPhone・iPad</td><td>9.0〜14.3</td></tr>
+                    <tr><th>脱獄</th><td>rootful・rootless・roothide</td><td>rootful のパッケージのみ</td></tr>
+                    <tr><th>撮れるもの</th><td>写真、動画、音声のみの録音</td><td>写真、動画</td></tr>
+                    <tr><th>カメラ</th><td>前面、背面 1倍、背面 0.5倍 超広角</td><td>前面、背面</td></tr>
+                    <tr><th>動画</th><td>480p〜4K、5〜240 FPS</td><td>288p〜2160p、30〜240 FPS</td></tr>
+                    <tr><th>開始・停止</th><td>コントロールセンターのモジュール（動画・音声）、音量ボタンの長押しまたは 2 回押し、電源ボタンの長押し、音量の上下ボタンの同時押し</td><td>音量の上・下ボタンの 2 回押し、Activator</td></tr>
+                    <tr><th>音楽・通話中</th><td>止めずに続けられる</td><td>再生中はオフにするオプション</td></tr>
+                    <tr><th>最終更新</th><td>継続して更新中</td><td>2.0.6（2020 年 7 月）</td></tr>
+                    <tr><th>価格</th><td>1000円</td><td>無料</td></tr>
+                </tbody>
+            </table>
+            <p class="compare_note">SneakyCam の情報は、SparkDev のパッケージのページと 2.0.6 のパッケージの設定項目によります（2026 年 12 月 9 日に確認）。</p>
+            <h2 class="h1">返金ポリシー</h2>
+            <p>
+                返金は、サイトで対応と明記している iOS バージョンで Tweak の主要な機能がまったく動作しないことを購入から 48 時間以内にご報告いただき、かつ妥当な期間内に修正を提供できない場合に限りお受けします。この条件に当てはまり返金をご希望の場合は、端末の情報、問題の詳細（スクリーンショットまたは画面収録を添えて）、購入情報をメッセージでお送りください。
+            </p>
+            <h2 class="h1" id="faq">よくある質問</h2>
+            <h3 class="h2">K2gecamen はどの iOS と脱獄に対応していますか？</h3>
+            <p>iOS 14〜26 の iPhone・iPad で、rootful・rootless・roothide の脱獄に対応しています。NathanLR v2 と Bootstrap v2 は、デーモンへの注入に対応したリリースを使う場合に対応します。Serotonin には対応していません。</p>
+            <h3 class="h2">バックグラウンドでの撮影はどうやって開始・停止しますか？</h3>
+            <p>コントロールセンターに K2gecamen のモジュールを追加するか、K2gecamen の設定で撮影の種類ごとに使いたいハードウェアボタンのジェスチャーを選んでください。</p>
+            <h3 class="h2">何を撮影・録音できますか？</h3>
+            <p>写真・動画・音声を、いま画面に出ているアプリを開いたまま、バックグラウンドで記録できます。</p>
+            <h3 class="h2">1 つのライセンスで何台の端末に使えますか？</h3>
+            <p>1 つのライセンスで、ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。</p>
+            <h3 class="h2">支払い方法は何がありますか？</h3>
+            <p>Ko-fi の購入ページで PayPal とクレジットカードがご利用いただけます。支付宝（Alipay）など中国の決済方法をご希望の場合は、正規代理人（WeChat: henan-0318）からご購入ください（少額の手数料がかかります）。</p>
+
+            <h2 class="h1">更新履歴</h2>
+            <p>
+                v1.1.3: フラッシュの無い端末（iPad）で写真を撮ると SpringBoard がクラッシュする問題を修正。有効化の後に設定アプリがクラッシュする問題を修正。<br>
+                v1.1.2: 安定性を向上。<br>
+                v1.1.1: iOS 26 に対応（バックグラウンドでのカメラ撮影と設定画面）。バックグラウンドで録画中に点けるライト（トーチ）を追加。iPad での録画・録音を修正。<br>
+                v1.1.0: 音楽の再生中や通話中に、それを止めずに録音・録画するオプションを追加（初期状態で有効）<br>
+                        オートホワイトバランスが落ち着くのを待つようにし、写真と動画の最初の数秒が青っぽくなる問題を修正<br>
+                        設定を英語・日本語・簡体字中国語に翻訳し、設定の画面を一新（SF Symbols、リセットボタン）<br>
+                        roothide に対応し、音量の上下同時押しの操作を修正<br>
+                v1.0.5: 新しい操作「電源ボタンの長押し」を追加 / スクリーンショットを撮ると 2 回押しの操作が反応してしまう不具合を修正<br>
+                        状態の扱いを改善 / 失敗・中断したときに触覚フィードバックを再生<br>
+                        開始・停止の触覚フィードバックを分かりやすく変更<br>
+            </p>
+            <details class="changelog_older">
+                <summary>以前のバージョンを表示</summary>
+                <p>
+                    v1.0.4: NathanLR の iOS 17 に対応しました！<br>
+                    v1.0.3: 純正カメラをバックグラウンドで動かし続けるオプション / 端末で音が再生されているときに操作を無効にするオプションを追加<br>
+                            画面ロック中に操作を無効にする機能の不具合を修正<br>
+                    v1.0.2: 触覚フィードバックを追加しました！<br>
+                            写真撮影時のシャッター音を無効化、操作の選択の不具合を修正<br>
+                    v1.0.1: FPS の設定、起動方法の選択、画面ロック中に操作を無効にするオプションを追加<br>
+                            超広角カメラ（0.5倍）に対応 / 写真撮影を改善<br>
+                    v1.0.0: 初回リリース<br>
+                </p>
+            </details>
+        </div>
+    </div>
+</div>
+<!-- related-guides:start -->
+<section class="related_guides" hidden></section>
+<!-- related-guides:end -->
+<!-- other-tweaks:start -->
+<section class="other_tweaks" aria-labelledby="other-tweaks">
+    <h2 class="h2" id="other-tweaks">ほかの tweak</h2>
+    <ul>
+        <li><a href="../mikkyy-pro/"><img src="../../../web/images/Mikkyy.png" width="40" height="40" alt=""><span><b>Mikkyy Pro</b><small>モダンで軽量なテーマエンジン。</small></span></a></li>
+        <li><a href="../myrtle/"><img src="../../../web/images/Myrtle.png" width="40" height="40" alt=""><span><b>Myrtle</b><small>画面端のジェスチャー 1 つで、究極のマルチタスク。</small></span></a></li>
+        <li><a href="../k2geisland/"><img src="../../../web/images/K2geIsland.png" width="40" height="40" alt=""><span><b>K2geIsland</b><small>Dynamic Island を思いのままにカスタマイズ。</small></span></a></li>
+    </ul>
+</section>
+<!-- other-tweaks:end -->
+<!-- lang-notice:start -->
+<script src="../../../web/js/lang-notice.js" defer></script>
+<!-- lang-notice:end -->
+<div class="footer">
+    © 2023-2026 mafu
+</div>
+</body>
