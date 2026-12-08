@@ -75,6 +75,17 @@ MARKER_RE = re.compile(r"<!-- ([\w:-]+):start -->.*?<!-- \1:end -->", re.S)
 URL_RE = re.compile(r"https?://[^\s\"'<>)\]`]+")
 
 
+def read_raw(path: Path) -> str:
+    """Read without newline translation, so CRLF files stay CRLF."""
+    with open(path, encoding="utf-8", newline="") as f:
+        return f.read()
+
+
+def write_raw(path: Path, text: str) -> None:
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        f.write(text)
+
+
 def ws(s: str) -> str:
     return re.sub(r"\s+", " ", s or "").strip()
 
@@ -164,7 +175,7 @@ class Page:
     def __init__(self, path: Path):
         self.path = path
         self.rel = path.relative_to(ROOT).as_posix()
-        self.raw = path.read_text(encoding="utf-8")
+        self.raw = read_raw(path)
         p = PageParser()
         p.feed(self.raw)
         self.p = p
@@ -268,7 +279,7 @@ def labels(lang: str) -> dict:
 
 def content_hash(raw: str) -> str:
     """Hash of a page without its generated / boilerplate parts (marker blocks)."""
-    stripped = MARKER_RE.sub(lambda m: f"<!-- {m.group(1)} -->", raw)
+    stripped = MARKER_RE.sub(lambda m: f"<!-- {m.group(1)} -->", raw.replace("\r\n", "\n"))
     return hashlib.sha256(stripped.encode("utf-8")).hexdigest()[:16]
 
 
@@ -402,8 +413,9 @@ def replace_block(raw: str, name: str, inner: str) -> str:
     # keep the indentation of the start marker
     line_start = raw.rfind("\n", 0, m.start()) + 1
     indent = raw[line_start:m.start()] if raw[line_start:m.start()].strip() == "" else ""
-    body = "\n".join((indent + l) if l else l for l in inner.split("\n"))
-    return raw[: m.start()] + m.group(1) + "\n" + body + "\n" + indent + m.group(3) + raw[m.end():]
+    nl = "\r\n" if "\r\n" in raw else "\n"     # keep the file's own line endings
+    body = nl.join((indent + l) if l else l for l in inner.split("\n"))
+    return raw[: m.start()] + m.group(1) + nl + body + nl + indent + m.group(3) + raw[m.end():]
 
 
 def build_outputs(pages: list[Page]) -> tuple[dict[Path, str], dict]:
@@ -454,7 +466,7 @@ def build_outputs(pages: list[Page]) -> tuple[dict[Path, str], dict]:
 
     # 3) llms.txt Guides section
     llms_path = ROOT / "llms.txt"
-    llms = llms_path.read_text(encoding="utf-8")
+    llms = read_raw(llms_path)
     public = [g for g in guides if not g["draft"]]
     section = ""
     if public:
@@ -733,7 +745,7 @@ def run_check() -> int:
     # generated parts are up to date
     outputs, new_state = build_outputs(pages)
     for path, content in outputs.items():
-        if path.read_text(encoding="utf-8") != content:
+        if read_raw(path) != content:
             r.err(path.relative_to(ROOT).as_posix(), "generated part is stale: run `python3 tools/site.py build`")
     if read_state() != new_state:
         r.err("tools/site-state.json", "stale (a page changed since the last build): run `python3 tools/site.py build`")
@@ -757,8 +769,8 @@ def run_build() -> int:
     outputs, new_state = build_outputs(pages)
     changed = []
     for path, content in outputs.items():
-        if path.read_text(encoding="utf-8") != content:
-            path.write_text(content, encoding="utf-8")
+        if read_raw(path) != content:
+            write_raw(path, content)
             changed.append(path.relative_to(ROOT).as_posix())
     if read_state() != new_state:
         STATE_FILE.write_text(json.dumps(new_state, indent=2, ensure_ascii=False, sort_keys=True) + "\n",
@@ -818,12 +830,12 @@ def run_rebase(old: str) -> int:
     files = [p for p in ROOT.rglob("*") if p.is_file() and (
         (p.suffix == ".html" and published(p)) or p.relative_to(ROOT).as_posix() in web_files or p == TEMPLATE)]
     for path in files:
-        text = path.read_text(encoding="utf-8")
+        text = read_raw(path)
         new = text
         for a, b in pairs:   # longest first (list is ordered that way)
             new = new.replace(a, b)
         if new != text:
-            path.write_text(new, encoding="utf-8")
+            write_raw(path, new)
             changed.append(path.relative_to(ROOT).as_posix())
     print("rewritten: " + ", ".join(changed) if changed else "no file contained the old base")
     # Files read by package managers are left alone: moving them is a separate, device-tested decision.
