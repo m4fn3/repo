@@ -92,22 +92,22 @@ LABELS = {  # UI words for generated parts, per page language
            "language": "Language",
            "more": "Other tweaks", "en_page": "English", "top": "top page",
            "add_repo": "Add the repo", "copy": "Copy", "copied": "Copied", "updated": "Updated {m} {y}",
-           "discontinued": "Discontinued", "older": "Show older versions"},
+           "discontinued": "Discontinued", "older": "Show older versions", "icon": "{n} icon"},
     "ja": {"related": "関連ガイド", "home": "ホーム", "guides": "ガイド",
            "language": "言語",
            "more": "ほかの tweak", "en_page": "英語", "top": "トップページ",
            "add_repo": "リポジトリを追加", "copy": "コピー", "copied": "コピーしました", "updated": "{y}年{n}月更新",
-           "discontinued": "更新終了", "older": "以前のバージョンを表示"},
+           "discontinued": "更新終了", "older": "以前のバージョンを表示", "icon": "{n} のアイコン"},
     "zh-Hans": {"related": "相关指南", "home": "首页", "guides": "指南",
            "language": "语言",
                 "more": "其他插件", "en_page": "英文", "top": "首页",
                 "add_repo": "添加软件源", "copy": "复制", "copied": "已复制", "updated": "{y}年{n}月更新",
-                "discontinued": "已停止更新", "older": "显示更早的版本"},
+                "discontinued": "已停止更新", "older": "显示更早的版本", "icon": "{n} 图标"},
     "zh-Hant": {"related": "相關指南", "home": "首頁", "guides": "指南",
            "language": "語言",
                 "more": "其他插件", "en_page": "英文", "top": "首頁",
                 "add_repo": "新增軟體源", "copy": "複製", "copied": "已複製", "updated": "{y}年{n}月更新",
-                "discontinued": "已停止更新", "older": "顯示更早的版本"},
+                "discontinued": "已停止更新", "older": "顯示更早的版本", "icon": "{n} 圖示"},
 }
 LANG_NAMES = {"en": "English", "ja": "日本語", "zh-Hans": "简体中文", "zh-Hant": "繁體中文"}
 MARKER_RE = re.compile(r"<!-- ([\w:-]+):start -->.*?<!-- \1:end -->", re.S)
@@ -605,7 +605,7 @@ def render_package_list(pg: Page, items: list[dict]) -> str:
         rows.append(
             f'        <a href="{rel_link(pg.rel, t["page"].rel)}"{hl}>\n'
             f'            <div class="package">\n'
-            f'                <img src="{rel_link(pg.rel, t["icon"])}" alt="{html.escape(t["name"])} icon">\n'
+            f'                <img src="{rel_link(pg.rel, t["icon"])}" alt="{html.escape(labels(lang_of(pg))["icon"].format(n=t["name"]))}">\n'
             f'                <div class="package_info">\n'
             f'                    <p class="package_name">{html.escape(t["name"], quote=False)}{"" if not hl else ' <span class="package_lang">EN</span>'}</p>\n'
             f'                    <p class="package_desc">{html.escape(t["desc"], quote=False)}</p>\n'
