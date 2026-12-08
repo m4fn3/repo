@@ -170,7 +170,7 @@ class PageParser(HTMLParser):
         for attr in ("href", "src", "poster"):
             if attr in a and tag not in ("link", "meta"):
                 self.refs.append((attr, a[attr]))
-        if tag == "link" and a.get("rel") in ("stylesheet", "icon"):
+        if tag == "link" and a.get("rel") in ("stylesheet", "icon", "apple-touch-icon"):
             self.refs.append(("href", a.get("href", "")))
 
     def handle_endtag(self, tag):
@@ -505,7 +505,7 @@ def render_site_header(pg: Page) -> str:
         c = f' class="{cls}"' if cls else ""
         return f'<a{c} href="{rel_link(here, to)}"{cur}>{icon}{text}</a>'
 
-    fav = f'<img src="{rel_link(here, "web/images/favicon.ico")}" alt="" width="22" height="22">'
+    fav = f'<img src="{rel_link(here, "web/images/home-64.png")}" alt="" width="22" height="22">'
     nav = [nav_link(lang_top(lang), lb["home"], "site_head_home", fav),
            nav_link(GUIDE_DIR + "/index.html", lb["guides"])]
     items = []
