@@ -3,15 +3,24 @@
 
     python3 tools/site.py check            # validate every page; exit 1 on any error
     python3 tools/site.py build            # regenerate sitemap.xml, the Guides part of llms.txt,
-                                           # the guide hub list, related-guide boxes and footer nav
+                                           # the guide hub list, the tweak lists (/tweak/ and the
+                                           # language tops), related-guide boxes and footer nav
     python3 tools/site.py new <slug> --title "..." --description "..."
-                                           # new draft guide from guide/_template.html
+                                           # new draft guide guide/<slug>/index.html from guide/_template/
+
+Layout (site root = repo root = BASE_URL):
+    /                      English top          /ja/ /zh-hans/ /zh-hant/   language tops
+    /tweak/                tweak hub (English)  /tweak/<slug>/             tweak pages
+    /<lang>/tweak/<slug>/  translations         /guide/  /guide/<slug>/    guides
+    Package-manager files keep their paths: Packages*, Release, CydiaIcon.png, sileo-featured.json,
+    debs/, web/depictions/, web/images/ (and web/css/, web/js/ for the pages).
+    tools/redirects.json maps every old HTML path to its new path (for the Cloudflare Worker).
     python3 tools/site.py rebase --from <old-base-url>
                                            # rewrite every absolute URL to BASE_URL (domain move)
 
 All absolute URLs are derived from BASE_URL. Change it in ONE place (below), then run `rebase`.
 Files and folders whose name starts with "_" or "." are not published by GitHub Pages (Jekyll)
-and are skipped (guide/_template.html is a template, not a page).
+and are skipped (guide/_template/ is a template, not a page).
 """
 
 from __future__ import annotations
@@ -31,9 +40,9 @@ from urllib.parse import urlsplit
 
 # ---------------------------------------------------------------------------
 # The one constant. Everything absolute is derived from it.
-BASE_URL = "https://m4fn3.github.io/repo/"
+BASE_URL = "https://mafu.dev/"
 # Old bases that must no longer appear anywhere (fill in after a domain move, e.g. the github.io base).
-LEGACY_BASES: tuple[str, ...] = ()
+LEGACY_BASES: tuple[str, ...] = ("https://m4fn3.github.io/",)
 # ---------------------------------------------------------------------------
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -44,7 +53,14 @@ PERSON_ID = ORIGIN + "/#person"                # Person @id used on every page
 REPO_SOURCE_URL = BASE_URL.rstrip("/")         # what users type into Sileo/Zebra/Cydia
 WEBSITE_ID = BASE_URL + "#website"
 GUIDE_DIR = "guide"
-TEMPLATE = ROOT / GUIDE_DIR / "_template.html"
+TEMPLATE = ROOT / GUIDE_DIR / "_template" / "index.html"
+TWEAK_DIR = "tweak"
+REDIRECTS_FILE = ROOT / "tools" / "redirects.json"
+LANGS = ["en", "ja", "zh-Hans", "zh-Hant"]                 # order of the footer language links
+LANG_DIR = {"en": "", "ja": "ja/", "zh-Hans": "zh-hans/", "zh-Hant": "zh-hant/"}
+TWEAK_ORDER = ["mikkyy-pro", "myrtle", "k2geisland", "k2gecamen", "k2ge3air", "k2ge3"]
+LINE_TWEAKS = {"k2ge3air", "k2ge3"}                        # LINE is blocked in mainland China
+NO_LINE_LANGS = {"zh-Hans"}
 STATE_FILE = ROOT / "tools" / "site-state.json"
 SKIP_DIRS = {"debs", "tools", "node_modules"}
 
@@ -66,9 +82,14 @@ GA_SNIPPET = """<!-- Google tag (GA4) -->
 
 ARTICLE_TYPES = {"Article", "TechArticle", "BlogPosting", "NewsArticle"}
 LABELS = {  # UI words for generated parts, per page language
-    "en": {"related": "Related guides", "home": "Home", "guides": "Guides"},
-    "ja": {"related": "関連ガイド", "home": "ホーム", "guides": "ガイド"},
-    "zh-Hans": {"related": "相关指南", "home": "首页", "guides": "指南"},
+    "en": {"related": "Related guides", "home": "Home", "tweaks": "Tweaks", "guides": "Guides",
+           "language": "Language", "in_lang": "Tweaks in English", "other": "Other tweaks (English pages)"},
+    "ja": {"related": "関連ガイド", "home": "ホーム", "tweaks": "Tweak 一覧", "guides": "ガイド",
+           "language": "言語", "in_lang": "日本語のページがある tweak", "other": "そのほかの tweak（英語のページ）"},
+    "zh-Hans": {"related": "相关指南", "home": "首页", "tweaks": "插件列表", "guides": "指南",
+                "language": "语言", "in_lang": "有简体中文页面的插件", "other": "其他插件（英文页面）"},
+    "zh-Hant": {"related": "相關指南", "home": "首頁", "tweaks": "插件列表", "guides": "指南",
+                "language": "語言", "in_lang": "有繁體中文頁面的插件", "other": "其他插件（英文頁面）"},
 }
 LANG_NAMES = {"en": "English", "ja": "日本語", "zh-Hans": "简体中文", "zh-Hant": "繁體中文"}
 MARKER_RE = re.compile(r"<!-- ([\w:-]+):start -->.*?<!-- \1:end -->", re.S)
@@ -224,7 +245,12 @@ class Page:
 
     @property
     def is_guide(self) -> bool:
-        return self.rel.startswith(GUIDE_DIR + "/") and self.rel != f"{GUIDE_DIR}/index.html"
+        return re.fullmatch(r"(?:(?:ja|zh-hans|zh-hant)/)?guide/[^/]+/index\.html", self.rel) is not None
+
+    @property
+    def tweak_slug(self) -> str | None:
+        m = re.fullmatch(r"(?:(?:ja|zh-hans|zh-hant)/)?tweak/([^/]+)/index\.html", self.rel)
+        return m.group(1) if m else None
 
     @property
     def is_product(self) -> bool:
@@ -336,21 +362,45 @@ def fmt_date(iso: str) -> str:
 
 
 def rel_link(from_rel: str, to_rel: str) -> str:
-    """Relative href from one page to another file (to_rel ending in '/' = folder)."""
+    """Relative href from one page to another file. ".../index.html" and "x/" become folder links."""
     start = os.path.dirname(from_rel) or "."
-    target = to_rel.rstrip("/") or "."
-    r = os.path.relpath(target, start)
-    if to_rel.endswith("/"):
+    if to_rel.endswith("index.html"):
+        to_rel = to_rel[: -len("index.html")]
+    is_dir = to_rel == "" or to_rel.endswith("/")
+    r = os.path.relpath(to_rel.rstrip("/") or ".", start)
+    if is_dir:
         r = "./" if r == "." else r + "/"
     return r
 
 
+def lang_top(lang: str) -> str:
+    return LANG_DIR.get(lang, "") + "index.html"
+
+
 def render_site_nav(pg: Page) -> str:
-    lb = labels(lang_of(pg))
-    home = rel_link(pg.rel, "index.html")
-    guides = rel_link(pg.rel, GUIDE_DIR + "/")
-    return (f'<nav class="site_nav" aria-label="Site"><a href="{home}">{lb["home"]}</a>'
-            f'<span aria-hidden="true"> · </span><a href="{guides}">{lb["guides"]}</a></nav>')
+    lang = lang_of(pg)
+    lb = labels(lang)
+    sep = '<span aria-hidden="true"> · </span>'
+    links = [(rel_link(pg.rel, lang_top(lang)), lb["home"]),
+             (rel_link(pg.rel, TWEAK_DIR + "/"), lb["tweaks"]),
+             (rel_link(pg.rel, GUIDE_DIR + "/"), lb["guides"])]
+    out = ('<nav class="site_nav" aria-label="Site">'
+           + sep.join(f'<a href="{h}">{t}</a>' for h, t in links) + "</nav>")
+    # Language links: the same page in that language when it exists, otherwise that language's top
+    # (URL based only: no cookie, no automatic redirect - same rule as the Otteric site).
+    alts = pg.alternates
+    items = []
+    for l in LANGS:
+        target = local_for(alts[l]) if l in alts else None
+        rel = target.relative_to(ROOT).as_posix() if target is not None and target.exists() else lang_top(l)
+        if not (ROOT / rel).exists():
+            continue
+        cur = ' aria-current="true"' if l == lang else ""
+        items.append(f'<a href="{rel_link(pg.rel, rel)}" hreflang="{l}" lang="{l}"{cur}>{LANG_NAMES[l]}</a>')
+    out += f'\n<nav class="site_langs" aria-label="{lb["language"]}">' + sep.join(items) + "</nav>"
+    if any(k != "x-default" and k != lang for k in alts):
+        out += f'\n<script src="{rel_link(pg.rel, "web/js/lang-notice.js")}" defer></script>'
+    return out
 
 
 def render_related(pg: Page, guides: list[dict]) -> str:
@@ -418,16 +468,98 @@ def replace_block(raw: str, name: str, inner: str) -> str:
     return raw[: m.start()] + m.group(1) + nl + body + nl + indent + m.group(3) + raw[m.end():]
 
 
+def product_meta(pages: list[Page]) -> list[dict]:
+    """Every tweak page: slug, language, name, one-line description, icon (repo path)."""
+    out = []
+    for pg in pages:
+        if not (pg.is_product and pg.tweak_slug):
+            continue
+        app = next(n for n in pg.nodes_of("SoftwareApplication") if n.get("@id") == pg.url + "#app")
+        desc = re.search(r'<p class="package_desc">(.*?)</p>', pg.raw, re.S)
+        icon = re.search(r'<div class="package">\s*<img src="([^"]+)"', pg.raw)
+        icon_rel = os.path.normpath(os.path.join(os.path.dirname(pg.rel), icon.group(1))) if icon else ""
+        out.append({"page": pg, "slug": pg.tweak_slug, "lang": lang_of(pg), "name": app.get("name", ""),
+                    "desc": ws(desc.group(1)) if desc else "", "icon": icon_rel.replace(os.sep, "/")})
+    order = {s: i for i, s in enumerate(TWEAK_ORDER)}
+    out.sort(key=lambda t: (order.get(t["slug"], 99), t["slug"]))
+    return out
+
+
+def tweak_choice(lang: str, products: list[dict]) -> tuple[list[dict], list[dict]]:
+    """(tweaks with a page in `lang`, English pages of the other tweaks) for a language top."""
+    own = [t for t in products if t["lang"] == lang]
+    have = {t["slug"] for t in own}
+    other = [t for t in products if t["lang"] == "en" and t["slug"] not in have
+             and not (lang in NO_LINE_LANGS and t["slug"] in LINE_TWEAKS)]
+    return own, other
+
+
+def render_package_list(pg: Page, items: list[dict]) -> str:
+    """Same markup as the list on the English top page."""
+    rows = []
+    for t in items:
+        hl = "" if t["lang"] == lang_of(pg) else f' hreflang="{t["lang"]}"'
+        rows.append(
+            f'        <a href="{rel_link(pg.rel, t["page"].rel)}"{hl}>\n'
+            f'            <div class="package">\n'
+            f'                <img src="{rel_link(pg.rel, t["icon"])}" alt="{html.escape(t["name"])} icon">\n'
+            f'                <div class="package_info">\n'
+            f'                    <p class="package_name">{html.escape(t["name"], quote=False)}</p>\n'
+            f'                    <p class="package_desc">{html.escape(t["desc"], quote=False)}</p>\n'
+            f'                </div>\n'
+            f'            </div>\n'
+            f'        </a>')
+    return '<ul>\n    <li>\n' + "\n".join(rows) + '\n    </li>\n</ul>'
+
+
+def render_tweak_lists(pg: Page, products: list[dict]) -> str:
+    lang = lang_of(pg)
+    lb = labels(lang)
+    if pg.rel == TWEAK_DIR + "/index.html":
+        return render_package_list(pg, [t for t in products if t["lang"] == "en"])
+    own, other = tweak_choice(lang, products)
+    parts = []
+    if own:
+        parts += [f'<h2 class="h2">{lb["in_lang"]}</h2>', render_package_list(pg, own)]
+    if other:
+        parts += [f'<h2 class="h2">{lb["other"]}</h2>', render_package_list(pg, other)]
+    return "\n".join(parts)
+
+
+def render_tweak_itemlist(pg: Page, products: list[dict]) -> str:
+    lang = lang_of(pg)
+    items = [t for t in products if t["lang"] == lang]
+    data = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "@id": pg.url + "#tweaks",
+        "name": "Tweaks in mafu's repo",
+        "numberOfItems": len(items),
+        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": t["name"], "url": t["page"].url}
+                            for i, t in enumerate(items)],
+    }
+    return '<script type="application/ld+json">\n' + json.dumps(data, ensure_ascii=False, indent=2) + "\n</script>"
+
+
+def read_redirects() -> dict[str, str]:
+    if not REDIRECTS_FILE.exists():
+        return {}
+    return json.loads(REDIRECTS_FILE.read_text(encoding="utf-8"))
+
+
 def build_outputs(pages: list[Page]) -> tuple[dict[Path, str], dict]:
     """Return {file: new content} for every generated file, plus the new state."""
     out: dict[Path, str] = {}
     guides = guide_meta(pages)
+    products = product_meta(pages)
     hub_rel = f"{GUIDE_DIR}/index.html"
 
     # 1) marker blocks inside pages
     for pg in pages:
         raw = pg.raw
         raw = replace_block(raw, "site-nav", render_site_nav(pg))
+        raw = replace_block(raw, "tweaks:list", render_tweak_lists(pg, products))
+        raw = replace_block(raw, "tweaks:itemlist", render_tweak_itemlist(pg, products))
         if pg.is_product:
             raw = replace_block(raw, "related-guides", render_related(pg, guides))
         if pg.rel == hub_rel:
@@ -440,6 +572,11 @@ def build_outputs(pages: list[Page]) -> tuple[dict[Path, str], dict]:
     old_entries = read_sitemap()
     old_lastmod = dict(old_entries)
     state = read_state()
+    # after a move, a page keeps the state (and so the lastmod) of its old path
+    for old, new in read_redirects().items():
+        old_rel, new_rel = old.lstrip("/"), new.lstrip("/") + ("index.html" if new.endswith("/") else "")
+        if old_rel in state and new_rel not in state:
+            state[new_rel] = dict(state[old_rel], hash="moved")
     new_state = {}
     indexable = {pg.url: pg for pg in pages if pg.indexable}
     order = [u for u, _ in old_entries if u in indexable]
@@ -450,7 +587,7 @@ def build_outputs(pages: list[Page]) -> tuple[dict[Path, str], dict]:
         pg = indexable[u]
         h = content_hash(out.get(pg.path, pg.raw))
         prev = state.get(pg.rel)
-        if prev and prev["hash"] == h:
+        if prev and prev["hash"] in (h, "moved"):
             lastmod = prev["lastmod"]
         elif prev:
             lastmod = today()
@@ -738,9 +875,33 @@ def run_check() -> int:
         for g in guides:
             if g["draft"]:
                 r.warn(hub.rel, f"draft guide is listed on the hub: {g['page'].rel} (publish or delete it before pushing)")
-    for g in public:
-        if hub is None or hub.noindex:
-            pass
+
+    # old URLs (tools/redirects.json) must all land on a real page
+    redirects = read_redirects()
+    if not redirects:
+        r.err("tools/redirects.json", "missing or empty")
+    for old, new in redirects.items():
+        if not (old.startswith("/") and new.startswith("/")):
+            r.err("tools/redirects.json", f"paths must start with '/': {old} -> {new}")
+            continue
+        target = local_for(BASE_URL + new.lstrip("/"))
+        if target is None or not target.exists():
+            r.err("tools/redirects.json", f"{old} -> {new}: no page at the new path")
+        elif not published(target):
+            r.err("tools/redirects.json", f"{old} -> {new}: the new path is not published")
+        if (ROOT / old.lstrip("/")).exists() and not old.endswith("index.html"):
+            r.err("tools/redirects.json", f"{old} still exists as a file; it would be served instead of moving")
+        if new in redirects:
+            r.err("tools/redirects.json", f"redirect chain: {old} -> {new} -> {redirects[new]}")
+
+    # language folders match <html lang>; LINE tweaks have no zh-Hans page
+    for pg in pages:
+        first = pg.rel.split("/")[0]
+        expected = next((l for l, d in LANG_DIR.items() if d and d.rstrip("/") == first), "en")
+        if lang_of(pg) != expected and not (expected == "en" and pg.rel.startswith(("web/", "guide/_"))):
+            r.err(pg.rel, f"<html lang={lang_of(pg)}> but the folder says {expected}")
+        if pg.tweak_slug in LINE_TWEAKS and lang_of(pg) in NO_LINE_LANGS:
+            r.err(pg.rel, "LINE tweak page in a language where LINE is not available (decision 2026-12-09)")
 
     # generated parts are up to date
     outputs, new_state = build_outputs(pages)
@@ -783,10 +944,16 @@ def run_build() -> int:
 # --------------------------------------------------------------------------- new / rebase
 
 def run_new(slug: str, title: str, description: str, lang: str) -> int:
-    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*(_ja|_zh_hans|_zh_hant)?", slug):
-        print(f"ERROR slug must be lowercase-words-with-dashes (optional _ja/_zh_hans suffix): {slug}")
+    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug):
+        print(f"ERROR slug must be lowercase-words-with-dashes: {slug}")
         return 1
-    dest = ROOT / GUIDE_DIR / f"{slug}.html"
+    if lang != "en":
+        # The template's relative links are written for /guide/<slug>/; a translation lives one folder
+        # deeper (/ja/guide/<slug>/). Copy the English page by hand for now and fix ../ depths.
+        print("ERROR only --lang en is supported by `new` (translations: copy the English guide into "
+              f"{LANG_DIR.get(lang, '?')}guide/<slug>/index.html and add hreflang to both)")
+        return 1
+    dest = ROOT / GUIDE_DIR / slug / "index.html"
     if dest.exists():
         print(f"ERROR {dest.relative_to(ROOT)} already exists")
         return 1
@@ -810,7 +977,8 @@ def run_new(slug: str, title: str, description: str, lang: str) -> int:
     if left:
         print(f"ERROR unknown template tokens: {left}")
         return 1
-    dest.write_text(result, encoding="utf-8")
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    write_raw(dest, result)
     print(f"created {dest.relative_to(ROOT)} (noindex draft). Edit it, then run build and check.")
     return 0
 

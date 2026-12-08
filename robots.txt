@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://m4fn3.github.io/repo/sitemap.xml
+Sitemap: https://mafu.dev/sitemap.xml

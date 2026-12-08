@@ -1,47 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://m4fn3.github.io/repo/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://m4fn3.github.io/repo/web/K2ge3.html</loc>
+    <loc>https://mafu.dev/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-    <loc>https://m4fn3.github.io/repo/web/K2ge3_ja.html</loc>
+    <loc>https://mafu.dev/tweak/k2ge3/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-    <loc>https://m4fn3.github.io/repo/web/K2ge3_term.html</loc>
+    <loc>https://mafu.dev/ja/tweak/k2ge3/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mafu.dev/ja/tweak/k2ge3/terms/</loc>
     <lastmod>2026-11-02</lastmod>
   </url>
   <url>
-    <loc>https://m4fn3.github.io/repo/web/K2ge3Air.html</loc>
+    <loc>https://mafu.dev/tweak/k2ge3air/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-    <loc>https://m4fn3.github.io/repo/web/K2ge3Air_ja.html</loc>
+    <loc>https://mafu.dev/ja/tweak/k2ge3air/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-    <loc>https://m4fn3.github.io/repo/web/K2geIsland.html</loc>
+    <loc>https://mafu.dev/tweak/k2geisland/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-    <loc>https://m4fn3.github.io/repo/web/K2gecamen.html</loc>
+    <loc>https://mafu.dev/tweak/k2gecamen/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-    <loc>https://m4fn3.github.io/repo/web/MikkyyPro.html</loc>
+    <loc>https://mafu.dev/tweak/mikkyy-pro/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
-    <loc>https://m4fn3.github.io/repo/web/Myrtle.html</loc>
+    <loc>https://mafu.dev/tweak/myrtle/</loc>
     <lastmod>2026-11-20</lastmod>
   </url>
   <url>
-    <loc>https://m4fn3.github.io/repo/web/Myrtle_zh_hans.html</loc>
+    <loc>https://mafu.dev/zh-hans/tweak/myrtle/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mafu.dev/ja/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mafu.dev/tweak/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mafu.dev/zh-hans/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
 </urlset>

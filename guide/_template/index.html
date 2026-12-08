@@ -31,21 +31,21 @@
     <meta name="robots" content="noindex">
     <title>{{TITLE}} | mafu's repo</title>
     <meta name="description" content="{{DESCRIPTION}}">
-    <link rel="canonical" href="{{BASE_URL}}guide/{{SLUG}}.html">
+    <link rel="canonical" href="{{BASE_URL}}guide/{{SLUG}}/">
     <!--
       hreflang: only when a translation exists. Every language version carries the SAME full set
-      (itself included) plus x-default = the English page. Translations are <slug>_ja.html / <slug>_zh_hans.html.
-    <link rel="alternate" hreflang="en" href="{{BASE_URL}}guide/{{SLUG}}.html">
-    <link rel="alternate" hreflang="ja" href="{{BASE_URL}}guide/{{SLUG}}_ja.html">
-    <link rel="alternate" hreflang="x-default" href="{{BASE_URL}}guide/{{SLUG}}.html">
+      (itself included) plus x-default = the English page. Translations live at /ja/guide/<slug>/, /zh-hans/guide/<slug>/, /zh-hant/guide/<slug>/.
+    <link rel="alternate" hreflang="en" href="{{BASE_URL}}guide/{{SLUG}}/">
+    <link rel="alternate" hreflang="ja" href="{{BASE_URL}}ja/guide/{{SLUG}}/">
+    <link rel="alternate" hreflang="x-default" href="{{BASE_URL}}guide/{{SLUG}}/">
     -->
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="mafu's repo">
     <meta property="og:locale" content="en_US">
-    <meta property="og:url" content="{{BASE_URL}}guide/{{SLUG}}.html">
+    <meta property="og:url" content="{{BASE_URL}}guide/{{SLUG}}/">
     <meta property="og:title" content="{{TITLE}}">
     <meta property="og:description" content="{{DESCRIPTION}}">
-    <!-- Cover image 1200x630 (guide/media/{{SLUG}}/cover.png). Until one exists, use the avatar and twitter:card "summary". -->
+    <!-- Cover image 1200x630 (guide/{{SLUG}}/media/cover.png). Until one exists, use the avatar and twitter:card "summary". -->
     <meta property="og:image" content="https://avatars.githubusercontent.com/u/43488869">
     <meta property="article:published_time" content="{{DATE}}">
     <meta property="article:modified_time" content="{{DATE}}">
@@ -68,11 +68,11 @@
   "@graph": [
     {
       "@type": "TechArticle",
-      "@id": "{{BASE_URL}}guide/{{SLUG}}.html#article",
+      "@id": "{{BASE_URL}}guide/{{SLUG}}/#article",
       "headline": "{{TITLE}}",
       "description": "{{DESCRIPTION}}",
-      "url": "{{BASE_URL}}guide/{{SLUG}}.html",
-      "mainEntityOfPage": "{{BASE_URL}}guide/{{SLUG}}.html",
+      "url": "{{BASE_URL}}guide/{{SLUG}}/",
+      "mainEntityOfPage": "{{BASE_URL}}guide/{{SLUG}}/",
       "inLanguage": "{{LANG}}",
       "datePublished": "{{DATE}}",
       "dateModified": "{{DATE}}",
@@ -81,9 +81,9 @@
       "publisher": { "@id": "{{OWNER_URL}}#person" },
       "isPartOf": { "@id": "{{BASE_URL}}#website" },
       "about": [
-        { "@id": "{{BASE_URL}}web/Myrtle.html#app" }
+        { "@id": "{{BASE_URL}}tweak/myrtle/#app" }
       ],
-      "video": { "@id": "{{BASE_URL}}guide/{{SLUG}}.html#video" }
+      "video": { "@id": "{{BASE_URL}}guide/{{SLUG}}/#video" }
     },
     {
       "@type": "Person",
@@ -101,22 +101,22 @@
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "mafu's repo", "item": "{{BASE_URL}}" },
         { "@type": "ListItem", "position": 2, "name": "Guides", "item": "{{BASE_URL}}guide/" },
-        { "@type": "ListItem", "position": 3, "name": "{{TITLE}}", "item": "{{BASE_URL}}guide/{{SLUG}}.html" }
+        { "@type": "ListItem", "position": 3, "name": "{{TITLE}}", "item": "{{BASE_URL}}guide/{{SLUG}}/" }
       ]
     },
     {
       "@type": "VideoObject",
-      "@id": "{{BASE_URL}}guide/{{SLUG}}.html#video",
+      "@id": "{{BASE_URL}}guide/{{SLUG}}/#video",
       "name": "[Video title]",
       "description": "[One sentence: what the video shows]",
-      "thumbnailUrl": "{{BASE_URL}}guide/media/{{SLUG}}/demo-poster.jpg",
-      "contentUrl": "{{BASE_URL}}guide/media/{{SLUG}}/demo.mp4",
+      "thumbnailUrl": "{{BASE_URL}}guide/{{SLUG}}/media/demo-poster.jpg",
+      "contentUrl": "{{BASE_URL}}guide/{{SLUG}}/media/demo.mp4",
       "uploadDate": "{{DATE}}",
       "duration": "PT0M30S"
     },
     {
       "@type": "FAQPage",
-      "@id": "{{BASE_URL}}guide/{{SLUG}}.html#faq",
+      "@id": "{{BASE_URL}}guide/{{SLUG}}/#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -133,10 +133,10 @@
   ]
 }
     </script>
-    <link rel="stylesheet" href="../web/css/style.css"/>
-    <link rel="stylesheet" href="../web/css/guide.css"/>
+    <link rel="stylesheet" href="../../web/css/style.css"/>
+    <link rel="stylesheet" href="../../web/css/guide.css"/>
     <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
-    <link rel="icon" href="../web/images/favicon.ico"/>
+    <link rel="icon" href="../../web/images/favicon.ico"/>
 </head>
 <body>
 <div class="social">
@@ -147,14 +147,14 @@
     </div>
 </div>
 <div class="back">
-    <a href="../index.html">
-        <img src="../web/images/favicon.ico" alt="">
+    <a href="../../">
+        <img src="../../web/images/favicon.ico" alt="">
         <p>Home</p>
     </a>
 </div>
 <main class="g_main">
 <article class="g_article">
-    <nav class="g_crumbs" aria-label="Breadcrumb"><a href="../index.html">mafu's repo</a> › <a href="./">Guides</a></nav>
+    <nav class="g_crumbs" aria-label="Breadcrumb"><a href="../../">mafu's repo</a> › <a href="../">Guides</a></nav>
 
     <h1>{{TITLE}}</h1>
     <p class="g_byline">By <a href="https://github.com/m4fn3" rel="author">mafu</a> · Published <time datetime="{{DATE}}">{{DATE_TEXT}}</time> · Updated <time datetime="{{DATE}}">{{DATE_TEXT}}</time></p>
@@ -175,8 +175,8 @@
          Keep it short (15-60 s), H.264 MP4, no sound needed. Delete this figure and the VideoObject if unused. -->
     <figure class="g_video">
         <video class="g_video_featured" controls playsinline preload="none" width="390" height="844"
-               poster="media/{{SLUG}}/demo-poster.jpg">
-            <source src="media/{{SLUG}}/demo.mp4" type="video/mp4">
+               poster="media/demo-poster.jpg">
+            <source src="media/demo.mp4" type="video/mp4">
         </video>
         <figcaption>[What the video shows, in one line.]</figcaption>
     </figure>
@@ -197,7 +197,7 @@
 
     <!-- Screenshot / image. Always width + height + alt + loading="lazy". WebP or PNG, max ~1200 px wide. -->
     <figure class="g_figure">
-        <img src="media/{{SLUG}}/step-1.png" width="390" height="844" loading="lazy" decoding="async"
+        <img src="media/step-1.png" width="390" height="844" loading="lazy" decoding="async"
              alt="[What the screenshot shows, for people who cannot see it]">
         <figcaption>[Caption: what to look at in the image.]</figcaption>
     </figure>
@@ -206,8 +206,8 @@
          starts only while on screen (script at the bottom), never with sound. -->
     <figure class="g_clip">
         <video muted loop playsinline preload="none" width="390" height="844" data-clip
-               poster="media/{{SLUG}}/clip-1-poster.jpg">
-            <source src="media/{{SLUG}}/clip-1.mp4" type="video/mp4">
+               poster="media/clip-1-poster.jpg">
+            <source src="media/clip-1.mp4" type="video/mp4">
         </video>
         <figcaption>[What the clip shows.]</figcaption>
     </figure>
@@ -232,9 +232,9 @@
     <!-- 6. PRODUCT CTA: only where it answers the reader's question. Facts must match the product page. -->
     <aside class="g_cta" aria-label="Myrtle">
         <div class="g_cta_head">
-            <img src="../web/images/Myrtle.png" width="52" height="52" alt="">
+            <img src="../../web/images/Myrtle.png" width="52" height="52" alt="">
             <div>
-                <p class="g_cta_name"><a href="../web/Myrtle.html">Myrtle</a></p>
+                <p class="g_cta_name"><a href="../../tweak/myrtle/">Myrtle</a></p>
                 <p class="g_cta_desc">[One line, same as the product page.]</p>
             </div>
         </div>
@@ -244,9 +244,9 @@
         </ul>
         <div class="g_cta_actions">
             <a class="g_btn" href="[Ko-fi URL from the product page]">Buy</a>
-            <a class="g_btn_quiet" href="sileo://source/{{REPO_SOURCE_URL}}"><img src="../web/images/Sileo.webp" alt="">Sileo</a>
-            <a class="g_btn_quiet" href="zbra://sources/add/{{REPO_SOURCE_URL}}"><img src="../web/images/Zebra.webp" alt="">Zebra</a>
-            <a class="g_btn_quiet" href="cydia://url/https://cydia.saurik.com/api/share#?source={{REPO_SOURCE_URL}}"><img src="../web/images/Cydia.png" alt="">Cydia</a>
+            <a class="g_btn_quiet" href="sileo://source/{{REPO_SOURCE_URL}}"><img src="../../web/images/Sileo.webp" alt="">Sileo</a>
+            <a class="g_btn_quiet" href="zbra://sources/add/{{REPO_SOURCE_URL}}"><img src="../../web/images/Zebra.webp" alt="">Zebra</a>
+            <a class="g_btn_quiet" href="cydia://url/https://cydia.saurik.com/api/share#?source={{REPO_SOURCE_URL}}"><img src="../../web/images/Cydia.png" alt="">Cydia</a>
         </div>
         <p class="g_cta_repo">Repo: <code>{{REPO_SOURCE_URL}}</code></p>
     </aside>
@@ -268,8 +268,8 @@
     <section aria-labelledby="related">
         <h2 id="related">Related</h2>
         <ul class="g_related">
-            <li><a href="./"><span>[Related guide title]<small>Guide</small></span></a></li>
-            <li><a href="../web/Myrtle.html"><img src="../web/images/Myrtle.png" width="36" height="36" alt=""><span>Myrtle<small>[One-line description]</small></span></a></li>
+            <li><a href="../"><span>[Related guide title]<small>Guide</small></span></a></li>
+            <li><a href="../../tweak/myrtle/"><img src="../../web/images/Myrtle.png" width="36" height="36" alt=""><span>Myrtle<small>[One-line description]</small></span></a></li>
         </ul>
     </section>
 </article>
