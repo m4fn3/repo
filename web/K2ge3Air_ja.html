@@ -2,6 +2,20 @@
 <html lang="ja">
 <head>
     <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
     <title>K2ge3Air – LINE 向け Tweak：既読ユーザー表示・既読を隠す・送信取消の無効化・iPad版ログイン | mafu's repo</title>
     <meta name="description" content="K2ge3Air は純正の LINE アプリにない機能（既読ユーザーの表示、既読を隠す、送信取り消しの無効化、着せ替え、広告削除、iPad版ログイン）を追加する Tweak。脱獄・TrollStore・Bootstrap・サイドロード対応。750円。">

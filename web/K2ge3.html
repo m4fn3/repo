@@ -2,6 +2,20 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
     <title>K2ge3 – LINE tweak for LINE up to v14.9.2 (discontinued, succeeded by K2ge3Air) | mafu's repo</title>
     <meta name="description" content="K2ge3 is a discontinued LINE tweak for jailbreak and TrollStore that supports LINE up to v14.9.2. It can no longer be purchased; its successor is K2ge3Air.">

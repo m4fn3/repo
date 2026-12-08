@@ -2,6 +2,20 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      // Same-site link clicks (GA4 records links to other sites, such as Ko-fi, on its own)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
     <title>Mikkyy Pro – iOS 16/17 theming engine tweak (rootful, rootless, roothide) | mafu's repo</title>
     <meta name="description" content="Mikkyy Pro is a jailbreak theming engine for iOS 16 and 17 (rootful, rootless, roothide). Themes app icons, Settings, Control Center, the status bar, the dock and more. 800 JPY.">
