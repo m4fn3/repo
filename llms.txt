@@ -6,7 +6,7 @@ Add `https://mafu.dev` to your package manager, then install a tweak from the pa
 
 ## Tweaks
 
-- [Mikkyy Pro](https://mafu.dev/tweak/mikkyy-pro/): Interface theming engine (app icons, Settings, Control Center, status bar, dock, icon masks, badges). iOS 16-17; rootful, rootless, roothide. SnowBoard themes work as they are. 800 JPY.
+- [Mikkyy Pro](https://mafu.dev/tweak/mikkyy-pro/): Interface theming engine (app icons, Settings, Control Center, status bar, dock, icon masks, badges). iOS 16-17; rootless, roothide. SnowBoard themes work as they are. 800 JPY.
 - [Myrtle](https://mafu.dev/tweak/myrtle/): App switching, floating windows and system actions from one edge gesture. iOS 15-26; rootless, roothide. 1000 JPY. A [Simplified Chinese page](https://mafu.dev/zh-hans/tweak/myrtle/) is available.
 - [K2geIsland](https://mafu.dev/tweak/k2geisland/): Notifications and customization for Dynamic Island. iOS 16-17; rootless, roothide; needs a native Dynamic Island or a compatible enabler. 750 JPY.
 - [K2gecamen](https://mafu.dev/tweak/k2gecamen/): Background photo, video and audio recording, started from hardware-button gestures or Control Center. iOS 14-26; rootful, rootless, roothide (Serotonin is not supported). 1000 JPY.
