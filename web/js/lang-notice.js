@@ -43,13 +43,10 @@
     x.textContent = '×';
     x.onclick = function () {
         bar.remove();
-        document.body.style.removeProperty('--lang-notice-h');
         try { localStorage.setItem(KEY, '1'); } catch (e) {}
     };
     p.appendChild(a);
     bar.appendChild(p);
     bar.appendChild(x);
     document.body.insertBefore(bar, document.body.firstChild);
-    // the social icons are absolutely positioned at the top: move them below the bar
-    document.body.style.setProperty('--lang-notice-h', bar.offsetHeight + 'px');
 })();

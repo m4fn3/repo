@@ -54,13 +54,15 @@ REPO_SOURCE_URL = BASE_URL.rstrip("/")         # what users type into Sileo/Zebr
 WEBSITE_ID = BASE_URL + "#website"
 GUIDE_DIR = "guide"
 TEMPLATE = ROOT / GUIDE_DIR / "_template" / "index.html"
-TWEAK_DIR = "tweak"
+TWEAK_DIR = "tweak"                                        # /tweak/<slug>/ (no /tweak/ list page: the home is the list)
 REDIRECTS_FILE = ROOT / "tools" / "redirects.json"
 LANGS = ["en", "ja", "zh-Hans", "zh-Hant"]                 # order of the footer language links
 LANG_DIR = {"en": "", "ja": "ja/", "zh-Hans": "zh-hans/", "zh-Hant": "zh-hant/"}
 TWEAK_ORDER = ["mikkyy-pro", "myrtle", "k2geisland", "k2gecamen", "k2ge3air", "k2ge3"]
 LINE_TWEAKS = {"k2ge3air", "k2ge3"}                        # LINE is blocked in mainland China
 NO_LINE_LANGS = {"zh-Hans"}
+DISCONTINUED = {"k2ge3"}                                   # never promoted in "Other tweaks"
+LANG_CODE = {"en": "EN", "ja": "JA", "zh-Hans": "简体", "zh-Hant": "繁體"}
 STATE_FILE = ROOT / "tools" / "site-state.json"
 SKIP_DIRS = {"debs", "tools", "node_modules"}
 
@@ -82,14 +84,18 @@ GA_SNIPPET = """<!-- Google tag (GA4) -->
 
 ARTICLE_TYPES = {"Article", "TechArticle", "BlogPosting", "NewsArticle"}
 LABELS = {  # UI words for generated parts, per page language
-    "en": {"related": "Related guides", "home": "Home", "tweaks": "Tweaks", "guides": "Guides",
-           "language": "Language", "in_lang": "Tweaks in English", "other": "Other tweaks (English pages)"},
-    "ja": {"related": "関連ガイド", "home": "ホーム", "tweaks": "Tweak 一覧", "guides": "ガイド",
-           "language": "言語", "in_lang": "日本語のページがある tweak", "other": "そのほかの tweak（英語のページ）"},
-    "zh-Hans": {"related": "相关指南", "home": "首页", "tweaks": "插件列表", "guides": "指南",
-                "language": "语言", "in_lang": "有简体中文页面的插件", "other": "其他插件（英文页面）"},
-    "zh-Hant": {"related": "相關指南", "home": "首頁", "tweaks": "插件列表", "guides": "指南",
-                "language": "語言", "in_lang": "有繁體中文頁面的插件", "other": "其他插件（英文頁面）"},
+    "en": {"related": "Related guides", "home": "Home", "guides": "Guides",
+           "language": "Language",
+           "more": "Other tweaks", "en_page": "English", "top": "top page"},
+    "ja": {"related": "関連ガイド", "home": "ホーム", "guides": "ガイド",
+           "language": "言語",
+           "more": "ほかの tweak", "en_page": "英語", "top": "トップページ"},
+    "zh-Hans": {"related": "相关指南", "home": "首页", "guides": "指南",
+           "language": "语言",
+                "more": "其他插件", "en_page": "英文", "top": "首页"},
+    "zh-Hant": {"related": "相關指南", "home": "首頁", "guides": "指南",
+           "language": "語言",
+                "more": "其他插件", "en_page": "英文", "top": "首頁"},
 }
 LANG_NAMES = {"en": "English", "ja": "日本語", "zh-Hans": "简体中文", "zh-Hant": "繁體中文"}
 MARKER_RE = re.compile(r"<!-- ([\w:-]+):start -->.*?<!-- \1:end -->", re.S)
@@ -382,7 +388,6 @@ def render_site_nav(pg: Page) -> str:
     lb = labels(lang)
     sep = '<span aria-hidden="true"> · </span>'
     links = [(rel_link(pg.rel, lang_top(lang)), lb["home"]),
-             (rel_link(pg.rel, TWEAK_DIR + "/"), lb["tweaks"]),
              (rel_link(pg.rel, GUIDE_DIR + "/"), lb["guides"])]
     out = ('<nav class="site_nav" aria-label="Site">'
            + sep.join(f'<a href="{h}">{t}</a>' for h, t in links) + "</nav>")
@@ -468,6 +473,103 @@ def replace_block(raw: str, name: str, inner: str) -> str:
     return raw[: m.start()] + m.group(1) + nl + body + nl + indent + m.group(3) + raw[m.end():]
 
 
+GLOBE_SVG = ('<svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" '
+             'stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/>'
+             '<path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5'
+             's1.3-6.8 3.9-9.5z"/></svg>')
+
+
+def lang_targets(pg: Page) -> list[tuple[str, str, bool]]:
+    """(language, repo path, is_translation) for each language. The same page when a translation
+    exists (from hreflang); otherwise that language's top page. Languages with no top are skipped."""
+    alts = pg.alternates
+    out = []
+    for l in LANGS:
+        target = local_for(alts[l]) if l in alts else None
+        if l == lang_of(pg):
+            out.append((l, pg.rel, True))
+        elif target is not None and target.exists():
+            out.append((l, target.relative_to(ROOT).as_posix(), True))
+        elif (ROOT / lang_top(l)).exists():
+            out.append((l, lang_top(l), False))
+    return out
+
+
+def render_site_header(pg: Page) -> str:
+    lang = lang_of(pg)
+    lb = labels(lang)
+    here = pg.rel
+
+    def nav_link(to: str, text: str, cls: str = "", icon: str = "") -> str:
+        cur = ' aria-current="page"' if to == here else ""
+        c = f' class="{cls}"' if cls else ""
+        return f'<a{c} href="{rel_link(here, to)}"{cur}>{icon}{text}</a>'
+
+    fav = f'<img src="{rel_link(here, "web/images/favicon.ico")}" alt="" width="22" height="22">'
+    nav = [nav_link(lang_top(lang), lb["home"], "site_head_home", fav),
+           nav_link(GUIDE_DIR + "/index.html", lb["guides"])]
+    items = []
+    for l, rel, translated in lang_targets(pg):
+        cur = ' aria-current="true"' if l == lang else ""
+        note = "" if translated else f' <small>{labels(l)["top"]}</small>'
+        items.append(f'                <li><a href="{rel_link(here, rel)}" hreflang="{l}" lang="{l}"{cur}>'
+                     f'{LANG_NAMES[l]}{note}</a></li>')
+    return "\n".join([
+        '<header class="site_head">',
+        '    <nav class="site_head_nav" aria-label="Site">',
+        *("        " + x for x in nav),
+        '    </nav>',
+        '    <div class="site_head_right">',
+        '        <details class="lang_menu">',
+        f'            <summary aria-label="{lb["language"]}: {LANG_NAMES[lang]}">{GLOBE_SVG}<span>{LANG_CODE[lang]}</span></summary>',
+        '            <ul>',
+        *items,
+        '            </ul>',
+        '        </details>',
+        '        <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>',
+        '        <a href="https://twitter.com/m4fn3" aria-label="Twitter"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>',
+        '        <a href="https://github.com/m4fn3" aria-label="GitHub"><i style="color: #171515;" class="fa-brands fa-github"></i></a>',
+        '    </div>',
+        '</header>',
+        "<script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');"
+        "if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>",
+    ])
+
+
+def render_other_tweaks(pg: Page, products: list[dict]) -> str:
+    """Small cards for the other tweaks. LINE tweaks are only shown on LINE tweak pages,
+    never in zh-Hans; discontinued tweaks are never shown."""
+    lang = lang_of(pg)
+    lb = labels(lang)
+    me = pg.tweak_slug
+    slugs = []
+    for t in products:
+        sl = t["slug"]
+        if sl == me or sl in slugs or sl in DISCONTINUED:
+            continue
+        if sl in LINE_TWEAKS and (me not in LINE_TWEAKS or lang in NO_LINE_LANGS):
+            continue
+        slugs.append(sl)
+    cards = []
+    for sl in slugs:
+        t = next((x for x in products if x["slug"] == sl and x["lang"] == lang), None) \
+            or next((x for x in products if x["slug"] == sl and x["lang"] == "en"), None)
+        if t is None:
+            continue
+        tag = "" if t["lang"] == lang else f' <small class="other_tweaks_lang">{lb["en_page"]}</small>'
+        hl = "" if t["lang"] == lang else f' hreflang="{t["lang"]}"'
+        cards.append(
+            f'        <li><a href="{rel_link(pg.rel, t["page"].rel)}"{hl}>'
+            f'<img src="{rel_link(pg.rel, t["icon"])}" width="40" height="40" alt="">'
+            f'<span><b>{html.escape(t["name"], quote=False)}</b>{tag}'
+            f'<small>{html.escape(t["desc"], quote=False)}</small></span></a></li>')
+    if not cards:
+        return '<section class="other_tweaks" hidden></section>'
+    return ('<section class="other_tweaks" aria-labelledby="other-tweaks">\n'
+            f'    <h2 class="h2" id="other-tweaks">{lb["more"]}</h2>\n    <ul>\n' + "\n".join(cards)
+            + '\n    </ul>\n</section>')
+
+
 def product_meta(pages: list[Page]) -> list[dict]:
     """Every tweak page: slug, language, name, one-line description, icon (repo path)."""
     out = []
@@ -485,13 +587,18 @@ def product_meta(pages: list[Page]) -> list[dict]:
     return out
 
 
-def tweak_choice(lang: str, products: list[dict]) -> tuple[list[dict], list[dict]]:
-    """(tweaks with a page in `lang`, English pages of the other tweaks) for a language top."""
-    own = [t for t in products if t["lang"] == lang]
-    have = {t["slug"] for t in own}
-    other = [t for t in products if t["lang"] == "en" and t["slug"] not in have
-             and not (lang in NO_LINE_LANGS and t["slug"] in LINE_TWEAKS)]
-    return own, other
+def tweak_choice(lang: str, products: list[dict]) -> list[dict]:
+    """One list for a language top: every tweak in the English home's order, the page in `lang`
+    when it exists, otherwise the English page. LINE tweaks never in zh-Hans."""
+    out = []
+    for slug in dict.fromkeys(t["slug"] for t in products):
+        if lang in NO_LINE_LANGS and slug in LINE_TWEAKS:
+            continue
+        t = next((x for x in products if x["slug"] == slug and x["lang"] == lang), None) \
+            or next((x for x in products if x["slug"] == slug and x["lang"] == "en"), None)
+        if t is not None:
+            out.append(t)
+    return out
 
 
 def render_package_list(pg: Page, items: list[dict]) -> str:
@@ -504,7 +611,7 @@ def render_package_list(pg: Page, items: list[dict]) -> str:
             f'            <div class="package">\n'
             f'                <img src="{rel_link(pg.rel, t["icon"])}" alt="{html.escape(t["name"])} icon">\n'
             f'                <div class="package_info">\n'
-            f'                    <p class="package_name">{html.escape(t["name"], quote=False)}</p>\n'
+            f'                    <p class="package_name">{html.escape(t["name"], quote=False)}{"" if not hl else ' <span class="package_lang">EN</span>'}</p>\n'
             f'                    <p class="package_desc">{html.escape(t["desc"], quote=False)}</p>\n'
             f'                </div>\n'
             f'            </div>\n'
@@ -513,22 +620,11 @@ def render_package_list(pg: Page, items: list[dict]) -> str:
 
 
 def render_tweak_lists(pg: Page, products: list[dict]) -> str:
-    lang = lang_of(pg)
-    lb = labels(lang)
-    if pg.rel == TWEAK_DIR + "/index.html":
-        return render_package_list(pg, [t for t in products if t["lang"] == "en"])
-    own, other = tweak_choice(lang, products)
-    parts = []
-    if own:
-        parts += [f'<h2 class="h2">{lb["in_lang"]}</h2>', render_package_list(pg, own)]
-    if other:
-        parts += [f'<h2 class="h2">{lb["other"]}</h2>', render_package_list(pg, other)]
-    return "\n".join(parts)
+    return render_package_list(pg, tweak_choice(lang_of(pg), products))
 
 
 def render_tweak_itemlist(pg: Page, products: list[dict]) -> str:
-    lang = lang_of(pg)
-    items = [t for t in products if t["lang"] == lang]
+    items = tweak_choice(lang_of(pg), products)
     data = {
         "@context": "https://schema.org",
         "@type": "ItemList",
@@ -558,6 +654,9 @@ def build_outputs(pages: list[Page]) -> tuple[dict[Path, str], dict]:
     for pg in pages:
         raw = pg.raw
         raw = replace_block(raw, "site-nav", render_site_nav(pg))
+        raw = replace_block(raw, "site-header", render_site_header(pg))
+        if pg.is_product:
+            raw = replace_block(raw, "other-tweaks", render_other_tweaks(pg, products))
         raw = replace_block(raw, "tweaks:list", render_tweak_lists(pg, products))
         raw = replace_block(raw, "tweaks:itemlist", render_tweak_itemlist(pg, products))
         if pg.is_product:
@@ -889,7 +988,8 @@ def run_check() -> int:
             r.err("tools/redirects.json", f"{old} -> {new}: no page at the new path")
         elif not published(target):
             r.err("tools/redirects.json", f"{old} -> {new}: the new path is not published")
-        if (ROOT / old.lstrip("/")).exists() and not old.endswith("index.html"):
+        old_file = ROOT / (old.lstrip("/") + ("index.html" if old.endswith("/") else ""))
+        if old_file.exists() and not old.endswith("index.html"):
             r.err("tools/redirects.json", f"{old} still exists as a file; it would be served instead of moving")
         if new in redirects:
             r.err("tools/redirects.json", f"redirect chain: {old} -> {new} -> {redirects[new]}")

@@ -9,5 +9,9 @@
   "/web/K2ge3Air_ja.html": "/ja/tweak/k2ge3air/",
   "/web/K2ge3_ja.html": "/ja/tweak/k2ge3/",
   "/web/K2ge3_term.html": "/ja/tweak/k2ge3/terms/",
-  "/web/Myrtle_zh_hans.html": "/zh-hans/tweak/myrtle/"
+  "/web/Myrtle_zh_hans.html": "/zh-hans/tweak/myrtle/",
+  "/tweak/": "/",
+  "/ja/tweak/": "/ja/",
+  "/zh-hans/tweak/": "/zh-hans/",
+  "/zh-hant/tweak/": "/zh-hant/"
 }

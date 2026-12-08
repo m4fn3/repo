@@ -134,19 +134,29 @@
     <link rel="icon" href="../../../web/images/favicon.ico"/>
 </head>
 <body>
-<div class="social">
-    <div class="contact">
-        <a href="https://discord.gg/RbzSSrw"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
-        <a href="https://twitter.com/m4fn3"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
-        <a href="https://github.com/m4fn3"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+<!-- site-header:start -->
+<header class="site_head">
+    <nav class="site_head_nav" aria-label="Site">
+        <a class="site_head_home" href="../../"><img src="../../../web/images/favicon.ico" alt="" width="22" height="22">ホーム</a>
+        <a href="../../../guide/">ガイド</a>
+    </nav>
+    <div class="site_head_right">
+        <details class="lang_menu">
+            <summary aria-label="言語: 日本語"><svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>JA</span></summary>
+            <ul>
+                <li><a href="../../../tweak/k2ge3air/" hreflang="en" lang="en">English</a></li>
+                <li><a href="./" hreflang="ja" lang="ja" aria-current="true">日本語</a></li>
+                <li><a href="../../../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文 <small>首页</small></a></li>
+                <li><a href="../../../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文 <small>首頁</small></a></li>
+            </ul>
+        </details>
+        <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3" aria-label="Twitter"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3" aria-label="GitHub"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
     </div>
-</div>
-<div class="back">
-    <a href="../../">
-        <img src="../../../web/images/favicon.ico" alt="">
-        <p>Home</p>
-    </a>
-</div>
+</header>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>
+<!-- site-header:end -->
 <div class="detail">
     <div class="detail_title">
         <div class="package">
@@ -295,8 +305,19 @@
 <!-- related-guides:start -->
 <section class="related_guides" hidden></section>
 <!-- related-guides:end -->
+<!-- other-tweaks:start -->
+<section class="other_tweaks" aria-labelledby="other-tweaks">
+    <h2 class="h2" id="other-tweaks">ほかの tweak</h2>
+    <ul>
+        <li><a href="../../../tweak/mikkyy-pro/" hreflang="en"><img src="../../../web/images/Mikkyy.png" width="40" height="40" alt=""><span><b>Mikkyy Pro</b> <small class="other_tweaks_lang">英語</small><small>Modern, lightweight interface theming engine.</small></span></a></li>
+        <li><a href="../../../tweak/myrtle/" hreflang="en"><img src="../../../web/images/Myrtle.png" width="40" height="40" alt=""><span><b>Myrtle</b> <small class="other_tweaks_lang">英語</small><small>Ultimate multitasking from one edge gesture.</small></span></a></li>
+        <li><a href="../../../tweak/k2geisland/" hreflang="en"><img src="../../../web/images/K2geIsland.png" width="40" height="40" alt=""><span><b>K2geIsland</b> <small class="other_tweaks_lang">英語</small><small>Ultimate customization for Dynamic Island.</small></span></a></li>
+        <li><a href="../../../tweak/k2gecamen/" hreflang="en"><img src="../../../web/images/K2gecamen.png" width="40" height="40" alt=""><span><b>K2gecamen</b> <small class="other_tweaks_lang">英語</small><small>Capture moments anytime in the background.</small></span></a></li>
+    </ul>
+</section>
+<!-- other-tweaks:end -->
 <!-- site-nav:start -->
-<nav class="site_nav" aria-label="Site"><a href="../../">ホーム</a><span aria-hidden="true"> · </span><a href="../../../tweak/">Tweak 一覧</a><span aria-hidden="true"> · </span><a href="../../../guide/">ガイド</a></nav>
+<nav class="site_nav" aria-label="Site"><a href="../../">ホーム</a><span aria-hidden="true"> · </span><a href="../../../guide/">ガイド</a></nav>
 <nav class="site_langs" aria-label="言語"><a href="../../../tweak/k2ge3air/" hreflang="en" lang="en">English</a><span aria-hidden="true"> · </span><a href="./" hreflang="ja" lang="ja" aria-current="true">日本語</a><span aria-hidden="true"> · </span><a href="../../../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><span aria-hidden="true"> · </span><a href="../../../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
 <script src="../../../web/js/lang-notice.js" defer></script>
 <!-- site-nav:end -->

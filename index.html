@@ -126,18 +126,35 @@
     </script>
 </head>
 <body>
-<div class="social">
-    <div class="contact">
-        <a href="https://discord.gg/RbzSSrw"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
-        <a href="https://twitter.com/m4fn3"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
-        <a href="https://github.com/m4fn3/"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+<!-- site-header:start -->
+<header class="site_head">
+    <nav class="site_head_nav" aria-label="Site">
+        <a class="site_head_home" href="./" aria-current="page"><img src="web/images/favicon.ico" alt="" width="22" height="22">Home</a>
+        <a href="guide/">Guides</a>
+    </nav>
+    <div class="site_head_right">
+        <details class="lang_menu">
+            <summary aria-label="Language: English"><svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>EN</span></summary>
+            <ul>
+                <li><a href="./" hreflang="en" lang="en" aria-current="true">English</a></li>
+                <li><a href="ja/" hreflang="ja" lang="ja">日本語</a></li>
+                <li><a href="zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+                <li><a href="zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文 <small>首頁</small></a></li>
+            </ul>
+        </details>
+        <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3" aria-label="Twitter"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3" aria-label="GitHub"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
     </div>
-</div>
+</header>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>
+<!-- site-header:end -->
 <div class="home">
     <div class="home_icon">
         <img src="https://avatars.githubusercontent.com/u/43488869" alt="mafu (m4fn3) avatar">
     </div>
     <h1 class="home_desc">mafu's repo</h1>
+    <p class="home_lead">Add this repo to Sileo, Zebra, Cydia or Installer to install the tweaks.</p>
     <ul class="home_managers">
         <li>
             <a href="cydia://url/https://cydia.saurik.com/api/share#?source=https://mafu.dev"><img src="web/images/Cydia.png" alt="Add to Cydia"></a>
@@ -223,7 +240,7 @@
 </div>
 <p style="text-align:center;font-size:14px;margin:0 auto 8px;">Also by mafu: <a href="https://otteric.app/" style="color:#442424;">Otteric</a> – a TOEIC study app</p>
 <!-- site-nav:start -->
-<nav class="site_nav" aria-label="Site"><a href="./">Home</a><span aria-hidden="true"> · </span><a href="tweak/">Tweaks</a><span aria-hidden="true"> · </span><a href="guide/">Guides</a></nav>
+<nav class="site_nav" aria-label="Site"><a href="./">Home</a><span aria-hidden="true"> · </span><a href="guide/">Guides</a></nav>
 <nav class="site_langs" aria-label="Language"><a href="./" hreflang="en" lang="en" aria-current="true">English</a><span aria-hidden="true"> · </span><a href="ja/" hreflang="ja" lang="ja">日本語</a><span aria-hidden="true"> · </span><a href="zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><span aria-hidden="true"> · </span><a href="zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
 <script src="web/js/lang-notice.js" defer></script>
 <!-- site-nav:end -->

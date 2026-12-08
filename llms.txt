@@ -16,7 +16,6 @@ Add `https://mafu.dev` to your package manager, then install a tweak from the pa
 ## Links
 
 - [Repository home](https://mafu.dev/)
-- [All tweaks](https://mafu.dev/tweak/)
 - [Japanese top page (日本語)](https://mafu.dev/ja/)
 - [Simplified Chinese top page (简体中文)](https://mafu.dev/zh-hans/)
 - [Sitemap](https://mafu.dev/sitemap.xml)

@@ -1,58 +1,54 @@
 {
   "index.html": {
-    "hash": "d7d591c1e5d6b7ee",
+    "hash": "ee8d7886c22ef12a",
     "lastmod": "2026-12-09"
   },
   "ja/index.html": {
-    "hash": "8356ac3e7bca32ff",
+    "hash": "5e1e965c8ce347b8",
     "lastmod": "2026-12-09"
   },
   "ja/tweak/k2ge3/index.html": {
-    "hash": "c52e11b221517b35",
+    "hash": "dee9b6e1a729eae9",
     "lastmod": "2026-12-09"
   },
   "ja/tweak/k2ge3/terms/index.html": {
-    "hash": "e916ac23d517d56f",
-    "lastmod": "2026-11-02"
-  },
-  "ja/tweak/k2ge3air/index.html": {
-    "hash": "16f3b8871e312172",
+    "hash": "9b982659670ed2d1",
     "lastmod": "2026-12-09"
   },
-  "tweak/index.html": {
-    "hash": "24e0cb4ed9d8718c",
+  "ja/tweak/k2ge3air/index.html": {
+    "hash": "0ead88ee053e1daa",
     "lastmod": "2026-12-09"
   },
   "tweak/k2ge3/index.html": {
-    "hash": "57996abeb32a3fce",
+    "hash": "3711988f06539236",
     "lastmod": "2026-12-09"
   },
   "tweak/k2ge3air/index.html": {
-    "hash": "324f975026ffbdbe",
+    "hash": "bc4e615abd80b541",
     "lastmod": "2026-12-09"
   },
   "tweak/k2gecamen/index.html": {
-    "hash": "1ea8d2b51e66b172",
+    "hash": "05f8978f75690fb8",
     "lastmod": "2026-12-09"
   },
   "tweak/k2geisland/index.html": {
-    "hash": "a3bdcb698e30d916",
+    "hash": "7be0f390b78491da",
     "lastmod": "2026-12-09"
   },
   "tweak/mikkyy-pro/index.html": {
-    "hash": "7932f5de91f0320f",
-    "lastmod": "2026-11-21"
+    "hash": "7503eb95e384904b",
+    "lastmod": "2026-12-09"
   },
   "tweak/myrtle/index.html": {
-    "hash": "477037c8ed5e266e",
-    "lastmod": "2026-11-20"
+    "hash": "b5bbe2989de95360",
+    "lastmod": "2026-12-09"
   },
   "zh-hans/index.html": {
-    "hash": "673c6918046271f0",
+    "hash": "e5dcdee0c812dcdb",
     "lastmod": "2026-12-09"
   },
   "zh-hans/tweak/myrtle/index.html": {
-    "hash": "ed909b7029418035",
+    "hash": "5ae28085aaf55768",
     "lastmod": "2026-12-09"
   }
 }
