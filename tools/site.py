@@ -671,6 +671,27 @@ def render_version_line(pg: Page, rel: dict | None) -> str:
     return '<p class="package_meta">' + " · ".join(parts) + "</p>"
 
 
+LATEST_RE = re.compile(r'(<span class="latest_release" data-tweak="([a-z0-9-]+)">)(.*?)(</span>)')
+
+
+def fill_latest(raw: str, lang: str, releases: dict) -> str:
+    """<span class="latest_release" data-tweak="slug"> in comparison tables: newest version and its month
+    from tools/releases.json, so "our side" of a table never goes stale after a release."""
+    def one(m):
+        rel = releases.get(m.group(2))
+        if not rel or not rel.get("date"):
+            return m.group(0)
+        d = dt.date.fromisoformat(rel["date"])
+        if lang == "en":
+            text = f'{rel["version"]} ({d.strftime("%b")} {d.year})'
+        elif lang == "ja":
+            text = f'{rel["version"]}（{d.year}年{d.month}月）'
+        else:
+            text = f'{rel["version"]}（{d.year} 年 {d.month} 月）'
+        return m.group(1) + text + m.group(4)
+    return LATEST_RE.sub(one, raw)
+
+
 def render_add_repo(pg: Page) -> str:
     """Add-the-repo row under the Buy area: Sileo / Zebra buttons and the copyable source URL."""
     lb = labels(lang_of(pg))
@@ -733,6 +754,7 @@ def build_outputs(pages: list[Page]) -> tuple[dict[Path, str], dict]:
             raw = replace_block(raw, "version-line", render_version_line(pg, rel))
             raw = replace_block(raw, "add-repo", render_add_repo(pg))
             raw = sync_app_ld(raw, rel)
+        raw = fill_latest(raw, lang_of(pg), releases)
         raw = replace_block(raw, "lang-notice", render_lang_notice(pg))
         raw = replace_block(raw, "site-header", render_site_header(pg))
         if pg.is_product:
@@ -1233,6 +1255,13 @@ def run_check() -> int:
                 dt.date.fromisoformat(rel["date"])
             except ValueError:
                 r.err("tools/releases.json", f"{slug}: date {rel['date']!r} is not YYYY-MM-DD")
+
+    # comparison tables: every latest_release span names a tweak with a dated release
+    for pg in pages:
+        for m in LATEST_RE.finditer(pg.raw):
+            rel = releases.get(m.group(2))
+            if not rel or not rel.get("date"):
+                r.err(pg.rel, f'latest_release "{m.group(2)}" has no dated entry in tools/releases.json')
 
     # generated parts are up to date
     outputs, new_state = build_outputs(pages)
