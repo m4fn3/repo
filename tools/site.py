@@ -668,7 +668,15 @@ def render_version_line(pg: Page, rel: dict | None) -> str:
         text = lb["updated"].format(m=d.strftime("%b"), y=d.year, n=d.month)
         parts.append(f'<time datetime="{rel["date"]}">{text}</time>')
     parts.append(html.escape(rel["compat"], quote=False) if rel.get("compat") else lb["discontinued"])
-    return '<p class="package_meta">' + " · ".join(parts) + "</p>"
+    # centre the line under the visible block: from the icon's left edge to the right edge of the longest
+    # line of the name / tagline (a wrapped tagline is narrower than its box, so CSS alone cannot do it)
+    script = ("<script>(function(){var m=document.currentScript.previousElementSibling,k=m.parentElement;"
+              "function f(){var i=k.querySelector('img');if(!i)return;var L=i.getBoundingClientRect().left,R=0;"
+              "k.querySelectorAll('.package_name,.package_desc').forEach(function(e){var r=document.createRange();"
+              "r.selectNodeContents(e);Array.prototype.forEach.call(r.getClientRects(),function(c){if(c.width)R=Math.max(R,c.right);});});"
+              "if(R<=L)return;m.style.marginLeft=(L-k.getBoundingClientRect().left)+'px';m.style.width=(R-L)+'px';}"
+              "f();addEventListener('resize',f);if(document.fonts)document.fonts.ready.then(f);})();</script>")
+    return '<p class="package_meta">' + " · ".join(parts) + "</p>\n" + script
 
 
 LATEST_RE = re.compile(r'(<span class="latest_release" data-tweak="([a-z0-9-]+)">)(.*?)(</span>)')
@@ -1119,8 +1127,13 @@ def check_translations(pages: list[Page], r: Report):
             if _numbers(a.get("operatingSystem", "")) != _numbers(ea.get("operatingSystem", "")):
                 r.err(w, f"operatingSystem numbers differ from the English page: {a.get('operatingSystem')!r}")
             price = re.search(r'<div class="purchase">\s*<p>(.*?)</p>', pg.raw, re.S)
-            if bool(price) != bool(e_price) or (price and _numbers(price.group(1)) != _numbers(e_price.group(1))):
-                r.err(w, "visible price line differs from the English page (JPY amount and USD hint)")
+            # zh pages show USD only (never 元: "800 日元" reads as 800 RMB), so they match the English USD hint
+            if price and e_price and lang.startswith("zh"):
+                ok = _numbers(price.group(1)) == [n for n in _numbers(e_price.group(1)) if "." in n] and "元" not in price.group(1)
+            else:
+                ok = bool(price) == bool(e_price) and (not price or _numbers(price.group(1)) == _numbers(e_price.group(1)))
+            if not ok:
+                r.err(w, "visible price line differs from the English page (JPY amount and USD hint; zh: USD only)")
             if (f'href="/buy/{slug}"' in pg.raw) != (f'href="/buy/{slug}"' in en.raw):
                 r.err(w, "buy button differs from the English page")
             n_faq = sum(len(f.get("mainEntity", [])) for f in pg.nodes_of("FAQPage"))
