@@ -1127,13 +1127,13 @@ def check_translations(pages: list[Page], r: Report):
             if _numbers(a.get("operatingSystem", "")) != _numbers(ea.get("operatingSystem", "")):
                 r.err(w, f"operatingSystem numbers differ from the English page: {a.get('operatingSystem')!r}")
             price = re.search(r'<div class="purchase">\s*<p>(.*?)</p>', pg.raw, re.S)
-            # zh pages show USD only (never 元: "800 日元" reads as 800 RMB), so they match the English USD hint
-            if price and e_price and lang.startswith("zh"):
-                ok = _numbers(price.group(1)) == [n for n in _numbers(e_price.group(1)) if "." in n] and "元" not in price.group(1)
-            else:
-                ok = bool(price) == bool(e_price) and (not price or _numbers(price.group(1)) == _numbers(e_price.group(1)))
+            # same JPY amount and USD hint as the English page; zh writes the hint as "USD", never 美元
+            # ("≈4.99 美元" gets read as 4.99 RMB)
+            ok = bool(price) == bool(e_price) and (not price or _numbers(price.group(1)) == _numbers(e_price.group(1)))
+            if price and "美元" in price.group(1):
+                ok = False
             if not ok:
-                r.err(w, "visible price line differs from the English page (JPY amount and USD hint; zh: USD only)")
+                r.err(w, "visible price line differs from the English page (JPY amount and USD hint; zh: USD, not 美元)")
             if (f'href="/buy/{slug}"' in pg.raw) != (f'href="/buy/{slug}"' in en.raw):
                 r.err(w, "buy button differs from the English page")
             n_faq = sum(len(f.get("mainEntity", [])) for f in pg.nodes_of("FAQPage"))
