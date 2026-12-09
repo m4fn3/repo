@@ -491,7 +491,7 @@ def lang_targets(pg: Page) -> list[tuple[str, str, bool]]:
     return out
 
 
-def render_site_header(pg: Page) -> str:
+def render_site_header(pg: Page, show_guides: bool = True) -> str:
     lang = lang_of(pg)
     lb = labels(lang)
     here = pg.rel
@@ -502,8 +502,9 @@ def render_site_header(pg: Page) -> str:
         return f'<a{c} href="{rel_link(here, to)}"{cur}>{icon}{text}</a>'
 
     fav = f'<img src="{rel_link(here, "web/images/home-64.png")}" alt="" width="22" height="22">'
-    nav = [nav_link(lang_top(lang), lb["home"], "site_head_home", fav),
-           nav_link(GUIDE_DIR + "/index.html", lb["guides"])]
+    nav = [nav_link(lang_top(lang), lb["home"], "site_head_home", fav)]
+    if show_guides or pg.rel.startswith(GUIDE_DIR + "/"):   # no "Guides" link until a guide is public
+        nav.append(nav_link(GUIDE_DIR + "/index.html", lb["guides"]))
     items = []
     for l, rel, translated in lang_targets(pg):
         cur = ' aria-current="true"' if l == lang else ""
@@ -764,7 +765,7 @@ def build_outputs(pages: list[Page]) -> tuple[dict[Path, str], dict]:
             raw = sync_app_ld(raw, rel)
         raw = fill_latest(raw, lang_of(pg), releases)
         raw = replace_block(raw, "lang-notice", render_lang_notice(pg))
-        raw = replace_block(raw, "site-header", render_site_header(pg))
+        raw = replace_block(raw, "site-header", render_site_header(pg, any(not g["draft"] for g in guides)))
         if pg.is_product:
             raw = replace_block(raw, "other-tweaks", render_other_tweaks(pg, products))
         raw = replace_block(raw, "tweaks:list", render_tweak_lists(pg, products))
