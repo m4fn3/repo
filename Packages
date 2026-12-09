@@ -120,7 +120,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm
 Version: 1.0.0
 Section: Tweaks
@@ -139,7 +139,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64
 Version: 1.0.0
 Section: Tweaks
@@ -158,7 +158,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -177,7 +177,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm
 Version: 1.0.1
 Section: Tweaks
@@ -196,7 +196,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64
 Version: 1.0.1
 Section: Tweaks
@@ -215,7 +215,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Section: Tweaks
@@ -234,7 +234,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm
 Version: 1.0.2
 Section: Tweaks
@@ -253,7 +253,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64
 Version: 1.0.2
 Section: Tweaks
@@ -272,7 +272,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64e
 Version: 1.0.2
 Section: Tweaks
@@ -291,7 +291,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm
 Version: 1.0.3
 Section: Tweaks
@@ -310,7 +310,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64
 Version: 1.0.3
 Section: Tweaks
@@ -329,7 +329,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64e
 Version: 1.0.3
 Section: Tweaks
@@ -348,7 +348,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm
 Version: 1.0.4
 Section: Tweaks
@@ -367,7 +367,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64
 Version: 1.0.4
 Section: Tweaks
@@ -386,7 +386,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64e
 Version: 1.0.4
 Section: Tweaks
@@ -405,7 +405,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm
 Version: 1.0.5
 Section: Tweaks
@@ -424,7 +424,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64
 Version: 1.0.5
 Section: Tweaks
@@ -443,7 +443,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64e
 Version: 1.0.5
 Section: Tweaks
@@ -462,7 +462,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm
 Version: 1.0.6
 Section: Tweaks
@@ -481,7 +481,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64
 Version: 1.0.6
 Section: Tweaks
@@ -500,7 +500,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64e
 Version: 1.0.6
 Section: Tweaks
@@ -519,7 +519,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm
 Version: 1.0.7
 Section: Tweaks
@@ -538,7 +538,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64
 Version: 1.0.7
 Section: Tweaks
@@ -557,7 +557,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
 Architecture: iphoneos-arm64e
 Version: 1.0.7
 Section: Tweaks
@@ -576,7 +576,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
 Architecture: iphoneos-arm
 Version: 1.1.1
 Section: Tweaks
@@ -595,7 +595,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
 Architecture: iphoneos-arm64
 Version: 1.1.1
 Section: Tweaks
@@ -614,7 +614,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
 Architecture: iphoneos-arm64e
 Version: 1.1.1
 Section: Tweaks
@@ -633,7 +633,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
 Architecture: iphoneos-arm
 Version: 1.1.2
 Section: Tweaks
@@ -652,7 +652,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
 Architecture: iphoneos-arm64
 Version: 1.1.2
 Section: Tweaks
@@ -671,7 +671,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
 Architecture: iphoneos-arm64e
 Version: 1.1.2
 Section: Tweaks
@@ -690,7 +690,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
 Architecture: iphoneos-arm
 Version: 1.1.3
 Section: Tweaks
@@ -709,7 +709,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
 Architecture: iphoneos-arm64
 Version: 1.1.3
 Section: Tweaks
@@ -728,7 +728,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
 Architecture: iphoneos-arm64e
 Version: 1.1.3
 Section: Tweaks
@@ -747,7 +747,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
 Architecture: iphoneos-arm64
 Version: 1.1.0
 Section: Tweaks
@@ -766,7 +766,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
 Architecture: iphoneos-arm64e
 Version: 1.1.0
 Section: Tweaks
@@ -785,7 +785,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
 Architecture: iphoneos-arm64
 Version: 1.1.1
 Section: Tweaks
@@ -804,7 +804,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
 Architecture: iphoneos-arm64e
 Version: 1.1.1
 Section: Tweaks
@@ -823,7 +823,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
 Architecture: iphoneos-arm64
 Version: 1.1.2
 Section: Tweaks
@@ -842,7 +842,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
 Architecture: iphoneos-arm64e
 Version: 1.1.2
 Section: Tweaks
@@ -861,7 +861,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
 Architecture: iphoneos-arm64
 Version: 1.2.0
 Section: Tweaks
@@ -880,7 +880,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
 Architecture: iphoneos-arm64e
 Version: 1.2.0
 Section: Tweaks
@@ -1298,7 +1298,7 @@ Name: miPiP
 Author: mafu
 
 Package: com.m4fn3.myrtle
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/Myrtle.json
+SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json
 Architecture: iphoneos-arm64
 Version: 1.5.1
 Section: Tweaks
@@ -1317,7 +1317,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/Myrtle.png
 
 Package: com.m4fn3.myrtle
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/Myrtle.json
+SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json
 Architecture: iphoneos-arm64e
 Version: 1.5.1
 Section: Tweaks
@@ -1336,7 +1336,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/Myrtle.png
 
 Package: com.m4fn3.myrtle
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/Myrtle.json
+SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json
 Architecture: iphoneos-arm64
 Version: 1.5.2
 Section: Tweaks
@@ -1355,7 +1355,7 @@ Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/Myrtle.png
 
 Package: com.m4fn3.myrtle
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/Myrtle.json
+SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json
 Architecture: iphoneos-arm64e
 Version: 1.5.2
 Section: Tweaks
