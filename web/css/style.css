@@ -608,14 +608,15 @@ h1.home_desc {
 }
 
 /* inside the page body (end of the Usage section): left-aligned like the text */
+/* inside the Usage steps, right under "2. Add this repository": the step text is the label */
 .detail_content .add_repo {
     justify-content: flex-start;
     max-width: none;
-    margin: 4px 0 28px 0;
+    margin: -4px 0 0 1em;
 }
 
 .detail_content .add_repo_label {
-    text-align: left;
+    display: none;
 }
 
 .add_repo_label {
