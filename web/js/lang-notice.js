@@ -4,6 +4,8 @@
 (function () {
     var KEY = 'mafu-lang-notice-closed';
     try { if (localStorage.getItem(KEY)) return; } catch (e) {}
+    // not for people moving around inside the site (including someone who just switched language), as on Otteric's LP
+    try { if (document.referrer && new URL(document.referrer).host === location.host) return; } catch (e) {}
     var page = (document.documentElement.lang || 'en');
     var alts = {};
     document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(function (l) {
@@ -48,5 +50,8 @@
     p.appendChild(a);
     bar.appendChild(p);
     bar.appendChild(x);
-    document.body.insertBefore(bar, document.body.firstChild);
+    // under the site header, like Otteric's LP (falls back to the top of the page)
+    var head = document.querySelector('header.site_head');
+    if (head && head.parentNode) head.parentNode.insertBefore(bar, head.nextSibling);
+    else document.body.insertBefore(bar, document.body.firstChild);
 })();

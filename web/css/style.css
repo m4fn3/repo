@@ -358,10 +358,13 @@ h1.home_desc {
     align-items: center;
     justify-content: center;
     gap: 10px;
-    background: #D9CBB8;
+    margin: 6px -8px 0 -8px;     /* edge to edge under the header (body keeps its 8px margin) */
+    background: #EDE3D4;
+    border-top: 1px solid #D9CBB8;
+    border-bottom: 1px solid #D9CBB8;
     color: #442424;
     font-size: 14px;
-    padding: 6px 12px;
+    padding: 7px 12px;
     text-align: center;
 }
 
