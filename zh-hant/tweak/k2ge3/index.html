@@ -158,15 +158,6 @@
                 <p>已停止販售</p>
             </div>
         </div>
-        <!-- add-repo:start -->
-        <div class="add_repo" role="group" aria-label="新增軟體源">
-            <span class="add_repo_label">新增軟體源</span>
-            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
-            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
-            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="已複製">複製</button></span>
-        </div>
-        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
-        <!-- add-repo:end -->
     </div>
     <div class="detail_content">
         <div class="detail_text">
@@ -198,6 +189,15 @@
                 * 若要在其他帳號使用 K2ge3，請另外購買授權。<br>
                 * 完整的注意事項請見<a href="../../../ja/tweak/k2ge3/terms/" target="_blank">這裡</a>（日文）
             </p>
+            <!-- add-repo:start -->
+            <div class="add_repo" role="group" aria-label="新增軟體源">
+                <span class="add_repo_label">新增軟體源</span>
+                <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+                <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+                <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="已複製">複製</button></span>
+            </div>
+            <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+            <!-- add-repo:end -->
 
             <h2 class="h1">功能</h2>
             <h3 class="h2">顯示已讀成員</h3>

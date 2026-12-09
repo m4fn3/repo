@@ -188,15 +188,6 @@
                 <a href="/buy/k2gecamen" rel="nofollow">购买</a>
             </div>
         </div>
-        <!-- add-repo:start -->
-        <div class="add_repo" role="group" aria-label="添加软件源">
-            <span class="add_repo_label">添加软件源</span>
-            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
-            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
-            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="已复制">复制</button></span>
-        </div>
-        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
-        <!-- add-repo:end -->
     </div>
     <div class="detail_content">
         <div class="detail_text">
@@ -235,6 +226,15 @@
                 * 如激活遇到问题，请通过 Twitter 联系 @m4fn3，或发送邮件至 m4fn3q@gmail.com。<br>
                 * 一份许可证最多可用于您本人拥有的 2 台设备。许可证不可转让、不可共享。
             </p>
+            <!-- add-repo:start -->
+            <div class="add_repo" role="group" aria-label="添加软件源">
+                <span class="add_repo_label">添加软件源</span>
+                <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+                <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+                <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="已复制">复制</button></span>
+            </div>
+            <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+            <!-- add-repo:end -->
 
             <h2 class="h1">功能</h2>
             <h3 class="h2">后台录像</h3>

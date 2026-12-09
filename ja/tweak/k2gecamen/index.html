@@ -188,15 +188,6 @@
                 <a href="/buy/k2gecamen" rel="nofollow">購入</a>
             </div>
         </div>
-        <!-- add-repo:start -->
-        <div class="add_repo" role="group" aria-label="リポジトリを追加">
-            <span class="add_repo_label">リポジトリを追加</span>
-            <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
-            <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
-            <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="コピーしました">コピー</button></span>
-        </div>
-        <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
-        <!-- add-repo:end -->
     </div>
     <div class="detail_content">
         <div class="detail_text">
@@ -235,6 +226,15 @@
                 * 有効化でお困りの場合は、Twitter の @m4fn3 またはメール（m4fn3q@gmail.com）までご連絡ください。<br>
                 * 1 つのライセンスで、ご自身が所有する端末 2 台まで使えます。ライセンスの譲渡・共有はできません。
             </p>
+            <!-- add-repo:start -->
+            <div class="add_repo" role="group" aria-label="リポジトリを追加">
+                <span class="add_repo_label">リポジトリを追加</span>
+                <a class="add_repo_btn" href="sileo://source/https://mafu.dev"><img src="../../../web/images/Sileo.webp" alt="" width="20" height="20">Sileo</a>
+                <a class="add_repo_btn" href="zbra://sources/add/https://mafu.dev"><img src="../../../web/images/Zebra.webp" alt="" width="20" height="20">Zebra</a>
+                <span class="add_repo_src"><code>https://mafu.dev</code><button type="button" class="add_repo_copy" data-url="https://mafu.dev" data-done="コピーしました">コピー</button></span>
+            </div>
+            <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.add_repo_copy');if(!b||!navigator.clipboard)return;navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t;},1500);});});</script>
+            <!-- add-repo:end -->
 
             <h2 class="h1">機能</h2>
             <h3 class="h2">バックグラウンドで動画を録画</h3>

@@ -352,13 +352,6 @@ h1.home_desc {
 }
 
 /* One-line intro under the title on the language tops and the tweak list */
-.home_lead {
-    max-width: 560px;
-    margin: 4px auto 0 auto;
-    padding: 0 20px;
-    font-size: 15px;
-}
-
 /* "This page is also available in ..." (web/js/lang-notice.js) */
 .lang_notice {
     display: flex;
@@ -612,6 +605,17 @@ h1.home_desc {
     margin: 12px auto 0 auto;
     font-size: 13px;
     color: #442424;
+}
+
+/* inside the page body (end of the Usage section): left-aligned like the text */
+.detail_content .add_repo {
+    justify-content: flex-start;
+    max-width: none;
+    margin: 4px 0 28px 0;
+}
+
+.detail_content .add_repo_label {
+    text-align: left;
 }
 
 .add_repo_label {
