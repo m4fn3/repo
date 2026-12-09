@@ -18,23 +18,23 @@
           "itemSize": "{160, 315}",
           "screenshots": [
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/K2geIsland_preview1.jpg",
+              "url": "https://mafu.dev/web/depictions/images/K2geIsland_preview1.jpg",
               "accessibilityText": "K2geIsland's main settings for color, size, content, notifications, and app controls"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/K2geIsland_preview7.jpg",
+              "url": "https://mafu.dev/web/depictions/images/K2geIsland_preview7.jpg",
               "accessibilityText": "A notification in Dynamic Island with gesture and appearance settings"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/K2geIsland_preview2.jpg",
+              "url": "https://mafu.dev/web/depictions/images/K2geIsland_preview2.jpg",
               "accessibilityText": "Dynamic Island color and opacity settings"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/K2geIsland_preview3.jpg",
+              "url": "https://mafu.dev/web/depictions/images/K2geIsland_preview3.jpg",
               "accessibilityText": "Dynamic Island position and size settings"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/K2geIsland_preview4.jpg",
+              "url": "https://mafu.dev/web/depictions/images/K2geIsland_preview4.jpg",
               "accessibilityText": "Dynamic Island activity content appearance settings"
             }
           ]
@@ -47,7 +47,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Display notifications with app or contact imagery, message content, and supported attachments\n- Configure tap, long-press, and swipe actions\n- Choose static, dynamic, random, or per-activity colors\n- Adjust opacity, position, size, outline, glow, spacing, and content appearance\n- Allow or block individual apps and activity types\n\nFor full details and purchase information, please visit the [official website](https://m4fn3.github.io/repo/web/K2geIsland.html).",
+          "markdown": "- Display notifications with app or contact imagery, message content, and supported attachments\n- Configure tap, long-press, and swipe actions\n- Choose static, dynamic, random, or per-activity colors\n- Adjust opacity, position, size, outline, glow, spacing, and content appearance\n- Allow or block individual apps and activity types\n\nFor full details and purchase information, please visit the [official website](https://mafu.dev/tweak/k2geisland/).",
           "useSpacing": true
         },
         {
@@ -66,7 +66,7 @@
         {
           "class": "DepictionTableButtonView",
           "title": "🌐 Full details on the website",
-          "action": "https://m4fn3.github.io/repo/web/K2geIsland.html",
+          "action": "https://mafu.dev/tweak/k2geisland/",
           "openExternal": true
         },
         {
@@ -92,7 +92,7 @@
         {
           "class": "DepictionTableButtonView",
           "title": "🌐 Full changelog on the website",
-          "action": "https://m4fn3.github.io/repo/web/K2geIsland.html",
+          "action": "https://mafu.dev/tweak/k2geisland/",
           "openExternal": true
         }
       ]

@@ -18,23 +18,23 @@
           "itemSize": "{160, 315}",
           "screenshots": [
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/Myrtle_preview3.jpg",
+              "url": "https://mafu.dev/web/depictions/images/Myrtle_preview3.jpg",
               "accessibilityText": "A floating app window beside the alphabetical app launcher and keyboard"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/Myrtle_preview1.jpg",
+              "url": "https://mafu.dev/web/depictions/images/Myrtle_preview1.jpg",
               "accessibilityText": "Myrtle's semicircular edge selector with apps and system actions"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/Myrtle_preview4.jpg",
+              "url": "https://mafu.dev/web/depictions/images/Myrtle_preview4.jpg",
               "accessibilityText": "A pinned video window above the alphabetical app launcher"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/Myrtle_preview2.jpg",
+              "url": "https://mafu.dev/web/depictions/images/Myrtle_preview2.jpg",
               "accessibilityText": "A windowed social app opened over another app"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/Myrtle_preview5.jpg",
+              "url": "https://mafu.dev/web/depictions/images/Myrtle_preview5.jpg",
               "accessibilityText": "Floating windows and keyboard support in landscape orientation"
             }
           ]
@@ -47,7 +47,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Lightweight One-window mode, plus optional Multi-window mode\n- Favorite apps, recent apps, alphabetical launcher, Shortcuts, URLs, and system actions\n- Snap, pin, resize, rotate, and switch apps inside a floating window\n- Keyboard support and a compact 16:9 layout\n- Open notifications, universal links, shared files, and AirDrop destinations in a window\n\nFor full details and purchase information, please visit the [official website](https://m4fn3.github.io/repo/web/Myrtle.html).",
+          "markdown": "- Lightweight One-window mode, plus optional Multi-window mode\n- Favorite apps, recent apps, alphabetical launcher, Shortcuts, URLs, and system actions\n- Snap, pin, resize, rotate, and switch apps inside a floating window\n- Keyboard support and a compact 16:9 layout\n- Open notifications, universal links, shared files, and AirDrop destinations in a window\n\nFor full details and purchase information, please visit the [official website](https://mafu.dev/tweak/myrtle/).",
           "useSpacing": true
         },
         {
@@ -66,7 +66,7 @@
         {
           "class": "DepictionTableButtonView",
           "title": "🌐 Full details on the website",
-          "action": "https://m4fn3.github.io/repo/web/Myrtle.html",
+          "action": "https://mafu.dev/tweak/myrtle/",
           "openExternal": true
         },
         {
@@ -107,7 +107,7 @@
         {
           "class": "DepictionTableButtonView",
           "title": "🌐 Full changelog on the website",
-          "action": "https://m4fn3.github.io/repo/web/Myrtle.html",
+          "action": "https://mafu.dev/tweak/myrtle/",
           "openExternal": true
         }
       ]

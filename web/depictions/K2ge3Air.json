@@ -18,23 +18,23 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/K2ge3Air_preview0.jpg",
+              "url": "https://mafu.dev/web/depictions/images/K2ge3Air_preview0.jpg",
               "accessibilityText": "A LINE conversation showing unsent message retention and the Read Users action"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/K2ge3Air_preview1.jpg",
+              "url": "https://mafu.dev/web/depictions/images/K2ge3Air_preview1.jpg",
               "accessibilityText": "K2ge3Air's main settings"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/K2ge3Air_preview2.jpg",
+              "url": "https://mafu.dev/web/depictions/images/K2ge3Air_preview2.jpg",
               "accessibilityText": "Read receipt and read-user settings"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/K2ge3Air_preview4.jpg",
+              "url": "https://mafu.dev/web/depictions/images/K2ge3Air_preview4.jpg",
               "accessibilityText": "LINE theme management settings"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/K2ge3Air_preview5.jpg",
+              "url": "https://mafu.dev/web/depictions/images/K2ge3Air_preview5.jpg",
               "accessibilityText": "Local display-name settings for friends, groups, and open chats"
             }
           ]
@@ -47,7 +47,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- iPad Login\n- Display Read Users\n- Hide Read Status\n- Disable unsend\n- Manage Themes\n- Remove Ads\n- Change Display Names\n- Manage Tabs\n- Add Confirmation Prompts\n\nFor full details and purchase information, please visit the [official website](https://m4fn3.github.io/repo/web/K2ge3Air.html).",
+          "markdown": "- iPad Login\n- Display Read Users\n- Hide Read Status\n- Disable unsend\n- Manage Themes\n- Remove Ads\n- Change Display Names\n- Manage Tabs\n- Add Confirmation Prompts\n\nFor full details and purchase information, please visit the [official website](https://mafu.dev/tweak/k2ge3air/).",
           "useSpacing": true
         },
         {
@@ -71,7 +71,7 @@
         {
           "class": "DepictionTableButtonView",
           "title": "🌐 Full details on the website",
-          "action": "https://m4fn3.github.io/repo/web/K2ge3Air.html",
+          "action": "https://mafu.dev/tweak/k2ge3air/",
           "openExternal": true
         },
         {
@@ -97,7 +97,7 @@
         {
           "class": "DepictionTableButtonView",
           "title": "🌐 Full changelog on the website",
-          "action": "https://m4fn3.github.io/repo/web/K2ge3Air.html",
+          "action": "https://mafu.dev/tweak/k2ge3air/",
           "openExternal": true
         }
       ]

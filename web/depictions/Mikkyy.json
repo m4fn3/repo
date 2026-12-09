@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Want more than icons?\n**Mikkyy Pro** themes the rest of the interface as well — Settings rows, Control Center, the status bar, and artwork inside apps — and adds icon masks, custom corner radius, and icon size.\n\nCurrently for iOS 16 and 17. [See what Pro adds](https://m4fn3.github.io/repo/web/MikkyyPro.html)",
+          "markdown": "### Want more than icons?\n**Mikkyy Pro** themes the rest of the interface as well — Settings rows, Control Center, the status bar, and artwork inside apps — and adds icon masks, custom corner radius, and icon size.\n\nCurrently for iOS 16 and 17. [See what Pro adds](https://mafu.dev/tweak/mikkyy-pro/)",
           "useSpacing": true
         },
         {
@@ -23,11 +23,11 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/Mikkyy_preview1.jpg",
+              "url": "https://mafu.dev/web/depictions/images/Mikkyy_preview1.jpg",
               "accessibilityText": "A themed Home Screen with custom icons, widgets, live Calendar and Clock icons, and Dock icons"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/Mikkyy_preview2.jpg",
+              "url": "https://mafu.dev/web/depictions/images/Mikkyy_preview2.jpg",
               "accessibilityText": "Themed app icons displayed in the Share Sheet, with themed Settings icons behind it"
             }
           ]
@@ -40,7 +40,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Themes app icons on the Home Screen, Dock, App Switcher, Share Sheet, Settings, and folder previews\n- Preserves themed live Calendar dates and Clock faces and hands\n- Uses existing WinterBoard and SnowBoard `.theme` packages with no conversion\n- Includes a master switch, installed-theme picker, and quick access to the theme folder\n- Available for free\n\nPlease [follow me on Twitter](https://twitter.com/m4fn3) for updates. If you like Mikkyy, please [consider donating on Ko-fi](https://ko-fi.com/m4fn3).\n\n### Other tweaks\n**[Myrtle](https://m4fn3.github.io/repo/web/Myrtle.html)**  \nUltimate multitasking from one edge gesture\n\n**[K2gecamen](https://m4fn3.github.io/repo/web/K2gecamen.html)**  \nCapture moments anytime in the background\n\n**[K2geIsland](https://m4fn3.github.io/repo/web/K2geIsland.html)**  \nUltimate customization for Dynamic Island",
+          "markdown": "- Themes app icons on the Home Screen, Dock, App Switcher, Share Sheet, Settings, and folder previews\n- Preserves themed live Calendar dates and Clock faces and hands\n- Uses existing WinterBoard and SnowBoard `.theme` packages with no conversion\n- Includes a master switch, installed-theme picker, and quick access to the theme folder\n- Available for free\n\nPlease [follow me on Twitter](https://twitter.com/m4fn3) for updates. If you like Mikkyy, please [consider donating on Ko-fi](https://ko-fi.com/m4fn3).\n\n### Other tweaks\n**[Myrtle](https://mafu.dev/tweak/myrtle/)**  \nUltimate multitasking from one edge gesture\n\n**[K2gecamen](https://mafu.dev/tweak/k2gecamen/)**  \nCapture moments anytime in the background\n\n**[K2geIsland](https://mafu.dev/tweak/k2geisland/)**  \nUltimate customization for Dynamic Island",
           "useSpacing": true
         },
         {

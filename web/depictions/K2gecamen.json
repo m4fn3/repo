@@ -18,11 +18,11 @@
           "itemSize": "{160, 347}",
           "screenshots": [
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/K2gecamen_preview1.jpg",
+              "url": "https://mafu.dev/web/depictions/images/K2gecamen_preview1.jpg",
               "accessibilityText": "Camera, quality, frame rate, and capture trigger settings"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/K2gecamen_preview2.jpg",
+              "url": "https://mafu.dev/web/depictions/images/K2gecamen_preview2.jpg",
               "accessibilityText": "Background recording, save location, audio, and haptic settings"
             }
           ]
@@ -35,7 +35,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Capture from the front, rear, 0.5x Ultra Wide, or 1x camera\n- Configure video quality, frame rate, save location, and filename format\n- Trigger each action from Control Center or configurable volume and power-button gestures\n- Keep music or a call playing while recording\n- Optional haptic confirmation and lock-screen safeguards\n\n*Use background capture only where permitted and obtain any required consent.*\n\nFor full details and purchase information, please visit the [official website](https://m4fn3.github.io/repo/web/K2gecamen.html).",
+          "markdown": "- Capture from the front, rear, 0.5x Ultra Wide, or 1x camera\n- Configure video quality, frame rate, save location, and filename format\n- Trigger each action from Control Center or configurable volume and power-button gestures\n- Keep music or a call playing while recording\n- Optional haptic confirmation and lock-screen safeguards\n\n*Use background capture only where permitted and obtain any required consent.*\n\nFor full details and purchase information, please visit the [official website](https://mafu.dev/tweak/k2gecamen/).",
           "useSpacing": true
         },
         {
@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableButtonView",
           "title": "🌐 Full details on the website",
-          "action": "https://m4fn3.github.io/repo/web/K2gecamen.html",
+          "action": "https://mafu.dev/tweak/k2gecamen/",
           "openExternal": true
         },
         {
@@ -80,7 +80,7 @@
         {
           "class": "DepictionTableButtonView",
           "title": "🌐 Full changelog on the website",
-          "action": "https://m4fn3.github.io/repo/web/K2gecamen.html",
+          "action": "https://mafu.dev/tweak/k2gecamen/",
           "openExternal": true
         }
       ]

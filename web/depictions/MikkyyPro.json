@@ -18,27 +18,27 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/MikkyyPro_preview1.jpg",
+              "url": "https://mafu.dev/web/depictions/images/MikkyyPro_preview1.jpg",
               "accessibilityText": "The Mikkyy Pro preference pane: master switch, theme picker, icon mask, icon effects, and UI theming"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/MikkyyPro_preview2.jpg",
+              "url": "https://mafu.dev/web/depictions/images/MikkyyPro_preview2.jpg",
               "accessibilityText": "The Mikkyy Pro preference pane: corner radius, icon size, and the Home Screen options"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/MikkyyPro_preview3.jpg",
+              "url": "https://mafu.dev/web/depictions/images/MikkyyPro_preview3.jpg",
               "accessibilityText": "A themed Home Screen with custom app icons, a themed dock, a live Clock, and themed status bar artwork"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/MikkyyPro_preview4.jpg",
+              "url": "https://mafu.dev/web/depictions/images/MikkyyPro_preview4.jpg",
               "accessibilityText": "Themed artwork inside Safari, down to the menu icons"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/MikkyyPro_preview5.jpg",
+              "url": "https://mafu.dev/web/depictions/images/MikkyyPro_preview5.jpg",
               "accessibilityText": "A themed share sheet, with the action icons taking the theme's artwork"
             },
             {
-              "url": "https://m4fn3.github.io/repo/web/depictions/images/MikkyyPro_preview6.jpg",
+              "url": "https://mafu.dev/web/depictions/images/MikkyyPro_preview6.jpg",
               "accessibilityText": "Themed Control Center modules and tiles"
             }
           ]
@@ -51,7 +51,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Everything in the free Mikkyy: themed app icons on every surface, plus live Calendar and Clock icons\n- Settings rows, tab bars, and the system symbols used throughout iOS\n- Control Center modules and tiles, share sheet icons, switch and slider knobs, the phone keypad, and weather artwork\n- Status bar battery, signal, and Wi-Fi artwork, still turning red when low and yellow in Low Power Mode\n- In-app artwork for themes that dress the inside of an app (optional)\n- Icon masks, corner radius, icon size, hide icon labels, hide touch overlays, prefer 3x artwork\n- Themed icon badges, and icon effects — overlay, underlay, and shadow — on every Home Screen icon\n- Dock themes — a themed dock background or mask, plus SnowBoard dock options such as icon reflections\n- Built to stay fast, even with themes that carry thousands of images\n\nInstalling Mikkyy Pro replaces the free package and keeps your settings.\n\nExisting SnowBoard themes can be used as they are.\n\nFor full details and purchase information, please visit the [official website](https://m4fn3.github.io/repo/web/MikkyyPro.html).\n\n### Other tweaks\n**[Myrtle](https://m4fn3.github.io/repo/web/Myrtle.html)**  \nUltimate multitasking from one edge gesture\n\n**[K2gecamen](https://m4fn3.github.io/repo/web/K2gecamen.html)**  \nCapture moments anytime in the background\n\n**[K2geIsland](https://m4fn3.github.io/repo/web/K2geIsland.html)**  \nUltimate customization for Dynamic Island",
+          "markdown": "- Everything in the free Mikkyy: themed app icons on every surface, plus live Calendar and Clock icons\n- Settings rows, tab bars, and the system symbols used throughout iOS\n- Control Center modules and tiles, share sheet icons, switch and slider knobs, the phone keypad, and weather artwork\n- Status bar battery, signal, and Wi-Fi artwork, still turning red when low and yellow in Low Power Mode\n- In-app artwork for themes that dress the inside of an app (optional)\n- Icon masks, corner radius, icon size, hide icon labels, hide touch overlays, prefer 3x artwork\n- Themed icon badges, and icon effects — overlay, underlay, and shadow — on every Home Screen icon\n- Dock themes — a themed dock background or mask, plus SnowBoard dock options such as icon reflections\n- Built to stay fast, even with themes that carry thousands of images\n\nInstalling Mikkyy Pro replaces the free package and keeps your settings.\n\nExisting SnowBoard themes can be used as they are.\n\nFor full details and purchase information, please visit the [official website](https://mafu.dev/tweak/mikkyy-pro/).\n\n### Other tweaks\n**[Myrtle](https://mafu.dev/tweak/myrtle/)**  \nUltimate multitasking from one edge gesture\n\n**[K2gecamen](https://mafu.dev/tweak/k2gecamen/)**  \nCapture moments anytime in the background\n\n**[K2geIsland](https://mafu.dev/tweak/k2geisland/)**  \nUltimate customization for Dynamic Island",
           "useSpacing": true
         },
         {
@@ -75,7 +75,7 @@
         {
           "class": "DepictionTableButtonView",
           "title": "🌐 Full details on the website",
-          "action": "https://m4fn3.github.io/repo/web/MikkyyPro.html",
+          "action": "https://mafu.dev/tweak/mikkyy-pro/",
           "openExternal": true
         },
         {
