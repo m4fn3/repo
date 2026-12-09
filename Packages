@@ -860,6 +860,44 @@ Name: K2geIsland
 Author: mafu
 Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
+Package: com.m4fn3.k2geisland
+SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2geIsland.json
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18044
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.k2geisland_1.2.0_iphoneos-arm64.deb
+Size: 3543616
+MD5sum: 8b9417b72f483064c2923bb047bc9a08
+SHA1: 025cb54d21645051fb3151ad705f642be1730d37
+SHA256: 55d39919ac84d54bbd2e57a338b419ddf93c09d8788550846515ca788d89bfe7
+SHA512: 280cf7a08b8865b5fec366137101ad9e0f227f174d9d1b25fda55959be45f98799c3c6924c33d440a41023bfce580a1f03338cac5c55b7214a6bf6505ab944c1
+Description: Ultimate customization for your Dynamic Island!
+Name: K2geIsland
+Author: mafu
+Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
+
+Package: com.m4fn3.k2geisland
+SileoDepiction: https://m4fn3.github.io/repo/web/depictions/K2geIsland.json
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18012
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.k2geisland_1.2.0_iphoneos-arm64e.deb
+Size: 3549740
+MD5sum: 3272d420091a6efc821541cc0b061bfa
+SHA1: 08a3d39588bd7437cfc42da5e833365ff12f1b0f
+SHA256: bc9f088167b69d91d9b06a45169fe7a10ac87c897816cc8c6ae20444cb9c8bf7
+SHA512: 6f4778820ca953609896497e3396a602b1442021b328166baac662f2090e2c269e8876fddc3d030dd16f541ae5b90be8923e267dd458299e1743e96164ba9b23
+Description: Ultimate customization for your Dynamic Island!
+Name: K2geIsland
+Author: mafu
+Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
+
 Package: com.m4fn3.k2genmity
 Architecture: iphoneos-arm
 Version: 2.0.0
