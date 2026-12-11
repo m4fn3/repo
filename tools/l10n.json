@@ -1,0 +1,42 @@
+{
+  "_note": "Packages-side name and description per device language (pack.sh -> tools/l10n_packages.py; the mafu.dev Worker serves l10n/<lang>/Packages* by Accept-Language). The .deb control is not changed. Line 2 (keywords) is the same in every language and is not shown in Sileo's list.",
+  "languages": ["zh-Hans", "zh-Hant"],
+  "packages": {
+    "com.m4fn3.k2geisland": {
+      "name": "K2geIsland – Dynamic Island",
+      "line1": {
+        "en": "Customize the Dynamic Island, and turn it on for notched iPhones.",
+        "zh-Hans": "自定义灵动岛：通知、颜色、大小和手势，刘海屏 iPhone 也能开启灵动岛。",
+        "zh-Hant": "自訂動態島：通知、顏色、大小與手勢，瀏海 iPhone 也能開啟動態島。"
+      },
+      "keywords": "#DynamicIsland #notch #灵动岛 #刘海屏改灵动岛 #越狱灵动岛插件 #動態島 #靈動島 #ダイナミックアイランド"
+    },
+    "com.m4fn3.myrtle": {
+      "name": "Myrtle – Multitasking",
+      "line1": {
+        "en": "Multitasking from one edge swipe: floating windows and quick app switching.",
+        "zh-Hans": "从屏幕边缘一划：小窗、分屏、快速切换应用。",
+        "zh-Hant": "從螢幕邊緣一滑：小視窗、分割畫面、快速切換 App。"
+      },
+      "keywords": "#Multitasking #FloatingWindow #SplitScreen #StageManager #分屏 #小窗 #悬浮窗 #越狱分屏插件 #苹果小窗 #分割畫面 #多工 #マルチタスク"
+    },
+    "com.m4fn3.k2gecamen": {
+      "name": "K2gecamen – Background Camera",
+      "line1": {
+        "en": "Take photos and record video or audio in the background, from Control Center or the hardware buttons.",
+        "zh-Hans": "后台拍照、录像、录音，可从控制中心或音量键、电源键启动。",
+        "zh-Hant": "背景拍照、錄影、錄音，可從控制中心或音量鍵、電源鍵啟動。"
+      },
+      "keywords": "#BackgroundCamera #BackgroundRecording #隐私相机 #后台录像 #后台拍照 #后台录音 #隱私相機 #背景錄影 #バックグラウンド撮影"
+    },
+    "com.m4fn3.mikkyy.pro": {
+      "name": "Mikkyy Pro – Theme Engine",
+      "line1": {
+        "en": "Theme engine: themed icons everywhere, plus system UI, status bar and icon masks.",
+        "zh-Hans": "主题美化引擎：全局图标主题，还能美化系统界面、状态栏和图标遮罩。",
+        "zh-Hant": "主題美化引擎：全域圖示主題，還能美化系統介面、狀態列與圖示遮罩。"
+      },
+      "keywords": "#ThemeEngine #IconTheme #主题 #主题美化 #越狱美化 #换图标 #图标包 #主題 #圖示 #テーマ"
+    }
+  }
+}

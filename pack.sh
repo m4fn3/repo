@@ -51,5 +51,11 @@ function flush(    i, pkg, ver, q) {
 END { flush() }
 ' "$packages_tmp" > Packages
 
-bzip2 -kf Packages
-gzip -c Packages > Packages.gz
+# Name / Description per device language (tools/l10n.json). Writes Packages (English) and
+# l10n/<lang>/Packages; the mafu.dev Worker picks one by the request's Accept-Language.
+python3 tools/l10n_packages.py Packages
+
+for p in Packages l10n/*/Packages; do
+    bzip2 -kf "$p"
+    gzip -c "$p" > "$p.gz"
+done
