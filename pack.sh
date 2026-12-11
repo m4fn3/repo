@@ -9,10 +9,10 @@ apt-ftparchive packages ./debs > "$packages_tmp"
 
 awk '
 # Our own tweaks: the description page (SileoDepiction) and the icon in this index point at mafu.dev
-# with "?src=repo&v=<version>", so the access log can tell a view that came from this repo's index
-# (and which version the device's copy of the index has) from one that came from the .deb's own
-# control (installed packages, or other repos that rebuilt their index from the .deb).
-# Only this index changes: the .deb control (and dpkg's record, which the tweaks check) keeps its values.
+# with "?src=repo&v=<version>", so the access log can tell a view that came from the index of this repo
+# (and which version the index on the device has) from one that came from the control inside the .deb
+# (installed packages, or other repos that rebuilt their index from the .deb).
+# Only this index changes: the .deb control (and the dpkg record, which the tweaks check) keeps its values.
 BEGIN {
     dep["com.m4fn3.myrtle"]     = "Myrtle"
     dep["com.m4fn3.k2geisland"] = "K2geIsland"
