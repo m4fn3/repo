@@ -1,0 +1,1629 @@
+Package: com.m4fn3.badgecolorfix17
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.m4fn3.badgecolorfix17_1.0.0_iphoneos-arm64.deb
+Size: 3488
+MD5sum: f494fa276d1f9b7a672c731fa1f5e3a8
+SHA1: 5de0f221c0b9051d79bf694922a19e7ff65180f1
+SHA256: f1dc49c3982e819f1cbccc79daceb152f213a4420c3ea5cb70b80c6c1da19b10
+SHA512: 2a95a0f748a01f87782589f94a9e6fc08e359efd2f890f1803d24ded1323d8d31a209bbb6c6c96cf4fe006162166e5bd5770c3d5883ffe132387eaf22f730936
+Description: Fix badge color tweaks on iOS 17 (or 16)
+Name: BadgeColorFix17
+Author: mafu
+
+Package: com.m4fn3.bajji
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.bajji_1.0.0_iphoneos-arm64.deb
+Size: 9294
+MD5sum: 93b9267abc7f7eb4a1ca3def79542362
+SHA1: ef6a078799f7d1d02cdf0afe530b609d9af69f47
+SHA256: 4e20876cef5167b74d583227b7cdfbbe5873bd270eb3bd0a7625b5be5ad136b5
+SHA512: a2cdb2c27f75d6850f7a9770b9f82dc936026b38f65faf529c9a4ac6fe0da81f83fe9cc356d3b1f6908b9311614940101d26d6eca91e0911074f610f34b07629
+Description: Badge coloring from the app icon, for iOS 16 through 26.
+Name: Bajji
+Author: mafu
+
+Package: com.m4fn3.bajji
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.bajji_1.0.0_iphoneos-arm64e.deb
+Size: 9248
+MD5sum: f0baf1801a6dc1ffeb5aa234d876ecd2
+SHA1: b399aae380d23db8e3b01cc22a3d1d9f727a72ca
+SHA256: 3449ae849338a6a66f08ee7609c6fce62b25e31f2a7f7b48f478c498e217b110
+SHA512: 37e2e8f2ed9c136a4eae22ca54c1f80b511548d0e307a75f60bab72289128b226b38a50f0f74fa0647e0351e74a1487e6537eadc78f34a61217dd94616d4b86c
+Description: Badge coloring from the app icon, for iOS 16 through 26.
+Name: Bajji
+Author: mafu
+
+Package: com.m4fn3.gommirativ
+Architecture: iphoneos-arm
+Version: 1.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 88
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.gommirativ_1.0.0_iphoneos-arm.deb
+Size: 3200
+MD5sum: f13b6593b9fe1bb5c1ad5c8c6ad48625
+SHA1: a265072fa043c8250514b233505bd9e2ebbd2e25
+SHA256: b6c12f57e3d04e4045cc33b8af684330108494fd35a3283b88b2d0e1ccf40122
+SHA512: ee13939ad08a317e734812d8bdd625b02659c09a46bb9b8d77090b874686dae5a7cd73de3acfb168cc98c97c02b7a3e96594d7ed2ea472707ac6809e10d9cca2
+Description: Bypass jailbreak detection of Mirrativ app!
+Name: Gommirativ
+Author: mafu
+
+Package: com.m4fn3.gommirativ
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 88
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.gommirativ_1.0.0_iphoneos-arm64.deb
+Size: 3638
+MD5sum: aa5add917cdee9fe1611b723314ce98e
+SHA1: d81a654299b3d3aecc81c3766cc7994cc6fc06bc
+SHA256: ffde6826bc1287562214261627982b13a99f1a29d916d2187b2dc55006b00164
+SHA512: 96249b9b03e17bfe15def2a4bcc8b7b8bdcb8045003fb303b20f41a081a153a147d527ed709e74e59a2ae748b8dd75c25cc8ab9611dde5e538a2e4585023ef82
+Description: Bypass jailbreak detection of Mirrativ app!
+Name: Gommirativ
+Author: mafu
+
+Package: com.m4fn3.k2ge3
+Icon: https://mafu.dev/web/images/K2ge3.png?src=repo&v=1.0.6
+Architecture: iphoneos-arm
+Version: 1.0.6
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 6348
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3_1.0.6_iphoneos-arm.deb
+Size: 1039398
+MD5sum: fb8cbdc4d600519e8e0beb4db386dc48
+SHA1: 8116c00d666b65872a10f2512b13227e5f87c6f9
+SHA256: dc15303e7c5507f2965310dd9df2c880d76f7acc9c96c6fac092ce9bc1d161d7
+SHA512: 52c4756f38b5b6a5d7565b03448efe0b0249f634b5258a973370123a6c0560a133adc510f3f807bfe14d8c21fcc277d02b4014891dfde5258c695a54c446bcc3
+Description: Enhance LINE features!
+Name: K2ge3
+Author: mafu
+
+Package: com.m4fn3.k2ge3
+Icon: https://mafu.dev/web/images/K2ge3.png?src=repo&v=1.0.6
+Architecture: iphoneos-arm64
+Version: 1.0.6
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 6348
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3_1.0.6_iphoneos-arm64.deb
+Size: 1043244
+MD5sum: fda88bd18b6ce107e06f420b363b4016
+SHA1: 4f841f728182f349895b9ebfc2c40b843bcba226
+SHA256: 96ce930ac4ab1782fd6072e7638e8fc7b6a665b16a0a77ea015afa964bcc98f9
+SHA512: 4842eb93c16a3053c865b28215c4e66b396b8dc0beaf7e12d9834aaf49111a322057359c8a8404f2add407714781e62c6a74ccab5efa795e01a089689f1fa67a
+Description: Enhance LINE features!
+Name: K2ge3
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.0
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.0
+Architecture: iphoneos-arm
+Version: 1.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 4972
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.0_iphoneos-arm.deb
+Size: 1234050
+MD5sum: 69bbee3c930b082937e60fb39c6c17bd
+SHA1: 2e92126c63163811e7e0f2e6d1c4b30a8ee60c63
+SHA256: 42e438e1488250907b03c92032aefaee776452bb3261aef30f8700d561d93b74
+SHA512: 1c9d99e689fd36cdab753d109345f6672c32f33c6ce84d39404beb65f8986b48102bee9172a254580fa212250695faa949eabbc978a56ad81b67042fca5201ca
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.0
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.0
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 4972
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.0_iphoneos-arm64.deb
+Size: 1240256
+MD5sum: 1b65fa8bbddbe5d910845069e72ab265
+SHA1: c64503ee69f857308afe0224a2a2c4f8ea0a014e
+SHA256: 4db2dd40e28ab0f41b93eba2d69300f5421067c2404bcb42d71a793cbb83aaf4
+SHA512: 75695192dfba83cc7751892348a9cbb63a94aa24d4b94e2afc91b01fae9ad8644f4fa92791d6d21ed697bc34668d5a7f60c8f0438afe7bef05159786b523fb09
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.0
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.0
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 4972
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.0_iphoneos-arm64e.deb
+Size: 1235426
+MD5sum: 94a826cd1358c09a9e709aa11d43cf33
+SHA1: 5cf7aba6e4c8e9edcb3d697c9c60c0faef315bc7
+SHA256: 6ceffd33386fb3d3942d5b86bb55b83a8dbf1219cde546a99dc71d3e30edd448
+SHA512: 49e221c527d4cadf559aab5f152be18fa86f93c6d6b1f7a0a8b85accc857670d51e016685b10fd520beac8ff35df016f3789f1d4a2edbeaf4402eb579752d281
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.1
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.1
+Architecture: iphoneos-arm
+Version: 1.0.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 4972
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.1_iphoneos-arm.deb
+Size: 1237140
+MD5sum: 1d1edc36c6e8ed86197376d82a662b70
+SHA1: 393720944be0ccbd17eaa7fcbdbef506aeaec4fd
+SHA256: e44bdd25923c8a43608dcdf8b7efdccc5449f8914fe97f3ae1ed86171d95c480
+SHA512: 1e0c1a816e19cbc3cd0e54ca00391eac47092b208c9b6127798fd328a30a0a9e03bc1a5ed5e8d0e492f588ab36d94c0ab0e04284416e67debba7b605154d1807
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.1
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.1
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 4972
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.1_iphoneos-arm64.deb
+Size: 1237940
+MD5sum: a4222914b656d30516c67af448fbb8ee
+SHA1: 3e5353c65632e64ceffcde4895aa627abcb870eb
+SHA256: 9919d14b1b04cce2e3b8693e751ded08709a0fe2abb95f24548db3c2aa3f84a8
+SHA512: 9a7b16df7b731fad3fb526b614b497b7b9202d151ebc321536014289794ebe0e13ec9c3ef41eb7a0593253087d8d00e1a370a3fcfe4dc4330b4b32e324deb139
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.1
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.1
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 4972
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.1_iphoneos-arm64e.deb
+Size: 1241680
+MD5sum: 419caba7e5719700e4ee710c46425906
+SHA1: 3c73770afc7a86b534217ba4497e75d1cee1a7c1
+SHA256: 924aad16080998cde29fb10df24eee720ee6b6296f9efb94574ec5e8d39cf4ed
+SHA512: 05d111d3a30be8bc6ce14d46c4b87b4061c9d2d90f3e289dc7dbc204a2b6e7aec20ba9ebb74ada9b738661fe14222adb10a664940f614bc0945ac2470bb95482
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.2
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.2
+Architecture: iphoneos-arm
+Version: 1.0.2
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5072
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.2_iphoneos-arm.deb
+Size: 1255438
+MD5sum: 44b6a83ea85dc5a41f6cc6dd6563d62d
+SHA1: a8ff6a4e25dd3f1496d621a1662472b4035cd9b5
+SHA256: bcff4564af1b0d43b663d68b9a9ff3082686f912c47f0ffc2b2d1f77029355e9
+SHA512: 9f56309f9a64cae4491074e38ab66d9914f8172de317f0947813dece46725c85069fd342e8738149d811c6c76350a13c2f29d743b7414829b3449d86b888a970
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.2
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.2
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5056
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.2_iphoneos-arm64.deb
+Size: 1258780
+MD5sum: da32db6e3f00f3137bc31a9d330788f2
+SHA1: cb41f273273deba0974f8b26c5dbc502989642b5
+SHA256: 4422e879f70d97875fcfda9f89a64bb82d2aa491b013b7093fe82e8a79bf50a4
+SHA512: 769dbf678881432fb9f6ad6d4ba460c1baeae44ab8090b60d56e7a942cd8762a3e5b88c7148be4cf75af99c044d18e0f7ad0626f8be7a9c255359b0503dee762
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.2
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.2
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5056
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.2_iphoneos-arm64e.deb
+Size: 1254648
+MD5sum: 974b7af5e30828bf7b288e6db66b089b
+SHA1: d9468b4236e323d0bbfc6228ff85f1708448aaba
+SHA256: 18c8552ac1de9212484ff88403ed68d5991c492dc87ac54b158ba3989ba30c31
+SHA512: 366c238255d551557f47a04102034a45dae0701ea6d8e16a1304f11d3aab36906ad24741559bd94d1f34fb1c74df30acf9e1b2310caa13695a771e8217931b49
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.3
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.3
+Architecture: iphoneos-arm
+Version: 1.0.3
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5072
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.3_iphoneos-arm.deb
+Size: 1260064
+MD5sum: 0cb5348dba92e5d82016bea10f81933b
+SHA1: ad550e5af931ffbf9f192450485d65fc9cdc4b86
+SHA256: aec3a5bb3b6f28fe53421393f53456b35d0407b05110b4af84f831849d841fdd
+SHA512: e32f14d25c1d03d3b237cbbcb61e219a78f1dd1a20008115e523330b159abc865c143d5e5fecd4774b8af3452bad6113dda33fc88aec7805c8dab7d53c3c2b96
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.3
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.3
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5072
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.3_iphoneos-arm64.deb
+Size: 1260132
+MD5sum: ef1ccb33a9ef565660a6372430786384
+SHA1: 5c6fbf37f76b3006bdbf131dfb84c78b2895ec93
+SHA256: 038845c4a7064430255e380070ca2835d9f356778223d429284c40840012feeb
+SHA512: cfb288bf69c0e42da5f6850924ad29347d6edad3e7eb99666411a86ef71bff74d88f1d9c68b3165e32b4cbb0d313faccf57059293cc44c8c6b25e97e1f7c3b92
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.3
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.3
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5040
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.3_iphoneos-arm64e.deb
+Size: 1253792
+MD5sum: 616fd15e5bc62d308d7971b1088607f9
+SHA1: 672d17ccdadc84f6b0bac39be901110847397c56
+SHA256: 5e0dffe75d34467e7d241cb90c1dc9e667b9f495651a0f4b36a9ee7520b3fde7
+SHA512: ea814093a60d5a0ae1583688c34cd19de9f75732b6ddcfde4966719a97d189890657b7e3a8c027fd14014c9b3d2fd2724d05e8277c4a0423062f2814b5e6db9d
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.4
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.4
+Architecture: iphoneos-arm
+Version: 1.0.4
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5084
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.4_iphoneos-arm.deb
+Size: 1265458
+MD5sum: 82941d05ad2cd6e8a685b3e7d3070283
+SHA1: 88803d3b01c0db9b3b2da88e3c77e1a38d1a6318
+SHA256: 1395f77529a15b91d6cb91d80316eeee200415651d88779356241fb1aa233e6d
+SHA512: 8a3315ca2e6b81a58be737fe908018283dab0cd7a16277468d74d1d1834f921d49f73032b372097906ee69d1de8288a9ffa178567dd97d3b084c684978ab75ab
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.4
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.4
+Architecture: iphoneos-arm64
+Version: 1.0.4
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5084
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.4_iphoneos-arm64.deb
+Size: 1269882
+MD5sum: 31e1d8a4b7f9836b775f34fe79ce373c
+SHA1: 3a2f62b4ebf8f6e585e9449cfb0f1106fc3a9fa2
+SHA256: d1c5d0c40a621d1356b63bcb7821525809709c00e21d7bcf2964380b442ae19a
+SHA512: 7b3c0f11e841e8f37771572fe83ec5e5209fe3dfddb9dcfa7a11074112a51bdfc067de3f7cb52e4222399fe876fab2fa868d5c3d730883c61160028da8398c4c
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.4
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.4
+Architecture: iphoneos-arm64e
+Version: 1.0.4
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5048
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.4_iphoneos-arm64e.deb
+Size: 1262002
+MD5sum: 597a093457f3b089c1019146cdd9d51d
+SHA1: 6172b241bf24ae95fd7cac7ec7688aa8561889bd
+SHA256: b76b1bbd12849aeb38841bcfe49763105e0b87bcc14af11997f2d56106ca9528
+SHA512: 24b802102f7681fccd3a20d673dbbbc54e107d750e0fd1012ea55438e8c9c6512a612f6fb11e3c0da62a06099c03067d6213966a72cb9066692f666475c4b3b4
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.5
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.5
+Architecture: iphoneos-arm
+Version: 1.0.5
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5164
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.5_iphoneos-arm.deb
+Size: 1288940
+MD5sum: a8556a4c49be07c01e843728b59b7912
+SHA1: 4e594111674ab975e53e3ee6e165c2ad8d56057a
+SHA256: 166958fe8ab4f80546cbbaffb83874ac0347ca0efe5b9f51e7614f3fac5acf16
+SHA512: 6ad7ceaa8eb76eeb00181a4e3493868073def7b2faeed9cf61ab0b08a22eaae70cfa74cf64dc475272dbce9a472de7423a7f3f059631d4de905f714e797653eb
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.5
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.5
+Architecture: iphoneos-arm64
+Version: 1.0.5
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5164
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.5_iphoneos-arm64.deb
+Size: 1290436
+MD5sum: e7cbcf3c0881f431936b279f5ebdde5f
+SHA1: 92f229aa943514bf94b9c7b8770d648179830761
+SHA256: a7a631988fae2f23658bcf90b9921fccc4bd747bdcb94f9826b6bdf7323a1c08
+SHA512: 1c2fa5d4af54cdba781258e3075ce114cbe30deb13094f351502dbdc3f7702dc95479ef75566423c4b9deeeed5aec797271198ef0e099d9bc42849735d59d693
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.5
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.5
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5148
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.5_iphoneos-arm64e.deb
+Size: 1286202
+MD5sum: 6e56e942c538e79f9a511939c64b678c
+SHA1: 1f7c57fbb3e68dacec2efd97461f7cd0dfbe7c8f
+SHA256: 64a610301113ad3bfd02800ed6563eb29b0340a987d376db02998b3e5819d035
+SHA512: b40af3ef95049ea2c38f2cc2837a9006924f2ec9fa0802b877421f0a37e459d170abed135b25e8d3d15d8ab21a1476d951dc0e268a255889fcea449dfff81991
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.6
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.6
+Architecture: iphoneos-arm
+Version: 1.0.6
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5164
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.6_iphoneos-arm.deb
+Size: 1285672
+MD5sum: 6bbec7adda3b9d88edfbc43b2567ccdf
+SHA1: 6891ff78eb74c9aa030a32a3a0fc34fa04308094
+SHA256: 877dafde7fd3e371f58fd3820055d345cbb4c2a0438c1a21bfd8bbf8cb53c318
+SHA512: eb739d1a15336d0b628eb23020ea70015a467665f85ed225e36be55992797652dd8ac33bfff37513b411050bbc27583697af9839b8c188b977af4fddcc7ab903
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.6
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.6
+Architecture: iphoneos-arm64
+Version: 1.0.6
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5164
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.6_iphoneos-arm64.deb
+Size: 1287970
+MD5sum: 347a998fced48617b52e1074316b5642
+SHA1: 7d3fc01cd2248d84b7af1f0736038c9b7fcfc73c
+SHA256: 9655c8a2584f86bb1d747844d844c8b211644417089b2a29b1a2bd74c9e5b1df
+SHA512: 4bde3326c4795bfa650d2d4fb3c5cc67cfbfc1c0eaef590ebc9e2d69ef6029bb64a7093d1b5168f483fa7f5e207f7b679e846213ff3853f99c02836cdb633469
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.6
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.6
+Architecture: iphoneos-arm64e
+Version: 1.0.6
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5148
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.6_iphoneos-arm64e.deb
+Size: 1284496
+MD5sum: efb2f02e2be236e070526769720e0698
+SHA1: c0f9155bf5ad58170d31b6faa65daa4c38d37258
+SHA256: 64d2734563a17e902e667e58faa683ebec4aded1ae013d56b0ef50da2a93424a
+SHA512: 24d1ffc10d0c988edd5be3e4f0cf640494bd38dc489e68db2d98ea7fdc9f083acedb7cedbbd36fb42b2e0cfd979d99f5ecc6e00ea2224b5ca6ca5f72168d46d8
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.7
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.7
+Architecture: iphoneos-arm
+Version: 1.0.7
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5164
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.7_iphoneos-arm.deb
+Size: 1289858
+MD5sum: ca13772a0da2da63bf72ea839bde6dcd
+SHA1: e38bf7fa4b18202cb73949f71b616f36ececda3c
+SHA256: c18cc50aeb0ef26f776bac334112d12b97ee1ea7561b0924d97573923aaaf7f3
+SHA512: e9363cf10b7aeb36a457144840c8af47eaf651dfe6e6cf311069b58dd65076d351750f62bb895005647b7633cd913a89ad684d11d1ad3268c1d8c410c8a5f26c
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.7
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.7
+Architecture: iphoneos-arm64
+Version: 1.0.7
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5164
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.7_iphoneos-arm64.deb
+Size: 1286560
+MD5sum: ff33806598236f2e32523a3c0d514b57
+SHA1: 4876695dda62f0ccea8c8d491a51a0fba21e98a1
+SHA256: 050457b0acc9d752c6bceae2764d1bdf36191f2f84590d2778c509f4bdd5c940
+SHA512: 7dc9300eb3a975f5f15a839a63befa30dbafd4f65c9424dd49a0ad68177c9ee72825c240a4b402b36e63e503ffa5be0d7aab4637ccafeb39a5e36cfe28a53ea6
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2ge3air
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.7
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.7
+Architecture: iphoneos-arm64e
+Version: 1.0.7
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 5164
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.k2ge3air_1.0.7_iphoneos-arm64e.deb
+Size: 1287522
+MD5sum: 092ddef63c527ffb2990769c5e05e3d4
+SHA1: 8d435f19db411460d66039fb50fc839e1b379650
+SHA256: 340bc82d6870e679feebf73989e3b1a8d2dc28a2eb5751104b90fa24669e1b0d
+SHA512: 194840f1f49de72c4e50407f52e8c0b528781df83e24fbc110c412a148cdab523cf0b5dfe1579f7c79c9fe5084e92c8e655d7bdeeb27d85bb7594f514c8d22db
+Description: Enhance LINE features!
+Name: K2ge3Air
+Author: mafu
+
+Package: com.m4fn3.k2gecamen
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.1
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.1
+Architecture: iphoneos-arm
+Version: 1.1.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18020
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: ./debs/com.m4fn3.k2gecamen_1.1.1_iphoneos-arm.deb
+Size: 3515886
+MD5sum: 6565b1e753cac7c9a967114583e57c10
+SHA1: 85819e3f7505f85fa3dda61b32341ee15d1e3325
+SHA256: e917393ceb47fe224fe1bc450e7886090e3d5142b2defe17a39ffa6305070949
+SHA512: 09ddfbc9b6130688313169eebe1aaf2e30ea35077b7061ada0a0d228f3f3b3071755639cc0fa3b378fc68785eda16b594739884386a157642b1a1bd2aabfe7c1
+Description: 后台拍照、录像、录音，可从控制中心或音量键、电源键启动。
+ #BackgroundCamera #BackgroundRecording #隐私相机 #后台录像 #后台拍照 #后台录音 #隱私相機 #背景錄影 #バックグラウンド撮影
+Name: K2gecamen – Background Camera
+Author: mafu
+
+Package: com.m4fn3.k2gecamen
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.1
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.1
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18196
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: ./debs/com.m4fn3.k2gecamen_1.1.1_iphoneos-arm64.deb
+Size: 3554612
+MD5sum: 8c9bdaa61602d5a081ddbec62d2d92aa
+SHA1: 4ce007960d05ec652978bb5204e25264101a6d25
+SHA256: 7e1fe0c3ffea5d7f3d09abde8304f7d1d95234899cfe0d0c2e917c97f89f1ef4
+SHA512: b1869ff506e19c183c8b57b09df973ce4125c5e7bd7e8df64f592eb710032dfe671ec06186c2956377f50e1700476e09139266fe1831557e46ffc1436f9ebd95
+Description: 后台拍照、录像、录音，可从控制中心或音量键、电源键启动。
+ #BackgroundCamera #BackgroundRecording #隐私相机 #后台录像 #后台拍照 #后台录音 #隱私相機 #背景錄影 #バックグラウンド撮影
+Name: K2gecamen – Background Camera
+Author: mafu
+
+Package: com.m4fn3.k2gecamen
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.1
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.1
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18148
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: ./debs/com.m4fn3.k2gecamen_1.1.1_iphoneos-arm64e.deb
+Size: 3541448
+MD5sum: c0cbda2a93b74b9509dbd3b3c1063d6b
+SHA1: 770c68da9c807d98f3413f7ca17752fbfcf61074
+SHA256: 50756c616617c5f05c3d9723f8e1160bad2dd9cacf0b4175655c51f357aad3eb
+SHA512: bdf941cc1640393d571d0ab849858ced8513c31b644552cca6dfa5220d88200abf5f93bcc8d84329708571a91e4b52d073035a78bea61a087f6271f894356613
+Description: 后台拍照、录像、录音，可从控制中心或音量键、电源键启动。
+ #BackgroundCamera #BackgroundRecording #隐私相机 #后台录像 #后台拍照 #后台录音 #隱私相機 #背景錄影 #バックグラウンド撮影
+Name: K2gecamen – Background Camera
+Author: mafu
+
+Package: com.m4fn3.k2gecamen
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.2
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.2
+Architecture: iphoneos-arm
+Version: 1.1.2
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 17876
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: ./debs/com.m4fn3.k2gecamen_1.1.2_iphoneos-arm.deb
+Size: 3504512
+MD5sum: 59ecf3145827fd1f91f1564787d9703c
+SHA1: 7e8c33643dc39cbb28d0af596f3bf9316e66ab94
+SHA256: 044d1ead21919c81e880d6b495b505fbe3a9820037f6c68d51e448cdffb0767d
+SHA512: 8c8e7d42023f7275403d50a3b4fe2ccfa02b839dad37b9e52dddebd3257ae2f1ba45ac0aebdfdfd9009568764dffec22057275a4e72fcf192e8a4f683c8425f6
+Description: 后台拍照、录像、录音，可从控制中心或音量键、电源键启动。
+ #BackgroundCamera #BackgroundRecording #隐私相机 #后台录像 #后台拍照 #后台录音 #隱私相機 #背景錄影 #バックグラウンド撮影
+Name: K2gecamen – Background Camera
+Author: mafu
+
+Package: com.m4fn3.k2gecamen
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.2
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.2
+Architecture: iphoneos-arm64
+Version: 1.1.2
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18052
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: ./debs/com.m4fn3.k2gecamen_1.1.2_iphoneos-arm64.deb
+Size: 3511688
+MD5sum: 10ef843d86059cce63114a64f3196b88
+SHA1: 6a11b281541617c6036ee48433670009a77844b2
+SHA256: 6bbbb00632f72a5bf0629f0c3e76048113d38060e74db02e29bfd79669823afc
+SHA512: 5563ba206b9f5f4c25b4b961c664967af8f068e42d85e51bfb2a0c710d6a60f6a8b4167b90f367c5656c6ad1e8064b3d0d1ddeee7021ffa4911aac3cd5b5bff3
+Description: 后台拍照、录像、录音，可从控制中心或音量键、电源键启动。
+ #BackgroundCamera #BackgroundRecording #隐私相机 #后台录像 #后台拍照 #后台录音 #隱私相機 #背景錄影 #バックグラウンド撮影
+Name: K2gecamen – Background Camera
+Author: mafu
+
+Package: com.m4fn3.k2gecamen
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.2
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.2
+Architecture: iphoneos-arm64e
+Version: 1.1.2
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18052
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: ./debs/com.m4fn3.k2gecamen_1.1.2_iphoneos-arm64e.deb
+Size: 3509604
+MD5sum: 163f8eb576d408f55e7084f8983fe654
+SHA1: d54e95326c6a1d08c8916fb89de0b704d7b8bf0d
+SHA256: 287eda7685a1af03ffef45cb3812ca213ac8ca975c30c630da07e9ea2485bdd6
+SHA512: 7702e46cae17672667f26d1649182690ced6b4aec45c37bae6aaa4b1b46387729cd0920bdbe67e65bbd9f7c9873f37d3e291b3e34f3cea7e1018af7bf57b8ad3
+Description: 后台拍照、录像、录音，可从控制中心或音量键、电源键启动。
+ #BackgroundCamera #BackgroundRecording #隐私相机 #后台录像 #后台拍照 #后台录音 #隱私相機 #背景錄影 #バックグラウンド撮影
+Name: K2gecamen – Background Camera
+Author: mafu
+
+Package: com.m4fn3.k2gecamen
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.3
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.3
+Architecture: iphoneos-arm
+Version: 1.1.3
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 17956
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: ./debs/com.m4fn3.k2gecamen_1.1.3_iphoneos-arm.deb
+Size: 3532604
+MD5sum: 41b835c59915f2ecba25335cc36581fb
+SHA1: 24378489558c38c214f97c5c47fdb579207be8a2
+SHA256: 5deae83b9fc2330d52f486c6fdd50f3fa7409a07ff62b58182980329440c6fc9
+SHA512: 93f8a8312327f787a99eff876d3e95d052afa0d851390980d6b19280217458a2583ea8df4d1e8cc8bee8c6e0548e0f07dfde78732dcd5fd30efd011a65256a81
+Description: 后台拍照、录像、录音，可从控制中心或音量键、电源键启动。
+ #BackgroundCamera #BackgroundRecording #隐私相机 #后台录像 #后台拍照 #后台录音 #隱私相機 #背景錄影 #バックグラウンド撮影
+Name: K2gecamen – Background Camera
+Author: mafu
+
+Package: com.m4fn3.k2gecamen
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.3
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.3
+Architecture: iphoneos-arm64
+Version: 1.1.3
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18084
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: ./debs/com.m4fn3.k2gecamen_1.1.3_iphoneos-arm64.deb
+Size: 3524334
+MD5sum: 0c8a4cbf5e173b97b5a66d045bb19d7e
+SHA1: a1bf4375a74afd440df73308325d2c0c526ca95e
+SHA256: e7c950ea785c295eee9d61302c54567d5d6624059349620d7c13f961a57be312
+SHA512: 2688ceea48f0c15aed9c208e3b025128a6c7763ea6dc9046b3b0117e18e4433fa8b961be2b0cc1bf3bbbc7d57ff056abb4f7b9b9a4a6d18308945462058fb096
+Description: 后台拍照、录像、录音，可从控制中心或音量键、电源键启动。
+ #BackgroundCamera #BackgroundRecording #隐私相机 #后台录像 #后台拍照 #后台录音 #隱私相機 #背景錄影 #バックグラウンド撮影
+Name: K2gecamen – Background Camera
+Author: mafu
+
+Package: com.m4fn3.k2gecamen
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.3
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.3
+Architecture: iphoneos-arm64e
+Version: 1.1.3
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18068
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: ./debs/com.m4fn3.k2gecamen_1.1.3_iphoneos-arm64e.deb
+Size: 3523480
+MD5sum: 70d55ae4d6f5d62184b600a183095bc1
+SHA1: 4b6df3479ba11cffd6a525fd82c9e21362e43481
+SHA256: 24f6d438326fedfc828993830080bc4b3d8ea5c339dbfd9fac046dcaf33155b3
+SHA512: ebc1757f7e4ef629746bf0625dc42b87e155b31d21f2df0a545aaf1493299997dab69f3ccd32ebb313d998b2944dede9b7d3ea96724db2c4199b49b1800c99a3
+Description: 后台拍照、录像、录音，可从控制中心或音量键、电源键启动。
+ #BackgroundCamera #BackgroundRecording #隐私相机 #后台录像 #后台拍照 #后台录音 #隱私相機 #背景錄影 #バックグラウンド撮影
+Name: K2gecamen – Background Camera
+Author: mafu
+
+Package: com.m4fn3.k2geisland
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.1.0
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.1.0
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18020
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.k2geisland_1.1.0_iphoneos-arm64.deb
+Size: 3576462
+MD5sum: d5755346e17a6717a47835173dcb63ca
+SHA1: 6e03eb7979c5c91b15ac2c7ac1e707ac00c4ae64
+SHA256: ca4623f5d018ac6e59a4bc9d34b0760e8a44f97be1444e0f4229df237ceafe06
+SHA512: ad73d9854b76917a8f0f7fdbfab0e5118e1f9468922bde872a3ec002d9a7a6e38b5aa9e2f992d69c1588500d88e95cd065832bd16ac8ae3cac0ec06568a43f52
+Description: 自定义灵动岛：通知、颜色、大小和手势，刘海屏 iPhone 也能开启灵动岛。
+ #DynamicIsland #notch #灵动岛 #刘海屏改灵动岛 #越狱灵动岛插件 #動態島 #靈動島 #ダイナミックアイランド
+Name: K2geIsland – Dynamic Island
+Author: mafu
+
+Package: com.m4fn3.k2geisland
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.1.0
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.1.0
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18036
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.k2geisland_1.1.0_iphoneos-arm64e.deb
+Size: 3572954
+MD5sum: 2e0284e1e878986323603fd45fb845e4
+SHA1: 14712d27aa477a4948ccbd3710a3730c582fd5e3
+SHA256: 21fc45ddbe3018e341d16afec4b76143744b5d795b555624ee208f2f4be2195b
+SHA512: 28b5c1624abe9bed39572c7eac68bd46a40d127eb67f86030598bb287f6e485417fc7d03d451e12f6a3bbf05a2ede71de206e5d9a0e14b273c79584e9c65a99f
+Description: 自定义灵动岛：通知、颜色、大小和手势，刘海屏 iPhone 也能开启灵动岛。
+ #DynamicIsland #notch #灵动岛 #刘海屏改灵动岛 #越狱灵动岛插件 #動態島 #靈動島 #ダイナミックアイランド
+Name: K2geIsland – Dynamic Island
+Author: mafu
+
+Package: com.m4fn3.k2geisland
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.1.1
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.1.1
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18036
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.k2geisland_1.1.1_iphoneos-arm64.deb
+Size: 3568070
+MD5sum: d0df64228671a0315b8f6f749027505c
+SHA1: 685bed9b3c1fde5d46028bba38846e4581a8a6ba
+SHA256: d9861f970b261472cbbc8873e04fd2c8af2f60306eea655cad3eb01b265101fe
+SHA512: 2d14fa5404dfa5fb24231bd045457ae08b80ac659e8ce94fe466d7e66d7cfb3742b1544738f36785c8a8d6eab2d5ee0f3de406d5fed09dfaab3eeb798680e116
+Description: 自定义灵动岛：通知、颜色、大小和手势，刘海屏 iPhone 也能开启灵动岛。
+ #DynamicIsland #notch #灵动岛 #刘海屏改灵动岛 #越狱灵动岛插件 #動態島 #靈動島 #ダイナミックアイランド
+Name: K2geIsland – Dynamic Island
+Author: mafu
+
+Package: com.m4fn3.k2geisland
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.1.1
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.1.1
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18020
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.k2geisland_1.1.1_iphoneos-arm64e.deb
+Size: 3566348
+MD5sum: 6d24bd4d5e94a6fdcedd402aaeef1181
+SHA1: f524e8789f7a3fbd0104e2bd68ce553a92f480bf
+SHA256: aa9d0b864077915225282b438ac479de785cd2f1db58a23b054363767795a1d6
+SHA512: d6bbdfd19a50dfbc12e13a8f15f51aa5773e1949f9e16ddb4051b0164757109972fc1ff4e29b5247275522a2bad00fe727f098cf03f72ad648763f477ffdc629
+Description: 自定义灵动岛：通知、颜色、大小和手势，刘海屏 iPhone 也能开启灵动岛。
+ #DynamicIsland #notch #灵动岛 #刘海屏改灵动岛 #越狱灵动岛插件 #動態島 #靈動島 #ダイナミックアイランド
+Name: K2geIsland – Dynamic Island
+Author: mafu
+
+Package: com.m4fn3.k2geisland
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.1.2
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.1.2
+Architecture: iphoneos-arm64
+Version: 1.1.2
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 17908
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.k2geisland_1.1.2_iphoneos-arm64.deb
+Size: 3530602
+MD5sum: e1a0b108dccd98e5e42e92cd2020f252
+SHA1: b7d72f13a65a9155d0b89a4cafc0620417aa4c93
+SHA256: 79bf8bc1af95ff2a5a55303ae53a5b9113714e7853ebcc8b4997c0fce012c192
+SHA512: b14067af608cdd03ff091465341262cfe791452780477bb571856864a0995f04dd726d53ada03d7eaa7b44fb09f775b36a8e6b9f20a181b913bb6fa607cee284
+Description: 自定义灵动岛：通知、颜色、大小和手势，刘海屏 iPhone 也能开启灵动岛。
+ #DynamicIsland #notch #灵动岛 #刘海屏改灵动岛 #越狱灵动岛插件 #動態島 #靈動島 #ダイナミックアイランド
+Name: K2geIsland – Dynamic Island
+Author: mafu
+
+Package: com.m4fn3.k2geisland
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.1.2
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.1.2
+Architecture: iphoneos-arm64e
+Version: 1.1.2
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 17940
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.k2geisland_1.1.2_iphoneos-arm64e.deb
+Size: 3529304
+MD5sum: d3f0eed7c55c9c74027757f0bd8da65a
+SHA1: d50de569e8ea60eb91340ff71c44ac4d93ea80ab
+SHA256: 079741b3f7d332eb307051d196607e00b36bbb8e17519cd35d0034f62d798106
+SHA512: 42b89326bb53b183e724ded690be61bb394fba25d0743661b619b3767c1a00435a836e5c8f6626eab1194e2888ca0027d5597ef08651a617b21c037528b42210
+Description: 自定义灵动岛：通知、颜色、大小和手势，刘海屏 iPhone 也能开启灵动岛。
+ #DynamicIsland #notch #灵动岛 #刘海屏改灵动岛 #越狱灵动岛插件 #動態島 #靈動島 #ダイナミックアイランド
+Name: K2geIsland – Dynamic Island
+Author: mafu
+
+Package: com.m4fn3.k2geisland
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.2.0
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.2.0
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18044
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.k2geisland_1.2.0_iphoneos-arm64.deb
+Size: 3543616
+MD5sum: 8b9417b72f483064c2923bb047bc9a08
+SHA1: 025cb54d21645051fb3151ad705f642be1730d37
+SHA256: 55d39919ac84d54bbd2e57a338b419ddf93c09d8788550846515ca788d89bfe7
+SHA512: 280cf7a08b8865b5fec366137101ad9e0f227f174d9d1b25fda55959be45f98799c3c6924c33d440a41023bfce580a1f03338cac5c55b7214a6bf6505ab944c1
+Description: 自定义灵动岛：通知、颜色、大小和手势，刘海屏 iPhone 也能开启灵动岛。
+ #DynamicIsland #notch #灵动岛 #刘海屏改灵动岛 #越狱灵动岛插件 #動態島 #靈動島 #ダイナミックアイランド
+Name: K2geIsland – Dynamic Island
+Author: mafu
+
+Package: com.m4fn3.k2geisland
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.2.0
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.2.0
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18012
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.k2geisland_1.2.0_iphoneos-arm64e.deb
+Size: 3549740
+MD5sum: 3272d420091a6efc821541cc0b061bfa
+SHA1: 08a3d39588bd7437cfc42da5e833365ff12f1b0f
+SHA256: bc9f088167b69d91d9b06a45169fe7a10ac87c897816cc8c6ae20444cb9c8bf7
+SHA512: 6f4778820ca953609896497e3396a602b1442021b328166baac662f2090e2c269e8876fddc3d030dd16f541ae5b90be8923e267dd458299e1743e96164ba9b23
+Description: 自定义灵动岛：通知、颜色、大小和手势，刘海屏 iPhone 也能开启灵动岛。
+ #DynamicIsland #notch #灵动岛 #刘海屏改灵动岛 #越狱灵动岛插件 #動態島 #靈動島 #ダイナミックアイランド
+Name: K2geIsland – Dynamic Island
+Author: mafu
+
+Package: com.m4fn3.k2genmity
+Architecture: iphoneos-arm
+Version: 2.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 136
+Depends: mobilesubstrate
+Filename: ./debs/com.m4fn3.k2genmity_2.0.0_iphoneos-arm.deb
+Size: 8954
+MD5sum: 695dbca3c0be0aadfc23ed716591eccc
+SHA1: b3920fff29cf1d08b219fe316cec795377fe4693
+SHA256: 9add82f91f759ca77fd53c0c5e5bf29c83d1bee7d366210cc5d14cf1458e7205
+SHA512: 51460486525e6ca0c300618813889a805dff4a9f002f32c44e85b1627c3de82e88ecf01670e76c839933970e9b1ef37e507f4c74cab26de27d4331aedac55013
+Description: Enhance features of Enmity plugins by mafu
+Name: K2genmity
+Author: mafu
+
+Package: com.m4fn3.k2genmity
+Architecture: iphoneos-arm64
+Version: 2.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 136
+Depends: mobilesubstrate
+Filename: ./debs/com.m4fn3.k2genmity_2.0.0_iphoneos-arm64.deb
+Size: 8992
+MD5sum: 0e34b01455609ef6333316f1106bf9e3
+SHA1: feacf6ebba2b35d5642a912bf64c1821dc091120
+SHA256: a2f37aaf91c0a50aea6220c3c2a976f2c18e1ae26cb97582023946f31a934243
+SHA512: 866534b34449b1b2c3ff3cd873c832d1c053df28fc77b08ad9ce324d051bfc9a218b06548026a9e3cf988a0a92713d799e4c171fb7de4353e0c172080bb706d1
+Description: Enhance features of Enmity plugins by mafu
+Name: K2genmity
+Author: mafu
+
+Package: com.m4fn3.k2genmity
+Architecture: iphoneos-arm
+Version: 2.0.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 136
+Depends: mobilesubstrate
+Filename: ./debs/com.m4fn3.k2genmity_2.0.1_iphoneos-arm.deb
+Size: 8916
+MD5sum: ac6536d56808dc0203400362383cfd32
+SHA1: 6a4f4f44d73d5dd1fb992542e96c4c13f031da8c
+SHA256: 85009a3bda9cf1a57e292ea3825cd80094b8cafd82c0e2de7d28834433442b84
+SHA512: b19e66904fbf25f36e2e572296db09a9fa3ab25374fbcc6b7f5ec72759eba1e71a5f39813745c9332706fc97c3e6c5b4b0e2c70ebe24897e68e1bde6ba1bd515
+Description: Enhance features of Enmity plugins by mafu
+Name: K2genmity
+Author: mafu
+
+Package: com.m4fn3.k2genmity
+Architecture: iphoneos-arm64
+Version: 2.0.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 136
+Depends: mobilesubstrate
+Filename: ./debs/com.m4fn3.k2genmity_2.0.1_iphoneos-arm64.deb
+Size: 8960
+MD5sum: 1b6f5421576155999a1521f0c7c1786d
+SHA1: bc69a882f41bb7f58e7c3db4bf28faeaf26e99b3
+SHA256: 137345b45482689ac5f3e1e998829643039d6ff2295ec7944385de9d3d9cdf09
+SHA512: 54c5bf125c960a8dc8abb6e8d152a249c8805f7968da6cf509b1fdf64fdc7a19af47f94bdf7e780c16346a906a10c6d37ee97bd1af3d3612f7aef16a8e8e39a6
+Description: Enhance features of Enmity plugins by mafu
+Name: K2genmity
+Author: mafu
+
+Package: com.m4fn3.mikkyy.pro
+SileoDepiction: https://mafu.dev/web/depictions/MikkyyPro.json?src=repo&v=1.0.7
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.7
+Architecture: iphoneos-arm64
+Version: 1.0.7
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 27268
+Provides: com.m4fn3.mikkyy
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.mikkyy
+Replaces: com.m4fn3.mikkyy
+Filename: ./debs/com.m4fn3.mikkyy.pro_1.0.7_iphoneos-arm64.deb
+Size: 6442382
+MD5sum: c22ede5a0bd5ed8daef95b8d53a5a7d0
+SHA1: 38884225e7a81286ce22d4aeffe16ca7414dd99e
+SHA256: 9112e73e1eed7e5db96ef2e6de514ed329ca17fe98f255825e6043c95c713662
+SHA512: cf5d8e78baf793a77f6d186e515b9536d1d8e9bf4ed5aa842ab4c7a58ac6f77181e8ad5415b29989739bdc7ad502ba083ddc4a718cf92f5315616091134f8ed9
+Description: 主题美化引擎：全局图标主题，还能美化系统界面、状态栏和图标遮罩。
+ #ThemeEngine #IconTheme #主题 #主题美化 #越狱美化 #换图标 #图标包 #主題 #圖示 #テーマ
+Name: Mikkyy Pro – Theme Engine
+Author: m4fn3
+
+Package: com.m4fn3.mikkyy.pro
+SileoDepiction: https://mafu.dev/web/depictions/MikkyyPro.json?src=repo&v=1.0.7
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.7
+Architecture: iphoneos-arm64e
+Version: 1.0.7
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 27060
+Provides: com.m4fn3.mikkyy
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.mikkyy
+Replaces: com.m4fn3.mikkyy
+Filename: ./debs/com.m4fn3.mikkyy.pro_1.0.7_iphoneos-arm64e.deb
+Size: 6403432
+MD5sum: c4c641a69ed92fd954274f9e09fc7edf
+SHA1: e777fd69cbbd76651290548fe3876e8e0d4aefbb
+SHA256: 3f8f7369a8aab2849fd9e6bcc9a839d0e1e405dc4d1d5e9f78106adea8a5a4a8
+SHA512: e04f46bd1263bb556ce9631657f4b1e2733673d0426a6c17854a15efa702d3e3bbcb67f41362550b06cf2a2f571a06511a5a002835415362e5a6b6a93f2c29b4
+Description: 主题美化引擎：全局图标主题，还能美化系统界面、状态栏和图标遮罩。
+ #ThemeEngine #IconTheme #主题 #主题美化 #越狱美化 #换图标 #图标包 #主題 #圖示 #テーマ
+Name: Mikkyy Pro – Theme Engine
+Author: m4fn3
+
+Package: com.m4fn3.mikkyy.pro
+SileoDepiction: https://mafu.dev/web/depictions/MikkyyPro.json?src=repo&v=1.0.8
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.8
+Architecture: iphoneos-arm64
+Version: 1.0.8
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 27044
+Provides: com.m4fn3.mikkyy
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.mikkyy
+Replaces: com.m4fn3.mikkyy
+Filename: ./debs/com.m4fn3.mikkyy.pro_1.0.8_iphoneos-arm64.deb
+Size: 6380964
+MD5sum: 9a5149ba04fb35751d7b5bb4da37a6c5
+SHA1: 34f67fd4987d02482a90ebe5f5a150097aef5a6c
+SHA256: b8841052289648e141ec2fda84000005ff2f964bc0563c272e0475e0d05f7e5c
+SHA512: c9a609c2ac1701a65f25a9f38852e11bfe925f249956bbb01136b0162e23a273bd0193c2591917e82593dee17dd6e735dc6823a0147e56c8ec27db2b490f3c8d
+Description: 主题美化引擎：全局图标主题，还能美化系统界面、状态栏和图标遮罩。
+ #ThemeEngine #IconTheme #主题 #主题美化 #越狱美化 #换图标 #图标包 #主題 #圖示 #テーマ
+Name: Mikkyy Pro – Theme Engine
+Author: m4fn3
+
+Package: com.m4fn3.mikkyy.pro
+SileoDepiction: https://mafu.dev/web/depictions/MikkyyPro.json?src=repo&v=1.0.8
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.8
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 26772
+Provides: com.m4fn3.mikkyy
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.mikkyy
+Replaces: com.m4fn3.mikkyy
+Filename: ./debs/com.m4fn3.mikkyy.pro_1.0.8_iphoneos-arm64e.deb
+Size: 6345790
+MD5sum: ebda05e0ddc1155a575aaa3abeeb8fd5
+SHA1: f781aa229e9bb920287d26db422f9906b9d4e7f3
+SHA256: baee686f36e28374d505f0f5441857f6e66ae0177651da76f9d64d79d3a33867
+SHA512: d54cb0d7538ce2718abb06953911ea557b26a692e8c3e349fce2b3d3c27bb2ea21006ccc4ade469bb2d67f40b5eb356b57cc1d2a32cf5357db4e508475ef84f3
+Description: 主题美化引擎：全局图标主题，还能美化系统界面、状态栏和图标遮罩。
+ #ThemeEngine #IconTheme #主题 #主题美化 #越狱美化 #换图标 #图标包 #主題 #圖示 #テーマ
+Name: Mikkyy Pro – Theme Engine
+Author: m4fn3
+
+Package: com.m4fn3.mikkyy.pro
+SileoDepiction: https://mafu.dev/web/depictions/MikkyyPro.json?src=repo&v=1.0.9
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.9
+Architecture: iphoneos-arm64
+Version: 1.0.9
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 27140
+Provides: com.m4fn3.mikkyy
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.mikkyy
+Replaces: com.m4fn3.mikkyy
+Filename: ./debs/com.m4fn3.mikkyy.pro_1.0.9_iphoneos-arm64.deb
+Size: 6392506
+MD5sum: 1b47666961b65b75b329821071489784
+SHA1: b091565a2053bf026f2aaed9acc9ba08e459d0d4
+SHA256: 3479a769506425666b0029b4f700eca428a2a8aab7c15bb6e05f42d318e12f83
+SHA512: 3512923004c4c56d1162aad1d05cedfc671e67424c6ee8211b3fe42842946bacab7fffd0de359e8d00329bb236f0c156a7987d8dd188d56e15c7c5aba5f28fc5
+Description: 主题美化引擎：全局图标主题，还能美化系统界面、状态栏和图标遮罩。
+ #ThemeEngine #IconTheme #主题 #主题美化 #越狱美化 #换图标 #图标包 #主題 #圖示 #テーマ
+Name: Mikkyy Pro – Theme Engine
+Author: m4fn3
+
+Package: com.m4fn3.mikkyy.pro
+SileoDepiction: https://mafu.dev/web/depictions/MikkyyPro.json?src=repo&v=1.0.9
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.9
+Architecture: iphoneos-arm64e
+Version: 1.0.9
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 26916
+Provides: com.m4fn3.mikkyy
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.mikkyy
+Replaces: com.m4fn3.mikkyy
+Filename: ./debs/com.m4fn3.mikkyy.pro_1.0.9_iphoneos-arm64e.deb
+Size: 6361412
+MD5sum: eaa6a23b793b92d861c3bcdf18d71735
+SHA1: 266fbbac1c89cb3d4cdb7ca7ae8343476b5d8751
+SHA256: 1ef38b6b4e0e28233376f5c5d4d6c12cab261264ccca5897ec1c183714f4443a
+SHA512: a3059aa6470ae04eef851a12750a1eceb03d07a4d97dc4a9597caed0085c39376874a2c93a23fe2902a93467405738c6ff93705432c3fdb4ffade1dfe65e0882
+Description: 主题美化引擎：全局图标主题，还能美化系统界面、状态栏和图标遮罩。
+ #ThemeEngine #IconTheme #主题 #主题美化 #越狱美化 #换图标 #图标包 #主題 #圖示 #テーマ
+Name: Mikkyy Pro – Theme Engine
+Author: m4fn3
+
+Package: com.m4fn3.mikkyy
+SileoDepiction: https://mafu.dev/web/depictions/Mikkyy.json?src=repo&v=1.0.0
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.0
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 1500
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.mikkyy_1.0.0_iphoneos-arm64.deb
+Size: 352272
+MD5sum: 335198cebd2bade95e3286f21fcde4a2
+SHA1: a3749e2e10e1082ea7aeed1de744ba71da25ed42
+SHA256: 7d6df812faf2b6bec1df4cb887270478493dcc953ec56905819b6463350c86d9
+SHA512: a78fec128532e0cf597b8df111a80b8404807aff4819065ebbf07881cbaf9b011038832a1034b54eb843f76989cb5b710fe3441b4405d78f6df12d7a6190b4fa
+Description: Modern, lightweight theme engine for iOS 16 through 26. Applies icon themes to the Home Screen, Dock, App Switcher, Share Sheet, Settings, folder previews, and live Calendar and Clock icons.
+Name: Mikkyy
+Author: m4fn3
+
+Package: com.m4fn3.mikkyy
+SileoDepiction: https://mafu.dev/web/depictions/Mikkyy.json?src=repo&v=1.0.0
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.0
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 1500
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.mikkyy_1.0.0_iphoneos-arm64e.deb
+Size: 360154
+MD5sum: d47d1631699912783020dbf733aece4b
+SHA1: 605595a919bae969c81339bcd2d61d06c529d94e
+SHA256: ed9258bdbfc71b68b51c95584fe9a2ab0acf5f7dbe1b007fe297fcb7e30b38d1
+SHA512: 2ac10dd2e3bb87d6b016a4607381be0256f797c43d413d9702a8b59a79057cf1ba7a4cfefd313e77ab9873f840096815ff254679d4a2447049bb82a3d989913d
+Description: Modern, lightweight theme engine for iOS 16 through 26. Applies icon themes to the Home Screen, Dock, App Switcher, Share Sheet, Settings, folder previews, and live Calendar and Clock icons.
+Name: Mikkyy
+Author: m4fn3
+
+Package: com.m4fn3.mikkyy
+SileoDepiction: https://mafu.dev/web/depictions/Mikkyy.json?src=repo&v=1.0.1
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.1
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 1500
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.mikkyy_1.0.1_iphoneos-arm64.deb
+Size: 346582
+MD5sum: f9b8626b5fd9c7800160492087290a9f
+SHA1: 8d561595a9814e8318fe57d309e7c8c3b575c7da
+SHA256: 40c01089ddfae4fb6549fb8819a0a36ef26f6f3b1063e2002d0419c16fff4792
+SHA512: a18f30fc975c10e670d3407c3783bc0798b89e3d50690e6ab39d329f102b8ab098c511791deb4e114b0592251cdf8f56366d621001db3d40be35d75e9334dcab
+Description: Modern, lightweight theme engine for iOS 16 through 26. Applies icon themes to the Home Screen, Dock, App Switcher, Share Sheet, Settings, folder previews, and live Calendar and Clock icons.
+Name: Mikkyy
+Author: m4fn3
+
+Package: com.m4fn3.mikkyy
+SileoDepiction: https://mafu.dev/web/depictions/Mikkyy.json?src=repo&v=1.0.1
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.1
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 1500
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.mikkyy_1.0.1_iphoneos-arm64e.deb
+Size: 345370
+MD5sum: b5ca5b52c82adadef834ecf62c68c074
+SHA1: 183ab834d31e79a0c3f5c62965e0c0cdbeb54928
+SHA256: d973c9cae1fa7639c7f41fb3104e85d3b5fa372d2c5bf4b0e783642463fbdcc0
+SHA512: e12fb7e30b6f334f540ac3bda06b4149390a4f4df9e87a88a28ee86d6cf45277072f1fe36f318722f13bfdb4c914b0e0ec0afd49077c379e9d728e6a643d5ef0
+Description: Modern, lightweight theme engine for iOS 16 through 26. Applies icon themes to the Home Screen, Dock, App Switcher, Share Sheet, Settings, folder previews, and live Calendar and Clock icons.
+Name: Mikkyy
+Author: m4fn3
+
+Package: com.m4fn3.mikkyy
+SileoDepiction: https://mafu.dev/web/depictions/Mikkyy.json?src=repo&v=1.0.2
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.2
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 1812
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.mikkyy_1.0.2_iphoneos-arm64.deb
+Size: 426254
+MD5sum: 7a5eda0273c9bcb3a27b7073cea279c4
+SHA1: a5b42ec5696e02f8e8546faf96ddf75e2668a52b
+SHA256: 2067bc1787a26c974c95a08d896c616213cfd4fa399f24fc0c47fdd9f22e9b37
+SHA512: 5a166c29f9813371c7b7a600c79e28c6c782a9bdd51d7daa71d6be20b5dd71b484c12855c7d7970bfc1b8e4e55a7ad760a119ea860c98e6b347f92c65de84dad
+Description: Modern, lightweight theme engine for iOS 16 through 26. Applies icon themes to the Home Screen, Dock, App Switcher, Share Sheet, Settings, folder previews, and live Calendar and Clock icons.
+Name: Mikkyy
+Author: m4fn3
+
+Package: com.m4fn3.mikkyy
+SileoDepiction: https://mafu.dev/web/depictions/Mikkyy.json?src=repo&v=1.0.2
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.2
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 1796
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.mikkyy_1.0.2_iphoneos-arm64e.deb
+Size: 429752
+MD5sum: 978e2219b749d7869ee6880c26165ce9
+SHA1: ba633e6525598ff239b5b8b19f6e114f81897c49
+SHA256: a43fa5e48097b2d9123edf91672c451f561705d33bf5273967d9618ff6895ef0
+SHA512: 4c40f8eb3be1bf560391fd501ed4a758d4281dab1fe12eb0f92a3ce96899a2c028590765fb0b620a177094e129851f5365af9a7a07da933ec162a69eeba53b24
+Description: Modern, lightweight theme engine for iOS 16 through 26. Applies icon themes to the Home Screen, Dock, App Switcher, Share Sheet, Settings, folder previews, and live Calendar and Clock icons.
+Name: Mikkyy
+Author: m4fn3
+
+Package: com.m4fn3.mipip
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.mipip_1.0.0_iphoneos-arm64.deb
+Size: 3232
+MD5sum: 0e26c5f28f4ab7275d812e0af5de43f5
+SHA1: 5c29e4864d6e31d8d3ea782579a17bce4f37cfcd
+SHA256: 5441a22cc6fbf98b4c1f530d0fc4de44f75c7fb8633e3d0b872fba1aaf20e5d6
+SHA512: b5572e0ca3efc033568627a6d09220d81794154b31f70b254221c4b9691ec5c983502587b4ec5abbabd7fae705ddfe7215acfaf0b510beed3a56d788897e85e5
+Description: show pip above myrtle window + hide pip from screen capture (ios16+)
+Name: miPiP
+Author: mafu
+
+Package: com.m4fn3.mipip
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: ./debs/com.m4fn3.mipip_1.0.1_iphoneos-arm64.deb
+Size: 7200
+MD5sum: 35cc58a53ceabc0ed5aa327b0d2d8a32
+SHA1: de425882ad6774e588851af98d916fa32202c8c7
+SHA256: ca0d26601d5d081d3b023fbc67701a1012c5dce911e9c19c2bb0ac3c0e59eb95
+SHA512: 56344396e936fc60d6362cab8d09e58dd8c62537bd8f38ee676260b9bc0dd232d9d55c4de3e190e6c921b3cb6c5958cda2997a69fc7c952b8264d32846d544a7
+Description: iOS17 pip tweak: hide from capture, show over multitasking app, free scale and snap, less interruptions
+Name: miPiP
+Author: mafu
+
+Package: com.m4fn3.mipip
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: ./debs/com.m4fn3.mipip_1.0.1_iphoneos-arm64e.deb
+Size: 7126
+MD5sum: d4ef20a249d062f44d4a398b63048853
+SHA1: 3d13de6263d934316916197363ae1c1a505f7ac1
+SHA256: b908dfbc98c2c1e96da52cc161eec291a26c9c7d796646fabdd4904993fdd17b
+SHA512: 6dcb74defbcb736eb2808c007a489f30b75f389cdb6cda4faebbcd6edbff3baf4dee553647f2e9732622d077c16fc535b3d825c54a2344f6e3a6f2b1d6efb9b6
+Description: iOS17 pip tweak: hide from capture, show over multitasking app, free scale and snap, less interruptions
+Name: miPiP
+Author: mafu
+
+Package: com.m4fn3.mipip
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: ./debs/com.m4fn3.mipip_1.0.2_iphoneos-arm64.deb
+Size: 7944
+MD5sum: b68bc14ebd86405c679b4c0ce126c787
+SHA1: 9a0a7ce89f2ad06496cb3af18a87bc485fc8dad2
+SHA256: 5afa473918d632a263da87de21c3ca40d1a9bd0aa5b84327c4fe31d5267ec0d2
+SHA512: 37805667811dbefe9d9e18f5b07c26864e7a8a3e19ec31ec7b06cc49a6723d81ad674c102c0f943d4d9a42d2d13d3979869c0f5f0d43a9a2cd8535a6e170a6f2
+Description: iOS17-26 pip tweak: hide from capture, show over multitasking app, free scale and snap, less interruptions
+Name: miPiP
+Author: mafu
+
+Package: com.m4fn3.mipip
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: ./debs/com.m4fn3.mipip_1.0.2_iphoneos-arm64e.deb
+Size: 7892
+MD5sum: ccc3f7124bd70b2385ac981991ff175a
+SHA1: 1ced34900d070a6c5d8cabbf065ecf35bca24807
+SHA256: 41c0a7035f56bbfc3451865cabea42d2a0488eb5729e43d1afe46a3da1c70ea0
+SHA512: 41e6082ed3fc5acf17c2e6a58072cb2be8899f42f6ac22ca420cb1846135de2e9bae05eb1d45e4c154f278cf02ab9463b782ee977d90b0d33a2457208ae464a1
+Description: iOS17-26 pip tweak: hide from capture, show over multitasking app, free scale and snap, less interruptions
+Name: miPiP
+Author: mafu
+
+Package: com.m4fn3.myrtle
+SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json?src=repo&v=1.5.1
+Icon: https://mafu.dev/web/images/Myrtle.png?src=repo&v=1.5.1
+Architecture: iphoneos-arm64
+Version: 1.5.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 25184
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.myrtle_1.5.1_iphoneos-arm64.deb
+Size: 5682790
+MD5sum: d6c561b1e64fcbed5d5c0216c3bcfc1a
+SHA1: 63d90011248c79fa43b0d82c3f5330d02d8b0874
+SHA256: d323bbbd6a4b83a6eb79dc1f7174866316960c034ac4d20c2773fb87beadb71a
+SHA512: 6f738cc863bb845d80716f796158eb54c4f6d76726ba9264bf20eb7dfb26e422b7ed9f0db5e4ce3c374a8720025709c45ef796c2bfc9003f6f896de1e8e6087a
+Description: 从屏幕边缘一划：小窗、分屏、快速切换应用。
+ #Multitasking #FloatingWindow #SplitScreen #StageManager #分屏 #小窗 #悬浮窗 #越狱分屏插件 #苹果小窗 #分割畫面 #多工 #マルチタスク
+Name: Myrtle – Multitasking
+Author: mafu
+
+Package: com.m4fn3.myrtle
+SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json?src=repo&v=1.5.1
+Icon: https://mafu.dev/web/images/Myrtle.png?src=repo&v=1.5.1
+Architecture: iphoneos-arm64e
+Version: 1.5.1
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 25180
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.myrtle_1.5.1_iphoneos-arm64e.deb
+Size: 5676622
+MD5sum: 009bf44f3a7ab5b4bfe688b54367d9b8
+SHA1: 9abf92e5128e5f9ee96d0d0e5739d9dceed1104c
+SHA256: f8fce9c61f6424c01e514342f5c1476234b78ab3f33ad4e3f4d864001b7e3e5c
+SHA512: 99a0ac34c671a5f212720a4b3b94369208c83e41c295565cda0494991ad0348065938adcfcb87513323e3bea7aa8fec5164a2fd08cf7986055b6b0073a41de7c
+Description: 从屏幕边缘一划：小窗、分屏、快速切换应用。
+ #Multitasking #FloatingWindow #SplitScreen #StageManager #分屏 #小窗 #悬浮窗 #越狱分屏插件 #苹果小窗 #分割畫面 #多工 #マルチタスク
+Name: Myrtle – Multitasking
+Author: mafu
+
+Package: com.m4fn3.myrtle
+SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json?src=repo&v=1.5.2
+Icon: https://mafu.dev/web/images/Myrtle.png?src=repo&v=1.5.2
+Architecture: iphoneos-arm64
+Version: 1.5.2
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 24832
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.myrtle_1.5.2_iphoneos-arm64.deb
+Size: 5588862
+MD5sum: 8375a293cc1f57a769d8e18d7474faeb
+SHA1: f78e63549022d51ec505c008b5f7e7f8993b43e5
+SHA256: 301d2b2e95e1afd187a8e0de8d86a83d3aee55c511937cbb6fba4fc94fc86e3a
+SHA512: c06e1df61e5a3223233b369b50f3ac93cfcfd4cf7f460c71533d93c1b8c720d6eb0ed36f7aff366b6e4e19b86a255476067f5c53c6dae6141c5f887538af62f5
+Description: 从屏幕边缘一划：小窗、分屏、快速切换应用。
+ #Multitasking #FloatingWindow #SplitScreen #StageManager #分屏 #小窗 #悬浮窗 #越狱分屏插件 #苹果小窗 #分割畫面 #多工 #マルチタスク
+Name: Myrtle – Multitasking
+Author: mafu
+
+Package: com.m4fn3.myrtle
+SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json?src=repo&v=1.5.2
+Icon: https://mafu.dev/web/images/Myrtle.png?src=repo&v=1.5.2
+Architecture: iphoneos-arm64e
+Version: 1.5.2
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 24796
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.m4fn3.myrtle_1.5.2_iphoneos-arm64e.deb
+Size: 5583434
+MD5sum: debf243ce87cf792265db05fb125afc9
+SHA1: b3684780b8bbf696a43b202ca6e91768f887adcd
+SHA256: 9c75f073efacc1228b74373713e5c81dcdc326caf49b9515990228d992afc3a3
+SHA512: d0304e4aa0132d0acfce598db6ee246ac7a73675f112a865d747fab59d070d33b6e2c2f24734ae5963c0282b7da054b5b0bd2bf94ab69006d9cab28037b8f7af
+Description: 从屏幕边缘一划：小窗、分屏、快速切换应用。
+ #Multitasking #FloatingWindow #SplitScreen #StageManager #分屏 #小窗 #悬浮窗 #越狱分屏插件 #苹果小窗 #分割畫面 #多工 #マルチタスク
+Name: Myrtle – Multitasking
+Author: mafu
+
+Package: com.m4fn3.neetflix
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.neetflix_1.0.0_iphoneos-arm64.deb
+Size: 3236
+MD5sum: 8a05e4b3ca853170d3a1f2d765760a09
+SHA1: b6c45afc49751070518b87aec778e690d02f7551
+SHA256: 297caf222ed07c92df608999a7841a6d7a7b94b5947128f9d6786029f9af8dca
+SHA512: 7c4b7c43989b2c2bde621deeffc69b27c30f202fa4a7af40679deed0f6c51024740a4ef763be3613f226e8e9ea86604c7170f0d99cfaaef7281afae4391c1f68
+Description: pip enabler & ads blocker for Netflix ads plan
+Name: Neetflix
+Author: mafu
+
+Package: com.m4fn3.neetflix
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.neetflix_1.0.0_iphoneos-arm64e.deb
+Size: 3160
+MD5sum: bd7a88f3039b5740c17f8b22e6bdd907
+SHA1: f561d896d5d3bad1bf0077f4cd4f0e9f451e924d
+SHA256: 52d3540811629c7d49e5dea46e2e7899af997faf7ac257ee11213dcf732c4926
+SHA512: 8d69873c309fbc696ec327b2bbb026244a2fb3495365a0b303b6726285d04db098da6ca90f2476ed979cc3b717f7aa38b2a6dad8a72d322988ea937ed2ee6135
+Description: pip enabler & ads blocker for Netflix ads plan
+Name: Neetflix
+Author: mafu
+
+Package: com.m4fn3.noshortcutnotification
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.noshortcutnotification_1.0.0_iphoneos-arm64.deb
+Size: 3226
+MD5sum: 4e51b516941a01879b5c5c2d9f720798
+SHA1: 80dcc82e4ab1e0645afca1157e945633d4fcaa07
+SHA256: 58a5b01f4fbf149a9cb1cb5ae650273c2b4bf5710cd641b0ddb58cd37962b261
+SHA512: a5d4d9b6bc96c247f0019b64eb53403771949d03b30c373dfd70fc22b755f0bb3f280b2a6ef649f85f3187e13359d2eca92f1d2217252daa72a88b8ce314db10
+Description: Suppress notifications of Shortcuts on iOS17
+Name: NoShortcutNotification
+Author: mafu
+
+Package: com.m4fn3.noshortcutnotification
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.m4fn3.noshortcutnotification_1.0.0_iphoneos-arm64e.deb
+Size: 3160
+MD5sum: 8e5c08910459ff540d7bf46e33ab27e0
+SHA1: 8cb224f14a38f2d37ef307394a37d35823b23eed
+SHA256: de84fa7641ddfbb513a7e16d45342dcb68ae734d5523301bdb8d099178dcd33b
+SHA512: cb0ac574dbb0ef7b576705a8c4cf4c36f4193e638eaf3e0afaa69b89596aee28083bbe293fe69e8ac78ad44eb745fe1f3a38f6819c9e079f9b409db4e79bc6f8
+Description: Suppress notifications of Shortcuts on iOS17
+Name: NoShortcutNotification
+Author: mafu
+
+Package: com.noisyflake.velvet2
+Architecture: iphoneos-arm64
+Version: 2.2.0
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 628
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.initwithframe.velvet
+Filename: ./debs/com.noisyflake.velvet2_2.2.0_iphoneos-arm64.deb
+Size: 99364
+MD5sum: aa0c3250ee82e51e3273028da944c489
+SHA1: 5c4b5cbc6c58bba04cf7e426e83d18e9c452a1d2
+SHA256: 615e34ec33424bbc4565bc40b9444423b95d6837681002630f912b6bea5dfde5
+SHA512: 0aee322de751a6bf73745f555a6bafbf267d9555db0c6370fda7961faf4877d9355f19abaab4e631c695b279d5e89725bf077ccab720a987f9b49437f5c3b934
+Description: A fully customizable notification experience
+Name: Velvet 2
+Author: NoisyFlake
+
+Package: com.noisyflake.velvet2
+Architecture: iphoneos-arm64e
+Version: 2.2.0
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 628
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.initwithframe.velvet
+Filename: ./debs/com.noisyflake.velvet2_2.2.0_iphoneos-arm64e.deb
+Size: 98614
+MD5sum: 5964b32314d3cfba957c5cbc69abbc85
+SHA1: ba4a6409c605fcb3c590599f1b093e3515da10d1
+SHA256: d0267716251fd39e1f0b282c023fd9f8617b96ab51c59ca24c04f9930b1184d1
+SHA512: 3e97c5a529adda34ee99365cae75d4b7d56e55ba7887859260af11057679a9969abdf7a49d6e87b6b3b9b79a63d79ff0dcfa565219738660f3099d979603037e
+Description: A fully customizable notification experience
+Name: Velvet 2
+Author: NoisyFlake
+
+Package: com.noisyflake.velvet2
+Architecture: iphoneos-arm64
+Version: 2.2.1
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 628
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.initwithframe.velvet
+Filename: ./debs/com.noisyflake.velvet2_2.2.1_iphoneos-arm64.deb
+Size: 100434
+MD5sum: 798d9e311923f9346a73c7a7747a8bab
+SHA1: 23b6b87c63e522f0fb1fcef8f6cbc02bdc93fd42
+SHA256: f9a08d6cb01e674530aac395649061acf5ca000568a321ea6f2d7e0ca8384884
+SHA512: 1ea54ada1498b4ebb3916ab551171e7235c6930a901fa9b48d9af2910cd24530c397bd3bf7abd2efe61a4742b416a089a94c68f3c43bf3bbddf4f4c74f05d188
+Description: A fully customizable notification experience
+Name: Velvet 2
+Author: NoisyFlake
+
+Package: com.noisyflake.velvet2
+Architecture: iphoneos-arm64e
+Version: 2.2.1
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 628
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.initwithframe.velvet
+Filename: ./debs/com.noisyflake.velvet2_2.2.1_iphoneos-arm64e.deb
+Size: 99480
+MD5sum: 276a10c99cb29c9a90ce231eee6a8010
+SHA1: 2811f9dff38dbc2f3434fe6a68393adf473526e7
+SHA256: 6c79e7b1c2ad2e7324e672cea3343b3ae397439aa507e5aca27979f778b08468
+SHA512: 554e359fa7d8abd558e5551ec2e294fa32e9468ad508ac00df8a9990b0a6484e518f29c3e718ece7eb13bc1065bec8e37d32ee5b9769387eac0fb3df8da124de
+Description: A fully customizable notification experience
+Name: Velvet 2
+Author: NoisyFlake
+
+Package: com.rpgfarm.a-font
+Architecture: iphoneos-arm64
+Version: 2.0.1
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 2476
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.rpgfarm.a-font_2.0.1_iphoneos-arm64.deb
+Size: 495080
+MD5sum: e33fdef67ef81e5527166c27e56cb133
+SHA1: 2be05ca4ea1e2ba7d949cbd8ea265e9ae1aff260
+SHA256: 8e687ae5e6c9f768171e35b293781c32cccab9a1489abfaaa524e20439ed07f9
+SHA512: 1d0ae9eae19f7a87988dd8921c1065bc5abdfe397d003ed8defd6a15b82180a96823b6b3a58a9055cbd442c5ccd02278382b5669eab42e55445995f845a64e23
+Description: Change your font!
+Name: A-Font
+Author: Baw Appie <pp121324@gmail.com>
+
+Package: com.rpgfarm.a-font
+Architecture: iphoneos-arm64e
+Version: 2.0.1
+Section: Tweaks
+Maintainer: m4fn3
+Installed-Size: 2444
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.rpgfarm.a-font_2.0.1_iphoneos-arm64e.deb
+Size: 494044
+MD5sum: 63eade67b0c6cc26ec4fb7841a242155
+SHA1: 92a98016bfa4b0ba61133eb98df624b5d9a05c65
+SHA256: 7532ce3e009765af0726e750862d84d9450cf4bbb2b71d0c416e84667cd1a04c
+SHA512: 0f25b2094f41c3f7ff77fe28d30ea798198446132189340b925e6959353e1f2b95bb9ff69520ac54b52d6cc5038c42ea372a8823b83245bd294a4c2db9fbd877
+Description: Change your font!
+Name: A-Font
+Author: Baw Appie <pp121324@gmail.com>
+
+Package: com.subdiox.ufjpatch
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: Tweaks
+Maintainer: subdiox
+Installed-Size: 120
+Depends: mobilesubstrate
+Filename: ./debs/com.subdiox.ufjpatch_1.0_iphoneos-arm64.deb
+Size: 2986
+MD5sum: d317841d50266854cfa16913328f06a4
+SHA1: 31b05d1d7a5d28278be6e6b2667b05fd4fe4636f
+SHA256: 1e1c3bf79a8bd49b6d9f8f3560cbcc5148b0bd31ce421172abbc0b4bab3d0a92
+SHA512: 9592fafc23e3cbf0f2ec7e878a9a46c8a261769d55cf109e2ae74a6994c3f0ec39e2541acb9ef72273d4c646fb1a8a8a24e2ba037a3d560c4fbfcbbeed467d0d
+Description: Anti Jailbreak Detection for Mitsubishi UFJ
+Name: UFJ Patch
+Author: subdiox
+
+Package: com.yan.minibea
+Architecture: iphoneos-arm64
+Version: 0.2
+Section: Tweaks
+Maintainer: yan
+Installed-Size: 504
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.yan.bea
+Filename: ./debs/com.yan.minibea_0.2_iphoneos-arm64.deb
+Size: 79444
+MD5sum: 135d9172799f114b40a905373681baf6
+SHA1: 7d8e6c2b08b6f2bf43e8c8e38c6b4f4800840dec
+SHA256: 9ccba8d4d62e837c9461bac205f60d762b4007a44b635f384b97ee25ff4d614f
+SHA512: 8a2cb27466dd46bcded7e6c3cd1902e5dc1500cce95d618b31fd826c08dc7a0d315dedd31b3e2162c287900cbe23a9abfc642f3a578a0cedd81d30adb60d4591
+Description: A mini version of Bea maintaining basic features for latest version of BeReal.
+Name: MiniBea
+Author: yan
+
+Package: com.yan.minibea
+Architecture: iphoneos-arm64e
+Version: 0.2
+Section: Tweaks
+Maintainer: yan
+Installed-Size: 488
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.yan.bea
+Filename: ./debs/com.yan.minibea_0.2_iphoneos-arm64e.deb
+Size: 78454
+MD5sum: 321c23a5651e22badb7b3b166c81bf12
+SHA1: d2d6268fb88524ba38c9d3894da3b991716b3294
+SHA256: 8552f830a4cc670c355b2414ff8ef3a07a28ef1eb4a8e68f4dc33b63b81f06f5
+SHA512: cc71c9fcacbd7532b7e9ea6f523453fce61ac11c451564a85e33e5410d1dc46abe1bcadef295e68135902b45f5b7607cb161d8f17724925b330ec76c1686a60e
+Description: A mini version of Bea maintaining basic features for latest version of BeReal.
+Name: MiniBea
+Author: yan
+
