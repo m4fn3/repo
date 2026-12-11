@@ -8,24 +8,41 @@ trap 'rm -f "$packages_tmp"' EXIT
 apt-ftparchive packages ./debs > "$packages_tmp"
 
 awk '
-# Sileo depictions for tweaks whose older .deb files have no SileoDepiction in their control.
-# Added only when the package stanza does not already carry one, so a .deb that has the field
-# in its control (Mikkyy, and the other tweaks from their next releases) keeps its own value.
+# Our own tweaks: the description page (SileoDepiction) and the icon in this index point at mafu.dev
+# with "?src=repo&v=<version>", so the access log can tell a view that came from this repo's index
+# (and which version the device's copy of the index has) from one that came from the .deb's own
+# control (installed packages, or other repos that rebuilt their index from the .deb).
+# Only this index changes: the .deb control (and dpkg's record, which the tweaks check) keeps its values.
 BEGIN {
-    dep["com.m4fn3.myrtle"]     = "https://mafu.dev/web/depictions/Myrtle.json"
-    dep["com.m4fn3.k2geisland"] = "https://mafu.dev/web/depictions/K2geIsland.json"
-    dep["com.m4fn3.k2gecamen"]  = "https://mafu.dev/web/depictions/K2gecamen.json"
-    dep["com.m4fn3.k2ge3air"]   = "https://mafu.dev/web/depictions/K2ge3Air.json"
+    dep["com.m4fn3.myrtle"]     = "Myrtle"
+    dep["com.m4fn3.k2geisland"] = "K2geIsland"
+    dep["com.m4fn3.k2gecamen"]  = "K2gecamen"
+    dep["com.m4fn3.k2ge3air"]   = "K2ge3Air"
+    dep["com.m4fn3.mikkyy"]     = "Mikkyy"
+    dep["com.m4fn3.mikkyy.pro"] = "MikkyyPro"
+    icon["com.m4fn3.myrtle"]     = "Myrtle"
+    icon["com.m4fn3.k2geisland"] = "K2geIsland"
+    icon["com.m4fn3.k2gecamen"]  = "K2gecamen"
+    icon["com.m4fn3.k2ge3air"]   = "K2ge3Air"
+    icon["com.m4fn3.k2ge3"]      = "K2ge3"
+    icon["com.m4fn3.mikkyy"]     = "Mikkyy"
+    icon["com.m4fn3.mikkyy.pro"] = "Mikkyy"
 }
-function flush(    i, pkg, has) {
-    pkg = ""; has = 0
+function flush(    i, pkg, ver, q) {
+    pkg = ""; ver = ""
     for (i = 1; i <= n; i++) {
         if (line[i] ~ /^Package: /) pkg = substr(line[i], 10)
-        if (line[i] ~ /^SileoDepiction:/) has = 1
+        if (line[i] ~ /^Version: /) ver = substr(line[i], 10)
     }
+    q = "?src=repo&v=" ver
     for (i = 1; i <= n; i++) {
+        if ((pkg in dep) && line[i] ~ /^SileoDepiction:/) continue
+        if ((pkg in icon) && line[i] ~ /^Icon:/) continue
         print line[i]
-        if (!has && (pkg in dep) && line[i] ~ /^Package: /) print "SileoDepiction: " dep[pkg]
+        if (line[i] ~ /^Package: /) {
+            if (pkg in dep)  print "SileoDepiction: https://mafu.dev/web/depictions/" dep[pkg] ".json" q
+            if (pkg in icon) print "Icon: https://mafu.dev/web/images/" icon[pkg] ".png" q
+        }
     }
     n = 0
 }
