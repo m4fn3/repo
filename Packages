@@ -84,6 +84,7 @@ Name: Gommirativ
 Author: mafu
 
 Package: com.m4fn3.k2ge3
+Icon: https://mafu.dev/web/images/K2ge3.png?src=repo&v=1.0.6
 Architecture: iphoneos-arm
 Version: 1.0.6
 Section: Tweaks
@@ -99,9 +100,9 @@ SHA512: 52c4756f38b5b6a5d7565b03448efe0b0249f634b5258a973370123a6c0560a133adc510
 Description: Enhance LINE features!
 Name: K2ge3
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3.png
 
 Package: com.m4fn3.k2ge3
+Icon: https://mafu.dev/web/images/K2ge3.png?src=repo&v=1.0.6
 Architecture: iphoneos-arm64
 Version: 1.0.6
 Section: Tweaks
@@ -117,10 +118,10 @@ SHA512: 4842eb93c16a3053c865b28215c4e66b396b8dc0beaf7e12d9834aaf49111a322057359c
 Description: Enhance LINE features!
 Name: K2ge3
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.0
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.0
 Architecture: iphoneos-arm
 Version: 1.0.0
 Section: Tweaks
@@ -136,10 +137,10 @@ SHA512: 1c9d99e689fd36cdab753d109345f6672c32f33c6ce84d39404beb65f8986b48102bee91
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.0
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.0
 Architecture: iphoneos-arm64
 Version: 1.0.0
 Section: Tweaks
@@ -155,10 +156,10 @@ SHA512: 75695192dfba83cc7751892348a9cbb63a94aa24d4b94e2afc91b01fae9ad8644f4fa927
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.0
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.0
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -174,10 +175,10 @@ SHA512: 49e221c527d4cadf559aab5f152be18fa86f93c6d6b1f7a0a8b85accc857670d51e01668
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.1
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.1
 Architecture: iphoneos-arm
 Version: 1.0.1
 Section: Tweaks
@@ -193,10 +194,10 @@ SHA512: 1e0c1a816e19cbc3cd0e54ca00391eac47092b208c9b6127798fd328a30a0a9e03bc1a5e
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.1
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.1
 Architecture: iphoneos-arm64
 Version: 1.0.1
 Section: Tweaks
@@ -212,10 +213,10 @@ SHA512: 9a7b16df7b731fad3fb526b614b497b7b9202d151ebc321536014289794ebe0e13ec9c3e
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.1
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.1
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Section: Tweaks
@@ -231,10 +232,10 @@ SHA512: 05d111d3a30be8bc6ce14d46c4b87b4061c9d2d90f3e289dc7dbc204a2b6e7aec20ba9eb
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.2
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.2
 Architecture: iphoneos-arm
 Version: 1.0.2
 Section: Tweaks
@@ -250,10 +251,10 @@ SHA512: 9f56309f9a64cae4491074e38ab66d9914f8172de317f0947813dece46725c85069fd342
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.2
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.2
 Architecture: iphoneos-arm64
 Version: 1.0.2
 Section: Tweaks
@@ -269,10 +270,10 @@ SHA512: 769dbf678881432fb9f6ad6d4ba460c1baeae44ab8090b60d56e7a942cd8762a3e5b88c7
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.2
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.2
 Architecture: iphoneos-arm64e
 Version: 1.0.2
 Section: Tweaks
@@ -288,10 +289,10 @@ SHA512: 366c238255d551557f47a04102034a45dae0701ea6d8e16a1304f11d3aab36906ad24741
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.3
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.3
 Architecture: iphoneos-arm
 Version: 1.0.3
 Section: Tweaks
@@ -307,10 +308,10 @@ SHA512: e32f14d25c1d03d3b237cbbcb61e219a78f1dd1a20008115e523330b159abc865c143d5e
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.3
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.3
 Architecture: iphoneos-arm64
 Version: 1.0.3
 Section: Tweaks
@@ -326,10 +327,10 @@ SHA512: cfb288bf69c0e42da5f6850924ad29347d6edad3e7eb99666411a86ef71bff74d88f1d9c
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.3
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.3
 Architecture: iphoneos-arm64e
 Version: 1.0.3
 Section: Tweaks
@@ -345,10 +346,10 @@ SHA512: ea814093a60d5a0ae1583688c34cd19de9f75732b6ddcfde4966719a97d189890657b7e3
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.4
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.4
 Architecture: iphoneos-arm
 Version: 1.0.4
 Section: Tweaks
@@ -364,10 +365,10 @@ SHA512: 8a3315ca2e6b81a58be737fe908018283dab0cd7a16277468d74d1d1834f921d49f73032
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.4
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.4
 Architecture: iphoneos-arm64
 Version: 1.0.4
 Section: Tweaks
@@ -383,10 +384,10 @@ SHA512: 7b3c0f11e841e8f37771572fe83ec5e5209fe3dfddb9dcfa7a11074112a51bdfc067de3f
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.4
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.4
 Architecture: iphoneos-arm64e
 Version: 1.0.4
 Section: Tweaks
@@ -402,10 +403,10 @@ SHA512: 24b802102f7681fccd3a20d673dbbbc54e107d750e0fd1012ea55438e8c9c6512a612f6f
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.5
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.5
 Architecture: iphoneos-arm
 Version: 1.0.5
 Section: Tweaks
@@ -421,10 +422,10 @@ SHA512: 6ad7ceaa8eb76eeb00181a4e3493868073def7b2faeed9cf61ab0b08a22eaae70cfa74cf
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.5
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.5
 Architecture: iphoneos-arm64
 Version: 1.0.5
 Section: Tweaks
@@ -440,10 +441,10 @@ SHA512: 1c2fa5d4af54cdba781258e3075ce114cbe30deb13094f351502dbdc3f7702dc95479ef7
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.5
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.5
 Architecture: iphoneos-arm64e
 Version: 1.0.5
 Section: Tweaks
@@ -459,10 +460,10 @@ SHA512: b40af3ef95049ea2c38f2cc2837a9006924f2ec9fa0802b877421f0a37e459d170abed13
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.6
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.6
 Architecture: iphoneos-arm
 Version: 1.0.6
 Section: Tweaks
@@ -478,10 +479,10 @@ SHA512: eb739d1a15336d0b628eb23020ea70015a467665f85ed225e36be55992797652dd8ac33b
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.6
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.6
 Architecture: iphoneos-arm64
 Version: 1.0.6
 Section: Tweaks
@@ -497,10 +498,10 @@ SHA512: 4bde3326c4795bfa650d2d4fb3c5cc67cfbfc1c0eaef590ebc9e2d69ef6029bb64a7093d
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.6
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.6
 Architecture: iphoneos-arm64e
 Version: 1.0.6
 Section: Tweaks
@@ -516,10 +517,10 @@ SHA512: 24d1ffc10d0c988edd5be3e4f0cf640494bd38dc489e68db2d98ea7fdc9f083acedb7ced
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.7
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.7
 Architecture: iphoneos-arm
 Version: 1.0.7
 Section: Tweaks
@@ -535,10 +536,10 @@ SHA512: e9363cf10b7aeb36a457144840c8af47eaf651dfe6e6cf311069b58dd65076d351750f62
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.7
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.7
 Architecture: iphoneos-arm64
 Version: 1.0.7
 Section: Tweaks
@@ -554,10 +555,10 @@ SHA512: 7dc9300eb3a975f5f15a839a63befa30dbafd4f65c9424dd49a0ad68177c9ee72825c240
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2ge3air
-SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json
+SileoDepiction: https://mafu.dev/web/depictions/K2ge3Air.json?src=repo&v=1.0.7
+Icon: https://mafu.dev/web/images/K2ge3Air.png?src=repo&v=1.0.7
 Architecture: iphoneos-arm64e
 Version: 1.0.7
 Section: Tweaks
@@ -573,10 +574,10 @@ SHA512: 194840f1f49de72c4e50407f52e8c0b528781df83e24fbc110c412a148cdab523cf0b5df
 Description: Enhance LINE features!
 Name: K2ge3Air
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2ge3Air.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.1
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.1
 Architecture: iphoneos-arm
 Version: 1.1.1
 Section: Tweaks
@@ -592,10 +593,10 @@ SHA512: 09ddfbc9b6130688313169eebe1aaf2e30ea35077b7061ada0a0d228f3f3b3071755639c
 Description: Capture moments with photos, videos, and audio in the background with ease.
 Name: K2gecamen
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.1
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.1
 Architecture: iphoneos-arm64
 Version: 1.1.1
 Section: Tweaks
@@ -611,10 +612,10 @@ SHA512: b1869ff506e19c183c8b57b09df973ce4125c5e7bd7e8df64f592eb710032dfe671ec061
 Description: Capture moments with photos, videos, and audio in the background with ease.
 Name: K2gecamen
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.1
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.1
 Architecture: iphoneos-arm64e
 Version: 1.1.1
 Section: Tweaks
@@ -630,10 +631,10 @@ SHA512: bdf941cc1640393d571d0ab849858ced8513c31b644552cca6dfa5220d88200abf5f93bc
 Description: Capture moments with photos, videos, and audio in the background with ease.
 Name: K2gecamen
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.2
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.2
 Architecture: iphoneos-arm
 Version: 1.1.2
 Section: Tweaks
@@ -649,10 +650,10 @@ SHA512: 8c8e7d42023f7275403d50a3b4fe2ccfa02b839dad37b9e52dddebd3257ae2f1ba45ac0a
 Description: Capture moments with photos, videos, and audio in the background with ease.
 Name: K2gecamen
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.2
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.2
 Architecture: iphoneos-arm64
 Version: 1.1.2
 Section: Tweaks
@@ -668,10 +669,10 @@ SHA512: 5563ba206b9f5f4c25b4b961c664967af8f068e42d85e51bfb2a0c710d6a60f6a8b4167b
 Description: Capture moments with photos, videos, and audio in the background with ease.
 Name: K2gecamen
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.2
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.2
 Architecture: iphoneos-arm64e
 Version: 1.1.2
 Section: Tweaks
@@ -687,10 +688,10 @@ SHA512: 7702e46cae17672667f26d1649182690ced6b4aec45c37bae6aaa4b1b46387729cd0920b
 Description: Capture moments with photos, videos, and audio in the background with ease.
 Name: K2gecamen
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.3
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.3
 Architecture: iphoneos-arm
 Version: 1.1.3
 Section: Tweaks
@@ -706,10 +707,10 @@ SHA512: 93f8a8312327f787a99eff876d3e95d052afa0d851390980d6b19280217458a2583ea8df
 Description: Capture moments with photos, videos, and audio in the background with ease.
 Name: K2gecamen
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.3
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.3
 Architecture: iphoneos-arm64
 Version: 1.1.3
 Section: Tweaks
@@ -725,10 +726,10 @@ SHA512: 2688ceea48f0c15aed9c208e3b025128a6c7763ea6dc9046b3b0117e18e4433fa8b961be
 Description: Capture moments with photos, videos, and audio in the background with ease.
 Name: K2gecamen
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2gecamen
-SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json
+SileoDepiction: https://mafu.dev/web/depictions/K2gecamen.json?src=repo&v=1.1.3
+Icon: https://mafu.dev/web/images/K2gecamen.png?src=repo&v=1.1.3
 Architecture: iphoneos-arm64e
 Version: 1.1.3
 Section: Tweaks
@@ -744,10 +745,10 @@ SHA512: ebc1757f7e4ef629746bf0625dc42b87e155b31d21f2df0a545aaf1493299997dab69f3c
 Description: Capture moments with photos, videos, and audio in the background with ease.
 Name: K2gecamen
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.1.0
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.1.0
 Architecture: iphoneos-arm64
 Version: 1.1.0
 Section: Tweaks
@@ -763,10 +764,10 @@ SHA512: ad73d9854b76917a8f0f7fdbfab0e5118e1f9468922bde872a3ec002d9a7a6e38b5aa9e2
 Description: Ultimate customization for your Dynamic Island!
 Name: K2geIsland
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.1.0
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.1.0
 Architecture: iphoneos-arm64e
 Version: 1.1.0
 Section: Tweaks
@@ -782,10 +783,10 @@ SHA512: 28b5c1624abe9bed39572c7eac68bd46a40d127eb67f86030598bb287f6e485417fc7d03
 Description: Ultimate customization for your Dynamic Island!
 Name: K2geIsland
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.1.1
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.1.1
 Architecture: iphoneos-arm64
 Version: 1.1.1
 Section: Tweaks
@@ -801,10 +802,10 @@ SHA512: 2d14fa5404dfa5fb24231bd045457ae08b80ac659e8ce94fe466d7e66d7cfb3742b15447
 Description: Ultimate customization for your Dynamic Island!
 Name: K2geIsland
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.1.1
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.1.1
 Architecture: iphoneos-arm64e
 Version: 1.1.1
 Section: Tweaks
@@ -820,10 +821,10 @@ SHA512: d6bbdfd19a50dfbc12e13a8f15f51aa5773e1949f9e16ddb4051b0164757109972fc1ff4
 Description: Ultimate customization for your Dynamic Island!
 Name: K2geIsland
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.1.2
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.1.2
 Architecture: iphoneos-arm64
 Version: 1.1.2
 Section: Tweaks
@@ -839,10 +840,10 @@ SHA512: b14067af608cdd03ff091465341262cfe791452780477bb571856864a0995f04dd726d53
 Description: Ultimate customization for your Dynamic Island!
 Name: K2geIsland
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.1.2
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.1.2
 Architecture: iphoneos-arm64e
 Version: 1.1.2
 Section: Tweaks
@@ -858,10 +859,10 @@ SHA512: 42b89326bb53b183e724ded690be61bb394fba25d0743661b619b3767c1a00435a836e5c
 Description: Ultimate customization for your Dynamic Island!
 Name: K2geIsland
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.2.0
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.2.0
 Architecture: iphoneos-arm64
 Version: 1.2.0
 Section: Tweaks
@@ -877,10 +878,10 @@ SHA512: 280cf7a08b8865b5fec366137101ad9e0f227f174d9d1b25fda55959be45f98799c3c692
 Description: Ultimate customization for your Dynamic Island!
 Name: K2geIsland
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2geisland
-SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json
+SileoDepiction: https://mafu.dev/web/depictions/K2geIsland.json?src=repo&v=1.2.0
+Icon: https://mafu.dev/web/images/K2geIsland.png?src=repo&v=1.2.0
 Architecture: iphoneos-arm64e
 Version: 1.2.0
 Section: Tweaks
@@ -896,7 +897,6 @@ SHA512: 6f4778820ca953609896497e3396a602b1442021b328166baac662f2090e2c269e8876fd
 Description: Ultimate customization for your Dynamic Island!
 Name: K2geIsland
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/K2geIsland.png
 
 Package: com.m4fn3.k2genmity
 Architecture: iphoneos-arm
@@ -967,6 +967,8 @@ Name: K2genmity
 Author: mafu
 
 Package: com.m4fn3.mikkyy.pro
+SileoDepiction: https://mafu.dev/web/depictions/MikkyyPro.json?src=repo&v=1.0.7
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.7
 Architecture: iphoneos-arm64
 Version: 1.0.7
 Section: Tweaks
@@ -985,10 +987,10 @@ SHA512: cf5d8e78baf793a77f6d186e515b9536d1d8e9bf4ed5aa842ab4c7a58ac6f77181e8ad54
 Description: Everything in Mikkyy, plus UI theming beyond app icons and the full set of icon adjustments — corner radius, icon scale, label and overlay options.
 Name: Mikkyy Pro
 Author: m4fn3
-Icon: https://m4fn3.github.io/repo/web/images/Mikkyy.png
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/MikkyyPro.json
 
 Package: com.m4fn3.mikkyy.pro
+SileoDepiction: https://mafu.dev/web/depictions/MikkyyPro.json?src=repo&v=1.0.7
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.7
 Architecture: iphoneos-arm64e
 Version: 1.0.7
 Section: Tweaks
@@ -1007,10 +1009,10 @@ SHA512: e04f46bd1263bb556ce9631657f4b1e2733673d0426a6c17854a15efa702d3e3bbcb67f4
 Description: Everything in Mikkyy, plus UI theming beyond app icons and the full set of icon adjustments — corner radius, icon scale, label and overlay options.
 Name: Mikkyy Pro
 Author: m4fn3
-Icon: https://m4fn3.github.io/repo/web/images/Mikkyy.png
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/MikkyyPro.json
 
 Package: com.m4fn3.mikkyy.pro
+SileoDepiction: https://mafu.dev/web/depictions/MikkyyPro.json?src=repo&v=1.0.8
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.8
 Architecture: iphoneos-arm64
 Version: 1.0.8
 Section: Tweaks
@@ -1029,10 +1031,10 @@ SHA512: c9a609c2ac1701a65f25a9f38852e11bfe925f249956bbb01136b0162e23a273bd0193c2
 Description: Everything in Mikkyy, plus UI theming beyond app icons and the full set of icon adjustments — corner radius, icon scale, label and overlay options.
 Name: Mikkyy Pro
 Author: m4fn3
-Icon: https://m4fn3.github.io/repo/web/images/Mikkyy.png
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/MikkyyPro.json
 
 Package: com.m4fn3.mikkyy.pro
+SileoDepiction: https://mafu.dev/web/depictions/MikkyyPro.json?src=repo&v=1.0.8
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.8
 Architecture: iphoneos-arm64e
 Version: 1.0.8
 Section: Tweaks
@@ -1051,10 +1053,10 @@ SHA512: d54cb0d7538ce2718abb06953911ea557b26a692e8c3e349fce2b3d3c27bb2ea21006ccc
 Description: Everything in Mikkyy, plus UI theming beyond app icons and the full set of icon adjustments — corner radius, icon scale, label and overlay options.
 Name: Mikkyy Pro
 Author: m4fn3
-Icon: https://m4fn3.github.io/repo/web/images/Mikkyy.png
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/MikkyyPro.json
 
 Package: com.m4fn3.mikkyy.pro
+SileoDepiction: https://mafu.dev/web/depictions/MikkyyPro.json?src=repo&v=1.0.9
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.9
 Architecture: iphoneos-arm64
 Version: 1.0.9
 Section: Tweaks
@@ -1073,10 +1075,10 @@ SHA512: 3512923004c4c56d1162aad1d05cedfc671e67424c6ee8211b3fe42842946bacab7fffd0
 Description: Everything in Mikkyy, plus UI theming beyond app icons and the full set of icon adjustments — corner radius, icon scale, label and overlay options.
 Name: Mikkyy Pro
 Author: m4fn3
-Icon: https://m4fn3.github.io/repo/web/images/Mikkyy.png
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/MikkyyPro.json
 
 Package: com.m4fn3.mikkyy.pro
+SileoDepiction: https://mafu.dev/web/depictions/MikkyyPro.json?src=repo&v=1.0.9
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.9
 Architecture: iphoneos-arm64e
 Version: 1.0.9
 Section: Tweaks
@@ -1095,10 +1097,10 @@ SHA512: a3059aa6470ae04eef851a12750a1eceb03d07a4d97dc4a9597caed0085c39376874a2c9
 Description: Everything in Mikkyy, plus UI theming beyond app icons and the full set of icon adjustments — corner radius, icon scale, label and overlay options.
 Name: Mikkyy Pro
 Author: m4fn3
-Icon: https://m4fn3.github.io/repo/web/images/Mikkyy.png
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/MikkyyPro.json
 
 Package: com.m4fn3.mikkyy
+SileoDepiction: https://mafu.dev/web/depictions/Mikkyy.json?src=repo&v=1.0.0
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.0
 Architecture: iphoneos-arm64
 Version: 1.0.0
 Section: Tweaks
@@ -1114,10 +1116,10 @@ SHA512: a78fec128532e0cf597b8df111a80b8404807aff4819065ebbf07881cbaf9b011038832a
 Description: Modern, lightweight theme engine for iOS 16 through 26. Applies icon themes to the Home Screen, Dock, App Switcher, Share Sheet, Settings, folder previews, and live Calendar and Clock icons.
 Name: Mikkyy
 Author: m4fn3
-Icon: https://m4fn3.github.io/repo/web/images/Mikkyy.png
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/Mikkyy.json
 
 Package: com.m4fn3.mikkyy
+SileoDepiction: https://mafu.dev/web/depictions/Mikkyy.json?src=repo&v=1.0.0
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.0
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -1133,10 +1135,10 @@ SHA512: 2ac10dd2e3bb87d6b016a4607381be0256f797c43d413d9702a8b59a79057cf1ba7a4cfe
 Description: Modern, lightweight theme engine for iOS 16 through 26. Applies icon themes to the Home Screen, Dock, App Switcher, Share Sheet, Settings, folder previews, and live Calendar and Clock icons.
 Name: Mikkyy
 Author: m4fn3
-Icon: https://m4fn3.github.io/repo/web/images/Mikkyy.png
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/Mikkyy.json
 
 Package: com.m4fn3.mikkyy
+SileoDepiction: https://mafu.dev/web/depictions/Mikkyy.json?src=repo&v=1.0.1
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.1
 Architecture: iphoneos-arm64
 Version: 1.0.1
 Section: Tweaks
@@ -1152,10 +1154,10 @@ SHA512: a18f30fc975c10e670d3407c3783bc0798b89e3d50690e6ab39d329f102b8ab098c51179
 Description: Modern, lightweight theme engine for iOS 16 through 26. Applies icon themes to the Home Screen, Dock, App Switcher, Share Sheet, Settings, folder previews, and live Calendar and Clock icons.
 Name: Mikkyy
 Author: m4fn3
-Icon: https://m4fn3.github.io/repo/web/images/Mikkyy.png
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/Mikkyy.json
 
 Package: com.m4fn3.mikkyy
+SileoDepiction: https://mafu.dev/web/depictions/Mikkyy.json?src=repo&v=1.0.1
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.1
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Section: Tweaks
@@ -1171,10 +1173,10 @@ SHA512: e12fb7e30b6f334f540ac3bda06b4149390a4f4df9e87a88a28ee86d6cf45277072f1fe3
 Description: Modern, lightweight theme engine for iOS 16 through 26. Applies icon themes to the Home Screen, Dock, App Switcher, Share Sheet, Settings, folder previews, and live Calendar and Clock icons.
 Name: Mikkyy
 Author: m4fn3
-Icon: https://m4fn3.github.io/repo/web/images/Mikkyy.png
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/Mikkyy.json
 
 Package: com.m4fn3.mikkyy
+SileoDepiction: https://mafu.dev/web/depictions/Mikkyy.json?src=repo&v=1.0.2
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.2
 Architecture: iphoneos-arm64
 Version: 1.0.2
 Section: Tweaks
@@ -1190,10 +1192,10 @@ SHA512: 5a166c29f9813371c7b7a600c79e28c6c782a9bdd51d7daa71d6be20b5dd71b484c12855
 Description: Modern, lightweight theme engine for iOS 16 through 26. Applies icon themes to the Home Screen, Dock, App Switcher, Share Sheet, Settings, folder previews, and live Calendar and Clock icons.
 Name: Mikkyy
 Author: m4fn3
-Icon: https://m4fn3.github.io/repo/web/images/Mikkyy.png
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/Mikkyy.json
 
 Package: com.m4fn3.mikkyy
+SileoDepiction: https://mafu.dev/web/depictions/Mikkyy.json?src=repo&v=1.0.2
+Icon: https://mafu.dev/web/images/Mikkyy.png?src=repo&v=1.0.2
 Architecture: iphoneos-arm64e
 Version: 1.0.2
 Section: Tweaks
@@ -1209,8 +1211,6 @@ SHA512: 4c40f8eb3be1bf560391fd501ed4a758d4281dab1fe12eb0f92a3ce96899a2c028590765
 Description: Modern, lightweight theme engine for iOS 16 through 26. Applies icon themes to the Home Screen, Dock, App Switcher, Share Sheet, Settings, folder previews, and live Calendar and Clock icons.
 Name: Mikkyy
 Author: m4fn3
-Icon: https://m4fn3.github.io/repo/web/images/Mikkyy.png
-SileoDepiction: https://m4fn3.github.io/repo/web/depictions/Mikkyy.json
 
 Package: com.m4fn3.mipip
 Architecture: iphoneos-arm64
@@ -1298,7 +1298,8 @@ Name: miPiP
 Author: mafu
 
 Package: com.m4fn3.myrtle
-SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json
+SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json?src=repo&v=1.5.1
+Icon: https://mafu.dev/web/images/Myrtle.png?src=repo&v=1.5.1
 Architecture: iphoneos-arm64
 Version: 1.5.1
 Section: Tweaks
@@ -1314,10 +1315,10 @@ SHA512: 6f738cc863bb845d80716f796158eb54c4f6d76726ba9264bf20eb7dfb26e422b7ed9f0d
 Description: Ultimate control over your device through multitasking.
 Name: Myrtle
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/Myrtle.png
 
 Package: com.m4fn3.myrtle
-SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json
+SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json?src=repo&v=1.5.1
+Icon: https://mafu.dev/web/images/Myrtle.png?src=repo&v=1.5.1
 Architecture: iphoneos-arm64e
 Version: 1.5.1
 Section: Tweaks
@@ -1333,10 +1334,10 @@ SHA512: 99a0ac34c671a5f212720a4b3b94369208c83e41c295565cda0494991ad0348065938adc
 Description: Ultimate control over your device through multitasking.
 Name: Myrtle
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/Myrtle.png
 
 Package: com.m4fn3.myrtle
-SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json
+SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json?src=repo&v=1.5.2
+Icon: https://mafu.dev/web/images/Myrtle.png?src=repo&v=1.5.2
 Architecture: iphoneos-arm64
 Version: 1.5.2
 Section: Tweaks
@@ -1352,10 +1353,10 @@ SHA512: c06e1df61e5a3223233b369b50f3ac93cfcfd4cf7f460c71533d93c1b8c720d6eb0ed36f
 Description: Ultimate control over your device through multitasking.
 Name: Myrtle
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/Myrtle.png
 
 Package: com.m4fn3.myrtle
-SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json
+SileoDepiction: https://mafu.dev/web/depictions/Myrtle.json?src=repo&v=1.5.2
+Icon: https://mafu.dev/web/images/Myrtle.png?src=repo&v=1.5.2
 Architecture: iphoneos-arm64e
 Version: 1.5.2
 Section: Tweaks
@@ -1371,7 +1372,6 @@ SHA512: d0304e4aa0132d0acfce598db6ee246ac7a73675f112a865d747fab59d070d33b6e2c2f2
 Description: Ultimate control over your device through multitasking.
 Name: Myrtle
 Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/Myrtle.png
 
 Package: com.m4fn3.neetflix
 Architecture: iphoneos-arm64
