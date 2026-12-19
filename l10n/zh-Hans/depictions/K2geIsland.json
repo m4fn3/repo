@@ -1,0 +1,294 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#FF9B76",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionLabelView",
+          "text": "彩色、透明、通知——让灵动岛更好看",
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "alignment": 1
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "iOS 16–17 · 无根 · 隐根",
+          "fontSize": 16,
+          "fontWeight": "semibold",
+          "alignment": 1,
+          "textColor": "#FF9B76"
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://mafu.dev/web/depictions/images/b/K2geIsland_hero.png",
+          "width": 290,
+          "height": 251,
+          "cornerRadius": 10,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "支付宝 / 微信支付购买",
+          "action": "https://mafu.dev/zh-hans/agent/?p=k2geisland&src=depiction",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "<p style='text-align:center'>添加经销商微信 <span style='background:#FDE68A;color:#111'>&nbsp;<b>henan-0318</b>&nbsp;</span><br>支付宝 / 微信支付均可</p>",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "国际信用卡购买 · 750日元（约 4.99 美元）",
+          "action": "https://mafu.dev/buy/k2geisland?utm_source=depiction",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "功能介绍",
+          "fontSize": 22,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "1. 通知显示在灵动岛",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "头像、消息内容一目了然，轻点、长按、下滑可自定义"
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://mafu.dev/web/depictions/images/b/K2geIsland_notify.png",
+          "width": 340,
+          "height": 104,
+          "cornerRadius": 10,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 6
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "2. 五彩配色",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "固定、动态、随机，还能按 App、按活动类型分别配色"
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://mafu.dev/web/depictions/images/b/K2geIsland_color.png",
+          "width": 340,
+          "height": 92,
+          "cornerRadius": 10,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 6
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "3. 透明与描边",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "透明度、描边、发光自由调节"
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://mafu.dev/web/depictions/images/b/K2geIsland_opacity.png",
+          "width": 340,
+          "height": 92,
+          "cornerRadius": 10,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 6
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "4. 位置与大小",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "上下左右的位置、宽度和高度随心调整"
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://mafu.dev/web/depictions/images/b/K2geIsland_position.png",
+          "width": 340,
+          "height": 89,
+          "cornerRadius": 10,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 6
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "5. 刘海屏也能用",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.2.0 起自动开启原生灵动岛，无需 DynamicCow"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 6
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "截图",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": "{180, 355}",
+          "screenshots": [
+            {
+              "url": "https://mafu.dev/web/depictions/images/K2geIsland_preview7.jpg",
+              "accessibilityText": "截图"
+            },
+            {
+              "url": "https://mafu.dev/web/depictions/images/K2geIsland_preview2.jpg",
+              "accessibilityText": "截图"
+            },
+            {
+              "url": "https://mafu.dev/web/depictions/images/K2geIsland_preview3.jpg",
+              "accessibilityText": "截图"
+            },
+            {
+              "url": "https://mafu.dev/web/depictions/images/K2geIsland_preview4.jpg",
+              "accessibilityText": "截图"
+            },
+            {
+              "url": "https://mafu.dev/web/depictions/images/K2geIsland_preview1.jpg",
+              "accessibilityText": "截图"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "立即购买",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "alignment": 1
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "支付宝 / 微信支付购买",
+          "action": "https://mafu.dev/zh-hans/agent/?p=k2geisland&src=depiction",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "<p style='text-align:center'>添加经销商微信 <span style='background:#FDE68A;color:#111'>&nbsp;<b>henan-0318</b>&nbsp;</span><br>支付宝 / 微信支付均可</p>",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "国际信用卡购买 · 750日元（约 4.99 美元）",
+          "action": "https://mafu.dev/buy/k2geisland?utm_source=depiction",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "详细介绍",
+          "action": "https://mafu.dev/zh-hans/tweak/k2geisland/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "更新公告 QQ 群：556484926",
+          "action": "https://mafu.dev/zh-hans/tweak/k2geisland/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "激活问题：X @m4fn3",
+          "action": "https://x.com/m4fn3",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "mafu 的其他插件",
+          "fontSize": 17,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Myrtle：简单手势，轻松分屏、小窗",
+          "action": "https://mafu.dev/zh-hans/tweak/myrtle/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Mikkyy Pro：轻量主题引擎，让主题无处不在",
+          "action": "https://mafu.dev/zh-hans/tweak/mikkyy-pro/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "K2gecamen：不用打开相机，后台录像",
+          "action": "https://mafu.dev/zh-hans/tweak/k2gecamen/",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "## 1.2.0 - 2026-12-09\n- On notched iPhones, the native Dynamic Island is now turned on automatically when the tweak is enabled. DynamicCow is no longer needed.\n\n## 1.1.2 - 2026-11-20\n- Fixed the Dynamic Island position setting having no effect.\n\n## 1.1.1 - 2026-11-19\n- Fixed the ringer and lock blacklist on iOS 17.\n- Minor settings cleanup.\n\n## 1.1.0 - 2026-11-18\n- Added a native roothide package.\n- Fixed a possible SpringBoard crash when activating again.\n\n## 1.0.1 - 2026-06-10\n- Added notifications inside Dynamic Island.\n- Added configurable notification gestures, appearance, duration, content, and haptic feedback.\n\n## 1.0.0 - 2024-08-15\n- Initial release with Dynamic Island color, size, position, content, and activity customization.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "🌐 Full changelog on the website",
+          "action": "https://mafu.dev/tweak/k2geisland/",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}

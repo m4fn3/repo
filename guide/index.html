@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49HWTGQECP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-49HWTGQECP');
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.host !== location.host) return;
+        gtag('event', 'internal_link_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
+      });
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Guides – jailbreak tweak how-tos and comparisons | mafu's repo</title>
+    <meta name="description" content="Guides from mafu's repo: how to add the repo to Sileo, Zebra and Cydia, how to set up and use each tweak, and how they compare with other tweaks.">
+    <link rel="canonical" href="https://mafu.dev/guide/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="mafu's repo">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://mafu.dev/guide/">
+    <meta property="og:title" content="Guides – jailbreak tweak how-tos and comparisons | mafu's repo">
+    <meta property="og:description" content="Guides from mafu's repo: how to add the repo to Sileo, Zebra and Cydia, how to set up and use each tweak, and how they compare with other tweaks.">
+    <meta property="og:image" content="https://avatars.githubusercontent.com/u/43488869">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Guides – jailbreak tweak how-tos and comparisons | mafu's repo">
+    <meta name="twitter:description" content="Guides from mafu's repo: how to add the repo to Sileo, Zebra and Cydia, how to set up and use each tweak, and how they compare with other tweaks.">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://mafu.dev/guide/#page",
+      "name": "Guides",
+      "url": "https://mafu.dev/guide/",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://mafu.dev/#website" },
+      "mainEntity": { "@id": "https://mafu.dev/guide/#guides" },
+      "publisher": { "@id": "https://mafu.dev/#person" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "mafu's repo", "item": "https://mafu.dev/" },
+        { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://mafu.dev/guide/" }
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- guides:itemlist:start -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "@id": "https://mafu.dev/guide/#guides",
+      "name": "Guides on mafu's repo",
+      "numberOfItems": 0,
+      "itemListElement": []
+    }
+    </script>
+    <!-- guides:itemlist:end -->
+    <link rel="stylesheet" href="../web/css/style.css"/>
+    <link rel="stylesheet" href="../web/css/guide.css"/>
+    <script src="https://kit.fontawesome.com/998858285b.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="../web/images/favicon.ico"/>
+    <link rel="icon" type="image/png" sizes="192x192" href="../web/images/icon-192.png"/>
+    <link rel="apple-touch-icon" href="../web/images/apple-touch-icon.png"/>
+</head>
+<body>
+<!-- site-header:start -->
+<header class="site_head">
+    <nav class="site_head_nav" aria-label="Site">
+        <a class="site_head_home" href="../"><img src="../web/images/home-64.png" alt="" width="22" height="22">Home</a>
+        <a href="./" aria-current="page">Guides</a>
+    </nav>
+    <div class="site_head_right">
+        <details class="lang_menu">
+            <summary aria-label="Language: English"><svg class="lang_globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>EN</span></summary>
+            <ul>
+                <li><a href="./" hreflang="en" lang="en" aria-current="true">English</a></li>
+                <li><a href="../ja/" hreflang="ja" lang="ja">日本語 <small>トップページ</small></a></li>
+                <li><a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文 <small>首页</small></a></li>
+                <li><a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文 <small>首頁</small></a></li>
+            </ul>
+        </details>
+        <a href="https://discord.gg/RbzSSrw" aria-label="Discord"><i style="color:#5865f2;" class="fa-brands fa-discord"></i></a>
+        <a href="https://twitter.com/m4fn3" aria-label="Twitter"><i style="color: #1d9bf0;" class="fa-brands fa-twitter"></i></a>
+        <a href="https://github.com/m4fn3" aria-label="GitHub"><i style="color: #171515;" class="fa-brands fa-github"></i></a>
+    </div>
+</header>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.lang_menu[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script>
+<!-- site-header:end -->
+<main class="g_main">
+<div class="g_article">
+    <nav class="g_crumbs" aria-label="Breadcrumb"><a href="../">mafu's repo</a> › Guides</nav>
+    <h1>Guides</h1>
+    <p class="g_lead">How to add the repo, set up each tweak, and choose between tweaks. Written by mafu, the developer of these tweaks.</p>
+    <!-- guides:list:start -->
+    <p class="g_empty">No guides yet.</p>
+    <!-- guides:list:end -->
+</div>
+</main>
+<!-- lang-notice:start -->
+
+<!-- lang-notice:end -->
+<div class="footer">
+    © 2023-2026 mafu
+</div>
+</body>
+</html>

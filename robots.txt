@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /buy/
+Disallow: /go/
+
+Sitemap: https://mafu.dev/sitemap.xml

@@ -1,0 +1,254 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#F59B3D",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionLabelView",
+          "text": "轻量主题引擎，让主题无处不在",
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "alignment": 1
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "iOS 16–17 · 无根 · 隐根",
+          "fontSize": 16,
+          "fontWeight": "semibold",
+          "alignment": 1,
+          "textColor": "#F59B3D"
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://mafu.dev/web/depictions/images/b/MikkyyPro_hero.png",
+          "width": 340,
+          "height": 234,
+          "cornerRadius": 10,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "支付宝 / 微信支付购买",
+          "action": "https://mafu.dev/zh-hans/agent/?p=mikkyy-pro&src=depiction",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "<p style='text-align:center'>添加经销商微信 <span style='background:#FDE68A;color:#111'>&nbsp;<b>henan-0318</b>&nbsp;</span><br>支付宝 / 微信支付均可</p>",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "国际信用卡购买 · 800日元（约 4.99 美元）",
+          "action": "https://mafu.dev/buy/mikkyy-pro?utm_source=depiction",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "功能介绍",
+          "fontSize": 22,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "1. 整个系统都能美化",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "App 图标、日历和时钟实时图标，还有设置、控制中心、分享菜单、状态栏"
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://mafu.dev/web/depictions/images/b/MikkyyPro_cc.png",
+          "width": 340,
+          "height": 239,
+          "cornerRadius": 10,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 6
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "2. 直接用你的主题",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "已安装的 SnowBoard 等常见格式的主题，无需转换即可使用"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 6
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "3. 图标随心调",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "图标遮罩、圆角、大小，隐藏图标名称和按下的阴影"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 6
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "4. 稳定、轻量",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "专为 iOS 16–17 打造，流畅不卡顿"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 6
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "只美化 App 图标的话，可以用免费版 Mikkyy。"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "截图",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": "{180, 355}",
+          "screenshots": [
+            {
+              "url": "https://mafu.dev/web/images/MikkyyPro_preview3.png",
+              "accessibilityText": "截图"
+            },
+            {
+              "url": "https://mafu.dev/web/images/MikkyyPro_preview6.png",
+              "accessibilityText": "截图"
+            },
+            {
+              "url": "https://mafu.dev/web/images/MikkyyPro_preview5.png",
+              "accessibilityText": "截图"
+            },
+            {
+              "url": "https://mafu.dev/web/images/MikkyyPro_preview4.png",
+              "accessibilityText": "截图"
+            },
+            {
+              "url": "https://mafu.dev/web/images/MikkyyPro_preview1.png",
+              "accessibilityText": "截图"
+            },
+            {
+              "url": "https://mafu.dev/web/images/MikkyyPro_preview2.png",
+              "accessibilityText": "截图"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "立即购买",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "alignment": 1
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "支付宝 / 微信支付购买",
+          "action": "https://mafu.dev/zh-hans/agent/?p=mikkyy-pro&src=depiction",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "<p style='text-align:center'>添加经销商微信 <span style='background:#FDE68A;color:#111'>&nbsp;<b>henan-0318</b>&nbsp;</span><br>支付宝 / 微信支付均可</p>",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "国际信用卡购买 · 800日元（约 4.99 美元）",
+          "action": "https://mafu.dev/buy/mikkyy-pro?utm_source=depiction",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "详细介绍",
+          "action": "https://mafu.dev/zh-hans/tweak/mikkyy-pro/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "更新公告 QQ 群：556484926",
+          "action": "https://mafu.dev/zh-hans/tweak/mikkyy-pro/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "激活问题：X @m4fn3",
+          "action": "https://x.com/m4fn3",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "mafu 的其他插件",
+          "fontSize": 17,
+          "fontWeight": "bold",
+          "alignment": 0
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "K2geIsland：彩色、透明、通知，让灵动岛更好看",
+          "action": "https://mafu.dev/zh-hans/tweak/k2geisland/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Myrtle：简单手势，轻松分屏、小窗",
+          "action": "https://mafu.dev/zh-hans/tweak/myrtle/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "K2gecamen：不用打开相机，后台录像",
+          "action": "https://mafu.dev/zh-hans/tweak/k2gecamen/",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "## 1.0.9 - 2026-11-21\n- Fixed a crash when applying changes with an icon effect.\n- Fixed tab bar glyphs being too small with themes.\n- Fixed the Save to Files glyph in the iOS 16 share sheet.\n\n## 1.0.8 - 2026-11-20\n- Fixed a Files app crash when selecting items on iOS 16 with some themes.\n- Fixed squished icons in InstaLauncher 2.\n- Improved stability.\n\n## 1.0.7 - 2026-11-18\n- Corner radius and icon size switches: each slider row now has an on/off switch. Off leaves the icon shape and the open/close animation to iOS, since a slider can never be dragged back to exactly the stock value.\n- Fixed icon effect overlays sitting too low on the larger icons of Plus and Pro Max devices.\n- Fixed system services crashing when the theme or Dock was changed while an icon mask was in use.\n- Improved stability while switching themes.\n- Changing a setting no longer reapplies the theme in every running app, only where something actually changed.\n- Improved app launch performance by trimming the work Mikkyy Pro does when each app starts.\n\n## 1.0.5 - 2026-09-26\n- Dock themes: added support for dock themes, and a new Dock page lets you choose which theme's dock to use.\n- Icon effect shadows: a theme's own shadow artwork is now drawn under each icon, instead of a generic drop shadow.\n- Fixed Control Centre modules in Settings showing no theme icon, or a black or stock-coloured edge.\n- Fixed an outline showing around themed icons in Settings.\n- Fixed share sheet icons not being themed on iOS 16. After changing themes, tap Reload and apply.\n- Fixed text overlapping in Mikkyy Pro's settings.\n\n## 1.0.4 - 2026-09-10\n- Fixed Custom Corner Radius not reaching the app opening and closing animation.\n- Fixed apps such as Filza crashing when a row was selected in an editing list.\n- Fixed the AirDrop icon in the share sheet not following the icon mask.\n\n## 1.0.3 - 2026-09-06\n- iOS 16 support: Mikkyy Pro was iOS 17 only until now, and runs on iOS 16 as well from this release.\n- Fixed a theme's static Clock icon not being used. A theme that ships only a Clock app icon, with no dial artwork, now applies it as an ordinary app icon.\n- Fixed a black edge showing around the icon while opening and closing apps such as the Clock.\n- Fixed Data Collection not collecting the `UIImages` glyphs correctly.\n- Fixed Home Screen scrolling becoming slow with some themes.\n- Fixed some of the tweak's settings not taking effect.\n\n## 1.0.2 - 2026-09-02\n- Data collection mode: for theme authors — writes every themeable image out as a ready-to-paint theme skeleton, in the same layout SnowBoard's collector uses.\n- Calendar icon: the live Calendar icon's date text now supports size and position adjustment.\n- Added compatibility for themes whose folder is named with a short bundle name.\n- Themed glyphs are now sharper and rendered at the correct size.\n- Fixed themed glyph colours across light and dark appearance.\n- Fixed themed glyphs to fit correctly inside the stock symbol box.\n- Improved status bar theming, including the battery.\n- Fixed unintended theming of some Lock Screen glyphs.\n- Improved theming of the Settings row icons and the share sheet icons.\n- The Clock icon now receives icon effects and Custom Icon Size like the other icons.\n- Improved small-icon scaling and icon drawing performance.\n\n## 1.0.1 - 2026-08-22\n- Icon badge support: a theme that ships badge artwork now replaces the red count bubble.\n- Icon effect support: a theme's overlay, underlay, and shadow artwork is now drawn with every Home Screen icon.\n- Fixed the dialler's call button not being themed.\n- Added a compatibility layer for older themes that name their passcode art `<digit>Passcode`.\n- Fixed a potential crash in status bar theming on dual-SIM devices.\n- The theme folder is now created on install when it does not exist.\n\n## 1.0.0 - 2026-08-21\n- Initial release.",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
