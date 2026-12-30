@@ -1,0 +1,78 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#F59B3D",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "## Modern, lightweight theme engine for iOS 16–26\nBring icon themes to modern iOS releases.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Want more than icons?\n**Mikkyy Pro** themes the rest of the interface as well — Settings rows, Control Center, the status bar, and artwork inside apps — and adds icon masks, custom corner radius, and icon size.\n\nCurrently for iOS 16 and 17. [See what Pro adds](https://mafu.dev/tweak/mikkyy-pro/)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 8,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "url": "https://mafu.dev/web/depictions/images/Mikkyy_preview1.jpg",
+              "accessibilityText": "A themed Home Screen with custom icons, widgets, live Calendar and Clock icons, and Dock icons"
+            },
+            {
+              "url": "https://mafu.dev/web/depictions/images/Mikkyy_preview2.jpg",
+              "accessibilityText": "Themed app icons displayed in the Share Sheet, with themed Settings icons behind it"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Highlights",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Themes app icons on the Home Screen, Dock, App Switcher, Share Sheet, Settings, and folder previews\n- Preserves themed live Calendar dates and Clock faces and hands\n- Uses existing WinterBoard and SnowBoard `.theme` packages with no conversion\n- Includes a master switch, installed-theme picker, and quick access to the theme folder\n- Available for free\n\nPlease [follow me on Twitter](https://twitter.com/m4fn3) for updates. If you like Mikkyy, please [consider donating on Ko-fi](https://ko-fi.com/m4fn3).\n\n### Other tweaks\n**[Myrtle](https://mafu.dev/tweak/myrtle/)**  \nMultitasking with simple gestures\n\n**[K2gecamen](https://mafu.dev/tweak/k2gecamen/)**  \nCapture moments anytime in the background\n\n**[K2geIsland](https://mafu.dev/tweak/k2geisland/)**  \nUltimate customization for Dynamic Island",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0.2"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Price",
+          "text": "Free"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 16 - 26"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "## 1.0.2 - 2026-08-14\n- Performance optimization.\n\n## 1.0.1 - 2026-08-10\n- Fixed some apps' icons showing as hard squares instead of getting rounded corners.\n- Themes are now recognized even when the folder name does not end in `.theme`.\n\n## 1.0.0 - 2026-08-10\n- Initial release.\n- Themes app icons on the Home Screen, Dock, App Switcher, Share Sheet, Settings, and folder previews.\n- Preserves themed live Calendar dates and Clock faces and hands.\n- Supports existing WinterBoard and SnowBoard theme layouts.\n- Includes a master switch, installed-theme picker, theme-folder shortcut, and respring action.\n- Supports iOS 16 through 26 on rootless and RootHide jailbreaks.\n- Applies continuous-corner rounding to opaque theme artwork.",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

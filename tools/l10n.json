@@ -1,0 +1,44 @@
+{
+  "languages": [
+    "zh-Hans",
+    "zh-Hant"
+  ],
+  "packages": {
+    "com.m4fn3.k2geisland": {
+      "name": "K2geIsland – Dynamic Island",
+      "line1": {
+        "en": "Colorful, transparent Dynamic Island with notifications. Works on notched iPhones too.",
+        "zh-Hans": "灵动岛美化：彩色、透明、通知显示，刘海屏 iPhone 也能开启灵动岛。",
+        "zh-Hant": "動態島美化：彩色、透明、通知顯示，瀏海 iPhone 也能開啟動態島。"
+      },
+      "keywords": "#灵动岛 #灵动岛插件 #刘海屏 #刘海屏灵动岛 #灵动岛美化 #动态岛 #DynamicIsland #notch #靈動島 #動態島 #ダイナミックアイランド"
+    },
+    "com.m4fn3.myrtle": {
+      "name": "Myrtle – Multitasking",
+      "line1": {
+        "en": "Multitasking with simple edge gestures: floating windows and quick app switching.",
+        "zh-Hans": "简单手势轻松多任务：小窗、分屏、快速切换应用。",
+        "zh-Hant": "簡單手勢輕鬆多工：小視窗、分割畫面、快速切換 App。"
+      },
+      "keywords": "#分屏 #分屏插件 #小窗 #小窗口 #悬浮窗 #多任务 #侧边快捷 #Multitasking #FloatingWindow #SplitScreen #StageManager #分割畫面 #多工 #マルチタスク"
+    },
+    "com.m4fn3.k2gecamen": {
+      "name": "K2gecamen – Background Camera",
+      "line1": {
+        "en": "Capture photos, video and audio in the background, anytime, without opening the Camera app.",
+        "zh-Hans": "不用打开相机，随时随地后台录像、拍照、录音。",
+        "zh-Hant": "不用打開相機，隨時隨地背景錄影、拍照、錄音。"
+      },
+      "keywords": "#隐私相机 #隐私相机插件 #后台录像 #后台相机 #息屏录像 #黑屏录像 #锁屏录像 #后台拍照 #后台录音 #相机 #录像 #拍照 #录音 #摄像 #BackgroundCamera #BackgroundRecording #隱私相機 #背景錄影 #バックグラウンド撮影"
+    },
+    "com.m4fn3.mikkyy.pro": {
+      "name": "Mikkyy Pro – Theme Engine",
+      "line1": {
+        "en": "Lightweight theme engine for icons, system UI and the status bar. Works with SnowBoard themes.",
+        "zh-Hans": "轻量主题引擎：图标、系统界面、状态栏都能美化，兼容 SnowBoard 主题。",
+        "zh-Hant": "輕量主題引擎：圖示、系統介面、狀態列都能美化，相容 SnowBoard 主題。"
+      },
+      "keywords": "#主题 #主题美化 #主题插件 #主题平台 #美化 #美化插件 #图标 #图标美化 #换图标 #改图标 #状态栏美化 #滑雪板 #ThemeEngine #IconTheme #主題 #圖示 #テーマ"
+    }
+  }
+}
